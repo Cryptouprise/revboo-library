@@ -492,29 +492,29 @@
    "concept_id": "RB-018",
    "status": "approved",
    "approved_by": "Chase Fowler",
-   "approved_at": "2026-10-17T18:42:00-06:00",
+   "approved_at": "2026-10-19T07:00:00-06:00",
    "fix_in_progress": false,
-   "note": "Monday Night final cut v7 (Oct 17, 2026; round-6 rebuild, 51.5 s; 9:16 + 4:5, 720p copies on the box) is the approved pick. Appended as #13 on approval; Chase can reorder. Earlier cuts v03-v06b stay in Drafts & Mockups.",
+   "note": "Monday Night final cut v9 (Oct 18, 2026; 49.6 s; 9:16 + 4:5, 720p copies on the box) is the approved pick (Chase, Oct 19, 2026, 7:00 AM MT), replacing v07. Earlier cuts v03-v08 stay in Drafts & Mockups (v07/v08 superseded).",
    "files": [
     {
-     "id": "rb-018-a-v07-9x16",
+     "id": "rb-018-a-v09-9x16",
      "aspect": "9:16",
      "width": 1080,
      "height": 1920,
-     "duration": 51.5,
-     "web_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v07-9x16.mp4",
+     "duration": 49.6,
+     "web_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v09-9x16.mp4",
      "master_url": null,
-     "poster": "https://cryptouprise.github.io/revboo-library/media/posters/rb-018-a-v07-9x16.jpg"
+     "poster": "https://cryptouprise.github.io/revboo-library/media/posters/rb-018-a-v09-9x16.jpg"
     },
     {
-     "id": "rb-018-a-v07-4x5",
+     "id": "rb-018-a-v09-4x5",
      "aspect": "4:5",
      "width": 1080,
      "height": 1350,
-     "duration": 51.5,
-     "web_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v07-4x5.mp4",
+     "duration": 49.6,
+     "web_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v09-4x5.mp4",
      "master_url": null,
-     "poster": "https://cryptouprise.github.io/revboo-library/media/posters/rb-018-a-v07-4x5.jpg"
+     "poster": "https://cryptouprise.github.io/revboo-library/media/posters/rb-018-a-v09-4x5.jpg"
     }
    ],
    "covers": []

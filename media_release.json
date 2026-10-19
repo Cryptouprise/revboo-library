@@ -1024,6 +1024,31 @@
   "size": 7721526,
   "sha256": "ec0d345e3b95bd1433ac0471221ea933ffe84629403cbe7f2eb1685aa4a49cf0"
  },
+ "rb-018-a-v08-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 7683495,
+  "sha256": "509ec58969dc0b8e862e82b4aa9eb89be1afe547faa42396dcf700d3cb7b9ba2"
+ },
+ "rb-018-a-v08-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7705351,
+  "sha256": "dc2003890cdf0ee088a2093ab1deef54cd5c09ad3d331e23df61ef3c47989a80"
+ },
+ "rb-018-a-v09-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 7700738,
+  "sha256": "9c93fc9ee44700a81362fa20ceabff00497f54eaa2968be102fb8ac7651c1c58"
+ },
+ "rb-018-a-v09-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7738469,
+  "sha256": "72be9206b7cb7bc1fe2a7ca1da9e819daa6da5306d7ba12db49487f03dbec89e"
+ },
+ "rb-018-b-v01-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5397190,
+  "sha256": "9ab290cbc513e16e333d797cbb364d3ad6a478d6ffb152f1f062a64debbb2145"
+ },
  "rb-019-a-v03-9x16.mp4": {
   "tag": "media-v1",
   "size": 7617058,
@@ -1048,6 +1073,21 @@
   "tag": "media-v1",
   "size": 7499403,
   "sha256": "f19fd21ff6b1d532be093ba54097e18b8ae7ce14feade2fbb541d0fc28777c7e"
+ },
+ "rb-019-a-v08-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 7492224,
+  "sha256": "4e23426a451b1c87395d7fb7559bbedcf837270093c0c98bf98b1d572812ed81"
+ },
+ "rb-019-a-v08-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7463788,
+  "sha256": "b78636b646be80e30a22a22976b3d863d64496a44c638fd91c99c3fc7e7c988e"
+ },
+ "rb-019-b-v01-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5122640,
+  "sha256": "1fea72971723c611ecd303563628e90f322937847bc7aca5b2999f8c1f3cd337"
  },
  "remake-r1.mp4": {
   "tag": "media-v1",

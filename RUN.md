@@ -77,7 +77,7 @@
 
 ## ★ 13. Monday Night (RB-018)
 
-- **9:16** `rb-018-a-v07-9x16` (51.5 s): [web copy](https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v07-9x16.mp4) · [poster](https://cryptouprise.github.io/revboo-library/media/posters/rb-018-a-v07-9x16.jpg)
-- **4:5** `rb-018-a-v07-4x5` (51.5 s): [web copy](https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v07-4x5.mp4) · [poster](https://cryptouprise.github.io/revboo-library/media/posters/rb-018-a-v07-4x5.jpg)
+- **9:16** `rb-018-a-v09-9x16` (49.6 s): [web copy](https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v09-9x16.mp4) · [poster](https://cryptouprise.github.io/revboo-library/media/posters/rb-018-a-v09-9x16.jpg)
+- **4:5** `rb-018-a-v09-4x5` (49.6 s): [web copy](https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v09-4x5.mp4) · [poster](https://cryptouprise.github.io/revboo-library/media/posters/rb-018-a-v09-4x5.jpg)
 - Cover: video poster frame (no custom cover yet)
 

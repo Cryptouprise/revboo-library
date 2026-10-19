@@ -3735,7 +3735,11 @@
         "monday-night-draft-v2.mp4",
         "monday-night-final.mp4",
         "monday-night-final-v5.mp4",
-        "monday-night-final-4x5.mp4"
+        "monday-night-final-4x5.mp4",
+        "monday-night-final-v8.mp4",
+        "monday-night-final-v9.mp4",
+        "monday-night-final-v9-4x5.mp4",
+        "monday-night-short.mp4"
       ],
       "assets": [
         "flagship-v1-monday-night-draft",
@@ -3746,9 +3750,14 @@
         "rb-018-a-v06-9x16",
         "rb-018-a-v06b-9x16",
         "rb-018-a-v07-9x16",
-        "rb-018-a-v07-4x5"
+        "rb-018-a-v07-4x5",
+        "rb-018-a-v08-9x16",
+        "rb-018-a-v08-4x5",
+        "rb-018-a-v09-9x16",
+        "rb-018-a-v09-4x5",
+        "rb-018-b-v01-9x16"
       ],
-      "approved_asset_id": "rb-018-a-v07-9x16",
+      "approved_asset_id": "rb-018-a-v09-9x16",
       "created_by": "Grok",
       "last_edited_by": "Grok Bot",
       "agent_tags": [
@@ -3785,6 +3794,12 @@
           "agent": "Grok Bot",
           "action": "Filed the round-5 cut as Draft v6b; ★ Chase approved Monday Night v7 (round-6 rebuild) as the final: added as ★ Approved #13. approved_asset_id -> rb-018-a-v07-9x16 (+ 4:5 rb-018-a-v07-4x5).",
           "parent_asset_id": null
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "★ Chase approved Monday Night v9 (Oct 19, 2026, 7:00 AM MT): #13 now rb-018-a-v09-9x16 (+ 4:5 rb-018-a-v09-4x5); v07 superseded (Archived) and v08 filed as superseded Draft; 25 s short filed as pending review (rb-018-b-v01-9x16).",
+          "parent_asset_id": "rb-018-a-v07-9x16"
         }
       ],
       "collection_tag": "RevBoo Ads",
@@ -3792,13 +3807,13 @@
         "Ads"
       ],
       "approved_asset_ids": [
-        "rb-018-a-v07-9x16",
-        "rb-018-a-v07-4x5"
+        "rb-018-a-v09-9x16",
+        "rb-018-a-v09-4x5"
       ],
       "approved_rank": 13,
       "approved_star": "★",
       "approval_status": "★ Approved – Ready to Run",
-      "approved_note": "Monday Night final cut v7 (Oct 17, 2026; round-6 rebuild, 51.5 s; 9:16 + 4:5, 720p copies on the box) is the approved pick. Appended as #13 on approval; Chase can reorder. Earlier cuts v03-v06b stay in Drafts & Mockups."
+      "approved_note": "Monday Night final cut v9 (Oct 18, 2026; 49.6 s; 9:16 + 4:5, 720p copies on the box) is the approved pick (Chase, Oct 19, 7:00 AM MT), replacing v07 at #13. v03-v08 stay in Drafts & Mockups (v07/v08 superseded)."
     },
     {
       "concept_id": "RB-019",
@@ -3809,7 +3824,9 @@
       "aliases": [
         "the-set-draft-v1.mp4",
         "the-set-draft-v2.mp4",
-        "the-set-final.mp4"
+        "the-set-final.mp4",
+        "the-set-final-v8.mp4",
+        "the-set-short.mp4"
       ],
       "assets": [
         "flagship-v1-the-set-draft",
@@ -3818,7 +3835,10 @@
         "rb-019-a-v04-9x16",
         "rb-019-a-v05-9x16",
         "rb-019-a-v06-9x16",
-        "rb-019-a-v06-4x5"
+        "rb-019-a-v06-4x5",
+        "rb-019-a-v08-9x16",
+        "rb-019-a-v08-4x5",
+        "rb-019-b-v01-9x16"
       ],
       "approved_asset_id": "rb-019-a-v06-9x16",
       "created_by": "Grok",
@@ -3857,6 +3877,12 @@
           "agent": "Grok Bot",
           "action": "★ Chase approved The Set v6 as the final: added as ★ Approved #12. approved_asset_id -> rb-019-a-v06-9x16 (+ 4:5 rb-019-a-v06-4x5).",
           "parent_asset_id": null
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Filed final cut v8 (rb-019-a-v08-9x16/-4x5) and the 25 s short (rb-019-b-v01-9x16) as pending review; approved v06 (★ #12) unchanged.",
+          "parent_asset_id": "rb-019-a-v06-9x16"
         }
       ],
       "collection_tag": "RevBoo Ads",
@@ -9033,6 +9059,7 @@
       "parent_asset_id": "rb-018-a-v06b-9x16",
       "request": "Monday Night v6 rebuild plan (r6/REBUILD-PLAN.md), approved by Chase Oct 17 with 'spend the credits'; 45-credit ceiling.",
       "change_log": [
+        "SUPERSEDED by approved v09 (Chase, Oct 19, 2026, 7:00 AM MT); moved to Drafts & Mockups (Mockups · Flagship v7); kept, do not run. Approval record below is historical.",
         "★ APPROVED FINAL (final cut v7), Chase Fowler, Oct 17, 2026, 6:42 PM MT.",
         "Round 6 rebuild (plan edits/flagship-finals/work/r6/REBUILD-PLAN.md, approved by Chase): sideline-report and second reporter voice cut, m6 is the single announcer read over real motion (junker in gridlock, the pop-ups, junker in a dim garage, plate blurred); tumbleweed past the empty bench (cooler label painted out); new Kling 3.0 Pro shots: two players in plain orange helmets (no logos) jog out of the tunnel, press-box war room with real Revboo-made ads composited onto four tracked monitors, white Roadster lifts off the 50-yard line (garbled end-zone lettering smeared out); CapCut mark cropped off the exhaust clip; nose shield removed on every frame of the Revboo-hood supercar shot; no logo-on-black hold: the hood logo dissolves into the fire end clip with the Revboo wordmark persistent to the last frame and the offer large. 51.5 s."
       ],
@@ -9054,7 +9081,7 @@
       "source_asset_ids": [
         "rb-018-a-v06b-9x16"
       ],
-      "status": "Approved",
+      "status": "Archived",
       "qa": {
         "technical": "1080x1920 24fps H.264 CRF14 + AAC 256k; -14.2 LUFS integrated, true peak -1.1 dBFS.",
         "speech": "Single announcer voice (Brian) throughout; Whisper small.en transcript matches the script; captions re-timed to m6 word times.",
@@ -9100,6 +9127,12 @@
           "agent": "Grok Bot",
           "action": "Filed in the library and recorded Chase's approval: Monday Night v7 is the approved final (★ #13). Status Approved.",
           "parent_asset_id": "rb-018-a-v06b-9x16"
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Superseded by approved v09; removed from ★ #13, moved to Drafts & Mockups (status Archived). File kept.",
+          "parent_asset_id": "rb-018-a-v06b-9x16"
         }
       ]
     },
@@ -9121,6 +9154,7 @@
       "parent_asset_id": "rb-018-a-v07-9x16",
       "request": "Monday Night v6 rebuild plan (r6/REBUILD-PLAN.md), approved by Chase Oct 17 with 'spend the credits'; 45-credit ceiling.",
       "change_log": [
+        "SUPERSEDED by approved v09 (Chase, Oct 19, 2026, 7:00 AM MT); moved to Drafts & Mockups (Mockups · Flagship v7); kept, do not run. Approval record below is historical.",
         "★ APPROVED FINAL (final cut v7), Chase Fowler, Oct 17, 2026, 6:42 PM MT.",
         "Round 6 rebuild (plan edits/flagship-finals/work/r6/REBUILD-PLAN.md, approved by Chase): sideline-report and second reporter voice cut, m6 is the single announcer read over real motion (junker in gridlock, the pop-ups, junker in a dim garage, plate blurred); tumbleweed past the empty bench (cooler label painted out); new Kling 3.0 Pro shots: two players in plain orange helmets (no logos) jog out of the tunnel, press-box war room with real Revboo-made ads composited onto four tracked monitors, white Roadster lifts off the 50-yard line (garbled end-zone lettering smeared out); CapCut mark cropped off the exhaust clip; nose shield removed on every frame of the Revboo-hood supercar shot; no logo-on-black hold: the hood logo dissolves into the fire end clip with the Revboo wordmark persistent to the last frame and the offer large. 51.5 s."
       ],
@@ -9142,7 +9176,7 @@
       "source_asset_ids": [
         "rb-018-a-v07-9x16"
       ],
-      "status": "Approved",
+      "status": "Archived",
       "qa": {
         "technical": "1080x1350 24fps H.264 CRF16 + AAC 256k (audio copied from the 9:16); -14.2 LUFS.",
         "speech": "Single announcer voice (Brian) throughout; Whisper small.en transcript matches the script; captions re-timed to m6 word times.",
@@ -9188,6 +9222,653 @@
           "agent": "Grok Bot",
           "action": "Filed in the library and recorded Chase's approval (★ #13).",
           "parent_asset_id": "rb-018-a-v07-9x16"
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Superseded by approved v09; removed from ★ #13, moved to Drafts & Mockups (status Archived). File kept.",
+          "parent_asset_id": "rb-018-a-v07-9x16"
+        }
+      ]
+    },
+    "rb-018-a-v08-9x16": {
+      "concept_id": "RB-018",
+      "asset_id": "rb-018-a-v08-9x16",
+      "title": "Monday Night",
+      "kind": "ad",
+      "collection": "Revboo",
+      "advertiser": "RevBoo",
+      "audience": "Brands running paid social / media buyers",
+      "category": "Brand promo",
+      "aliases": [
+        "monday-night-final-v8.mp4"
+      ],
+      "branch": "A",
+      "revision": 8,
+      "format": "9x16",
+      "parent_asset_id": "rb-018-a-v07-9x16",
+      "request": "Chase, Oct 18: phone screens must move as one object with the phone (no slip), readable war-room monitors, cut the dead fire tail, persistent wordmark; <=200 credits.",
+      "change_log": [
+        "DRAFT (final cut v8), never approved; superseded by approved v09. Not approved to run.",
+        "Phone-screen fix pass on v7: screen ads locked to the phone-head players (Nano Banana Pro + Kling 3.0 Pro regen and edge-tracked re-paste), readable war-room monitors, dead fire tail cut, persistent wordmark. 49.6 s."
+      ],
+      "created_by": "Grok",
+      "last_edited_by": "Grok Bot",
+      "created_at": "2026-10-18T10:34:00-06:00",
+      "master_reference": "box:/workspace/revboo/edits/flagship-finals/monday-night-final-v8.mp4 (also -v8-720p, -v8-4x5, -v8-4x5-720p)",
+      "sha256": "03e93a729a02871336b5129674f356f79905e1bb988f7decb68cefcb92999e73",
+      "preview_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v08-9x16.mp4",
+      "native_dimensions": "1080x1920",
+      "export_dimensions": "1080x1920",
+      "duration_seconds": 49.62,
+      "script": "plan/FLAGSHIP-SCRIPTS-V2.md; plan + log edits/flagship-finals/work/r6/REBUILD-PLAN.md, r6/PROGRESS.md",
+      "verified_transcript": "Tonight's matchup: your ad from March versus a competitor who posts new ones every week. They've subbed in a new hook every play. You're on the same guy. He's tired. And he's scrolled out of bounds; didn't even make it past the first second. Meanwhile, the owner is still paying full price to keep him on the field. His coach is calling for a sub. The bench is empty. Why? Because making video is slow, the tools change monthly, and nobody's got time. Enter the Revboo bench: real people making four fresh ads a week. Test it until one breaks loose. Real editors. AI speed. Fresh ads every week. Keep your media buyer. Your ads deserve better creative. (faster-whisper small.en on the v7 mix, Oct 17)",
+      "hook": "Your ad from March vs. a competitor who posts new ones every week (football matchup).",
+      "offer": "First 2 ads free. Starting at $2k/month.",
+      "cta": "Real editors. AI speed. Fresh ads every week.",
+      "voice_model": "VO reused from draft v2 (Higgsfield Voiceover, announcer \"brian\"); no lipsync",
+      "source_asset_ids": [
+        "rb-018-a-v07-9x16"
+      ],
+      "status": "Draft",
+      "qa": {
+        "technical": "1080x1920 24fps H.264 CRF14 + AAC 256k; -14.2 LUFS integrated, true peak -1.1 dBFS.",
+        "speech": "Single announcer voice (Brian) throughout; Whisper small.en transcript matches the script; captions re-timed to m6 word times.",
+        "lip_sync_motion": "No lipsync shots in v7. New Kling shots QA'd frame by frame (S1 legs/hands, S2 screens/heads, S3 car).",
+        "branding_cta": "House Style C captions, one at a time, one orange accent word, never over faces. End card: persistent Revboo wordmark over the fire to the last frame, First 2 ads free / Starting at $2k/month large, no black hold.",
+        "full_playback": "Frames every 0.5 s on the whole cut + 0.1 s frame-steps and native crops through every phone shot; contact sheets in edits/flagship-finals/work/v8/qa (Oct 18).",
+        "mobile_readability": "Bright caption zones banded/frosted; 4:5 crop keeps top captions in frame.",
+        "remaining": [
+          "Superseded by v09; kept for the archive."
+        ]
+      },
+      "approval": null,
+      "rights_reuse": "AI-generated footage and Revboo-made mock ads; no third-party brands.",
+      "costs": {
+        "video": null,
+        "audio": null,
+        "edit": null,
+        "review": null
+      },
+      "cost_note": "v8 phone pass: see edits/flagship-finals/work/v8/PROGRESS.md.",
+      "live_platform_ids": [],
+      "agent_tags": [
+        "Grok"
+      ],
+      "history": [
+        {
+          "at": "2026-10-18T10:34:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Rendered v08-9x16.",
+          "parent_asset_id": "rb-018-a-v07-9x16"
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Filed in the library: Draft.",
+          "parent_asset_id": "rb-018-a-v07-9x16"
+        }
+      ]
+    },
+    "rb-018-a-v08-4x5": {
+      "concept_id": "RB-018",
+      "asset_id": "rb-018-a-v08-4x5",
+      "title": "Monday Night",
+      "kind": "ad",
+      "collection": "Revboo",
+      "advertiser": "RevBoo",
+      "audience": "Brands running paid social / media buyers",
+      "category": "Brand promo",
+      "aliases": [
+        "monday-night-final-v8-4x5.mp4"
+      ],
+      "branch": "A",
+      "revision": 8,
+      "format": "4x5",
+      "parent_asset_id": "rb-018-a-v08-9x16",
+      "request": "Chase, Oct 18: phone screens must move as one object with the phone (no slip), readable war-room monitors, cut the dead fire tail, persistent wordmark; <=200 credits.",
+      "change_log": [
+        "DRAFT (final cut v8, 4:5), never approved; superseded by approved v09."
+      ],
+      "created_by": "Grok",
+      "last_edited_by": "Grok Bot",
+      "created_at": "2026-10-18T10:37:00-06:00",
+      "master_reference": "box:/workspace/revboo/edits/flagship-finals/monday-night-final-v8-4x5.mp4 (also -v8-4x5-720p)",
+      "sha256": "10fc25e27eb13687dc0dff62549e138a33d88f2ed5210eb3dfa975ef9112757f",
+      "preview_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v08-4x5.mp4",
+      "native_dimensions": "1080x1350",
+      "export_dimensions": "1080x1350",
+      "duration_seconds": 49.62,
+      "script": "plan/FLAGSHIP-SCRIPTS-V2.md; plan + log edits/flagship-finals/work/r6/REBUILD-PLAN.md, r6/PROGRESS.md",
+      "verified_transcript": "Tonight's matchup: your ad from March versus a competitor who posts new ones every week. They've subbed in a new hook every play. You're on the same guy. He's tired. And he's scrolled out of bounds; didn't even make it past the first second. Meanwhile, the owner is still paying full price to keep him on the field. His coach is calling for a sub. The bench is empty. Why? Because making video is slow, the tools change monthly, and nobody's got time. Enter the Revboo bench: real people making four fresh ads a week. Test it until one breaks loose. Real editors. AI speed. Fresh ads every week. Keep your media buyer. Your ads deserve better creative. (faster-whisper small.en on the v7 mix, Oct 17)",
+      "hook": "Your ad from March vs. a competitor who posts new ones every week (football matchup).",
+      "offer": "First 2 ads free. Starting at $2k/month.",
+      "cta": "Real editors. AI speed. Fresh ads every week.",
+      "voice_model": "VO reused from draft v2 (Higgsfield Voiceover, announcer \"brian\"); no lipsync",
+      "source_asset_ids": [
+        "rb-018-a-v08-9x16"
+      ],
+      "status": "Draft",
+      "qa": {
+        "technical": "1080x1920 24fps H.264 CRF14 + AAC 256k; -14.2 LUFS integrated, true peak -1.1 dBFS.",
+        "speech": "Single announcer voice (Brian) throughout; Whisper small.en transcript matches the script; captions re-timed to m6 word times.",
+        "lip_sync_motion": "No lipsync shots in v7. New Kling shots QA'd frame by frame (S1 legs/hands, S2 screens/heads, S3 car).",
+        "branding_cta": "House Style C captions, one at a time, one orange accent word, never over faces. End card: persistent Revboo wordmark over the fire to the last frame, First 2 ads free / Starting at $2k/month large, no black hold.",
+        "full_playback": "Frames every 0.5 s on the whole cut + 0.1 s frame-steps and native crops through every phone shot; contact sheets in edits/flagship-finals/work/v8/qa (Oct 18).",
+        "mobile_readability": "Bright caption zones banded/frosted; 4:5 crop keeps top captions in frame.",
+        "remaining": [
+          "Superseded by v09; kept for the archive."
+        ]
+      },
+      "approval": null,
+      "rights_reuse": "AI-generated footage and Revboo-made mock ads; no third-party brands.",
+      "costs": {
+        "video": null,
+        "audio": null,
+        "edit": null,
+        "review": null
+      },
+      "cost_note": "v8 phone pass: see edits/flagship-finals/work/v8/PROGRESS.md.",
+      "live_platform_ids": [],
+      "agent_tags": [
+        "Grok"
+      ],
+      "history": [
+        {
+          "at": "2026-10-18T10:37:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Rendered v08-4x5.",
+          "parent_asset_id": "rb-018-a-v08-9x16"
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Filed in the library: Draft.",
+          "parent_asset_id": "rb-018-a-v08-9x16"
+        }
+      ]
+    },
+    "rb-018-a-v09-9x16": {
+      "concept_id": "RB-018",
+      "asset_id": "rb-018-a-v09-9x16",
+      "title": "Monday Night",
+      "kind": "ad",
+      "collection": "Revboo",
+      "advertiser": "RevBoo",
+      "audience": "Brands running paid social / media buyers",
+      "category": "Brand promo",
+      "aliases": [
+        "monday-night-final-v9.mp4"
+      ],
+      "branch": "A",
+      "revision": 9,
+      "format": "9x16",
+      "parent_asset_id": "rb-018-a-v08-9x16",
+      "request": "Chase, Oct 18: pay off the m6 junker-in-traffic: the Roadster lifts out of that same gridlock (with S3-style thruster jets) in place of the field liftoff; Chase approved v9 Oct 19, 2026, 7:00 AM MT.",
+      "change_log": [
+        "★ APPROVED FINAL (final cut v9), Chase Fowler, Oct 19, 2026, 7:00 AM MT.",
+        "v8 phone-screen pass plus the gridlock payoff: 42.26-44.67 s the field liftoff is replaced by the white Roadster firing white vapour thrusters and lifting out of the same gridlock as m6, junkers left stuck; caption 'Fresh ads every week' unchanged; only one liftoff in the ad. 49.6 s."
+      ],
+      "created_by": "Grok",
+      "last_edited_by": "Grok Bot",
+      "created_at": "2026-10-18T19:01:00-06:00",
+      "master_reference": "box:/workspace/revboo/edits/flagship-finals/monday-night-final-v9.mp4 (also -v9-720p, -v9-4x5, -v9-4x5-720p); build edits/flagship-finals/work/final_v9.py mn9",
+      "sha256": "e0a96e34141d6624a42f5bb1bf55d6389595f1cce564d567e982d1eb2d49e37b",
+      "preview_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v09-9x16.mp4",
+      "native_dimensions": "1080x1920",
+      "export_dimensions": "1080x1920",
+      "duration_seconds": 49.58,
+      "script": "plan/FLAGSHIP-SCRIPTS-V2.md; plan + log edits/flagship-finals/work/r6/REBUILD-PLAN.md, r6/PROGRESS.md",
+      "verified_transcript": "Tonight's matchup: your ad from March versus a competitor who posts new ones every week. They've subbed in a new hook every play. You're on the same guy. He's tired. And he's scrolled out of bounds; didn't even make it past the first second. Meanwhile, the owner is still paying full price to keep him on the field. His coach is calling for a sub. The bench is empty. Why? Because making video is slow, the tools change monthly, and nobody's got time. Enter the Revboo bench: real people making four fresh ads a week. Test it until one breaks loose. Real editors. AI speed. Fresh ads every week. Keep your media buyer. Your ads deserve better creative. (faster-whisper small.en on the v7 mix, Oct 17)",
+      "hook": "Your ad from March vs. a competitor who posts new ones every week (football matchup).",
+      "offer": "First 2 ads free. Starting at $2k/month.",
+      "cta": "Real editors. AI speed. Fresh ads every week.",
+      "voice_model": "VO reused from draft v2 (Higgsfield Voiceover, announcer \"brian\"); no lipsync",
+      "source_asset_ids": [
+        "rb-018-a-v08-9x16"
+      ],
+      "status": "Approved",
+      "qa": {
+        "technical": "1080x1920 24fps H.264 CRF14 + AAC 256k; -14.2 LUFS integrated, true peak -1.2 dBFS; audio padded to the video length (no truncation).",
+        "speech": "Same per-line announcer VO files as v7/v8 (Brian); VO, line timings and captions unchanged except the new shot under 'Fresh ads every week'.",
+        "lip_sync_motion": "No lipsync. Phone screens locked to the devices (v8 pass). New liftoff shot (Kling 3.0 Pro from a locked Nano Banana Pro frame of the m6 traffic plate) QA'd at 0.1 s with native crops: car shape stable, junkers static, no people, no readable plates/text.",
+        "branding_cta": "House Style C captions, one at a time, one orange accent word, never over faces. End card: persistent Revboo wordmark over the fire to the last frame, First 2 ads free / Starting at $2k/month large, no black hold.",
+        "full_playback": "0.5 s contact sheet of the whole ad + 0.1 s steps through the new liftoff and both cuts (9:16 and 4:5); edits/flagship-finals/work/v9/qa (Oct 18).",
+        "mobile_readability": "Bright caption zones banded/frosted; 4:5 crop keeps top captions in frame.",
+        "remaining": [
+          "Roadster climbs up and over the junker (high camera + tilt) rather than in place; vapour covers the junker from ~43.5 s.",
+          "m9 still opens on ~2 s of the standing player before the hood shot (unchanged from v7/v8).",
+          "Roadster is a Tesla design (no badge), same open question as the Flying Car drafts."
+        ]
+      },
+      "approval": {
+        "by": "Chase Fowler",
+        "at": "2026-10-19T07:00:00-06:00",
+        "sha256": "e0a96e34141d6624a42f5bb1bf55d6389595f1cce564d567e982d1eb2d49e37b",
+        "asset": "box:/workspace/revboo/edits/flagship-finals/monday-night-final-v9.mp4",
+        "evidence": "Chase approved Monday Night v9 for the Finals page on Oct 19, 2026 at 7:00 AM MT (relayed to Grok Bot): v9 replaces v07 as ★ #13 (9:16 + 4:5)."
+      },
+      "rights_reuse": "AI-generated footage and Revboo-made mock ads; no third-party brands.",
+      "costs": {
+        "video": null,
+        "audio": null,
+        "edit": null,
+        "review": null
+      },
+      "cost_note": "v9 liftoff: 19.50 Higgsfield credits (Nano Banana Pro start frame 2, Kling 3.0 Pro 8.75 test + 8.75 jets).",
+      "live_platform_ids": [],
+      "agent_tags": [
+        "Grok"
+      ],
+      "history": [
+        {
+          "at": "2026-10-18T19:01:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Rendered v09-9x16.",
+          "parent_asset_id": "rb-018-a-v08-9x16"
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Filed in the library: Approved.",
+          "parent_asset_id": "rb-018-a-v08-9x16"
+        }
+      ]
+    },
+    "rb-018-a-v09-4x5": {
+      "concept_id": "RB-018",
+      "asset_id": "rb-018-a-v09-4x5",
+      "title": "Monday Night",
+      "kind": "ad",
+      "collection": "Revboo",
+      "advertiser": "RevBoo",
+      "audience": "Brands running paid social / media buyers",
+      "category": "Brand promo",
+      "aliases": [
+        "monday-night-final-v9-4x5.mp4"
+      ],
+      "branch": "A",
+      "revision": 9,
+      "format": "4x5",
+      "parent_asset_id": "rb-018-a-v09-9x16",
+      "request": "Chase, Oct 18: pay off the m6 junker-in-traffic: the Roadster lifts out of that same gridlock (with S3-style thruster jets) in place of the field liftoff; Chase approved v9 Oct 19, 2026, 7:00 AM MT.",
+      "change_log": [
+        "★ APPROVED FINAL (final cut v9), Chase Fowler, Oct 19, 2026, 7:00 AM MT.",
+        "v8 phone-screen pass plus the gridlock payoff: 42.26-44.67 s the field liftoff is replaced by the white Roadster firing white vapour thrusters and lifting out of the same gridlock as m6, junkers left stuck; caption 'Fresh ads every week' unchanged; only one liftoff in the ad. 49.6 s."
+      ],
+      "created_by": "Grok",
+      "last_edited_by": "Grok Bot",
+      "created_at": "2026-10-18T19:02:00-06:00",
+      "master_reference": "box:/workspace/revboo/edits/flagship-finals/monday-night-final-v9-4x5.mp4 (also -v9-4x5-720p); make45_v9.py",
+      "sha256": "3587b9eda6adfd6ecb22a3ec078d194de6ea768312b35fb314577a484c02a23f",
+      "preview_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-a-v09-4x5.mp4",
+      "native_dimensions": "1080x1350",
+      "export_dimensions": "1080x1350",
+      "duration_seconds": 49.58,
+      "script": "plan/FLAGSHIP-SCRIPTS-V2.md; plan + log edits/flagship-finals/work/r6/REBUILD-PLAN.md, r6/PROGRESS.md",
+      "verified_transcript": "Tonight's matchup: your ad from March versus a competitor who posts new ones every week. They've subbed in a new hook every play. You're on the same guy. He's tired. And he's scrolled out of bounds; didn't even make it past the first second. Meanwhile, the owner is still paying full price to keep him on the field. His coach is calling for a sub. The bench is empty. Why? Because making video is slow, the tools change monthly, and nobody's got time. Enter the Revboo bench: real people making four fresh ads a week. Test it until one breaks loose. Real editors. AI speed. Fresh ads every week. Keep your media buyer. Your ads deserve better creative. (faster-whisper small.en on the v7 mix, Oct 17)",
+      "hook": "Your ad from March vs. a competitor who posts new ones every week (football matchup).",
+      "offer": "First 2 ads free. Starting at $2k/month.",
+      "cta": "Real editors. AI speed. Fresh ads every week.",
+      "voice_model": "VO reused from draft v2 (Higgsfield Voiceover, announcer \"brian\"); no lipsync",
+      "source_asset_ids": [
+        "rb-018-a-v09-9x16"
+      ],
+      "status": "Approved",
+      "qa": {
+        "technical": "1080x1350 24fps H.264 CRF16 + AAC (audio copied from the 9:16); -14.2 LUFS; liftoff span letterboxed so car, jets and caption stay in frame.",
+        "speech": "Same per-line announcer VO files as v7/v8 (Brian); VO, line timings and captions unchanged except the new shot under 'Fresh ads every week'.",
+        "lip_sync_motion": "No lipsync. Phone screens locked to the devices (v8 pass). New liftoff shot (Kling 3.0 Pro from a locked Nano Banana Pro frame of the m6 traffic plate) QA'd at 0.1 s with native crops: car shape stable, junkers static, no people, no readable plates/text.",
+        "branding_cta": "House Style C captions, one at a time, one orange accent word, never over faces. End card: persistent Revboo wordmark over the fire to the last frame, First 2 ads free / Starting at $2k/month large, no black hold.",
+        "full_playback": "0.5 s contact sheet of the whole ad + 0.1 s steps through the new liftoff and both cuts (9:16 and 4:5); edits/flagship-finals/work/v9/qa (Oct 18).",
+        "mobile_readability": "Bright caption zones banded/frosted; 4:5 crop keeps top captions in frame.",
+        "remaining": [
+          "Roadster climbs up and over the junker (high camera + tilt) rather than in place; vapour covers the junker from ~43.5 s.",
+          "m9 still opens on ~2 s of the standing player before the hood shot (unchanged from v7/v8).",
+          "Roadster is a Tesla design (no badge), same open question as the Flying Car drafts."
+        ]
+      },
+      "approval": {
+        "by": "Chase Fowler",
+        "at": "2026-10-19T07:00:00-06:00",
+        "sha256": "3587b9eda6adfd6ecb22a3ec078d194de6ea768312b35fb314577a484c02a23f",
+        "asset": "box:/workspace/revboo/edits/flagship-finals/monday-night-final-v9-4x5.mp4",
+        "evidence": "Chase approved Monday Night v9 for the Finals page on Oct 19, 2026 at 7:00 AM MT (relayed to Grok Bot): v9 replaces v07 as ★ #13 (9:16 + 4:5)."
+      },
+      "rights_reuse": "AI-generated footage and Revboo-made mock ads; no third-party brands.",
+      "costs": {
+        "video": null,
+        "audio": null,
+        "edit": null,
+        "review": null
+      },
+      "cost_note": "v9 liftoff: 19.50 Higgsfield credits (Nano Banana Pro start frame 2, Kling 3.0 Pro 8.75 test + 8.75 jets).",
+      "live_platform_ids": [],
+      "agent_tags": [
+        "Grok"
+      ],
+      "history": [
+        {
+          "at": "2026-10-18T19:02:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Rendered v09-4x5.",
+          "parent_asset_id": "rb-018-a-v09-9x16"
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Filed in the library: Approved.",
+          "parent_asset_id": "rb-018-a-v09-9x16"
+        }
+      ]
+    },
+    "rb-019-a-v08-9x16": {
+      "concept_id": "RB-019",
+      "asset_id": "rb-019-a-v08-9x16",
+      "title": "The Set",
+      "kind": "ad",
+      "collection": "Revboo",
+      "advertiser": "RevBoo",
+      "audience": "Brands running paid social / media buyers",
+      "category": "Brand promo",
+      "aliases": [
+        "the-set-final-v8.mp4"
+      ],
+      "branch": "A",
+      "revision": 8,
+      "format": "9x16",
+      "parent_asset_id": "rb-019-a-v06-9x16",
+      "request": "Chase, Oct 18: phone screens must move as one object with the phone; cut the dead fire tail; persistent end card.",
+      "change_log": [
+        "PENDING REVIEW (final cut v8); not approved. v06 stays the approved ★ #12."
+      ],
+      "created_by": "Grok",
+      "last_edited_by": "Grok Bot",
+      "created_at": "2026-10-18T10:55:00-06:00",
+      "master_reference": "box:/workspace/revboo/edits/flagship-finals/the-set-final-v8.mp4 (also -v8-720p, -v8-4x5, -v8-4x5-720p)",
+      "sha256": "a6ac981a0be9f92279f5224cfc883581a1be1354706aee31f3083531a80aa917",
+      "preview_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-019-a-v08-9x16.mp4",
+      "native_dimensions": "1080x1920",
+      "export_dimensions": "1080x1920",
+      "duration_seconds": 54.5,
+      "script": "plan/FLAGSHIP-SCRIPTS-V2.md; fix log edits/flagship-finals/work/FIX-PROGRESS.md (ROUND 4)",
+      "verified_transcript": "This is take 40 of one ad for one week. He's the writer, the actor, the editor, and the guy who has to run the business tomorrow. Every month there's a new tool that's supposed to make this easy. It never is. So the ad he finally made runs for two months. Customers stop seeing it. His media buyer keeps asking for something new to test. There's nothing. And every day the budget keeps paying for the ad everyone's tired of. So hand us the set. We're a real creative team. We write, shoot with AI, edit, and ship new ads every week. Every batch is tested. Losers get cut. Winners get more. That's how you find the next one faster. Real editors. AI speed. Fresh ads every week. Keep your media buyer. Your ads deserve better creative. (faster-whisper small.en on the mix, Oct 17)",
+      "hook": "Take forty of one ad for one week: the owner doing every job himself.",
+      "offer": "First 2 ads free. Starting at $2k/month.",
+      "cta": "Real editors. AI speed. Fresh ads every week.",
+      "voice_model": "VO reused from draft v2 (Higgsfield Voiceover); avatar lipsync Sync Lipsync 3 on Kling v3.0 clip",
+      "source_asset_ids": [
+        "rb-019-a-v06-9x16"
+      ],
+      "status": "Review",
+      "qa": {
+        "technical": "1080x1920 24fps H.264 CRF14 + AAC 256k; -14 LUFS integrated, true peak about -1.2 dBFS.",
+        "speech": "Whisper transcript matches script; no VO overlaps (checked span list).",
+        "lip_sync_motion": "Avatar lipsync checked by eye; acceptable at phone size.",
+        "branding_cta": "House Style C captions, one at a time, one orange accent word; end card First 2 ads free / $2k/month.",
+        "full_playback": "Frames every 0.5 s + 0.1 s frame-steps through every phone shot (Oct 18, edits/flagship-finals/work/v8/qa).",
+        "mobile_readability": "Bright/busy caption zones frosted; captions kept off faces.",
+        "remaining": [
+          "Pending Chase's review; v06 remains the approved The Set."
+        ]
+      },
+      "approval": null,
+      "rights_reuse": "AI-generated footage and Revboo-made mock ads; no third-party brands.",
+      "costs": {
+        "video": null,
+        "audio": null,
+        "edit": null,
+        "review": null
+      },
+      "cost_note": "See edits/flagship-finals/work/v8/PROGRESS.md.",
+      "live_platform_ids": [],
+      "agent_tags": [
+        "Grok"
+      ],
+      "history": [
+        {
+          "at": "2026-10-18T10:55:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Rendered v08-9x16.",
+          "parent_asset_id": "rb-019-a-v06-9x16"
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Filed in the library: Review.",
+          "parent_asset_id": "rb-019-a-v06-9x16"
+        }
+      ]
+    },
+    "rb-019-a-v08-4x5": {
+      "concept_id": "RB-019",
+      "asset_id": "rb-019-a-v08-4x5",
+      "title": "The Set",
+      "kind": "ad",
+      "collection": "Revboo",
+      "advertiser": "RevBoo",
+      "audience": "Brands running paid social / media buyers",
+      "category": "Brand promo",
+      "aliases": [
+        "the-set-final-v8-4x5.mp4"
+      ],
+      "branch": "A",
+      "revision": 8,
+      "format": "4x5",
+      "parent_asset_id": "rb-019-a-v08-9x16",
+      "request": "Chase, Oct 18: phone screens must move as one object with the phone; cut the dead fire tail; persistent end card.",
+      "change_log": [
+        "PENDING REVIEW (final cut v8, 4:5); not approved."
+      ],
+      "created_by": "Grok",
+      "last_edited_by": "Grok Bot",
+      "created_at": "2026-10-18T10:56:00-06:00",
+      "master_reference": "box:/workspace/revboo/edits/flagship-finals/the-set-final-v8-4x5.mp4 (also -v8-4x5-720p)",
+      "sha256": "57005432f0ad44f0ff62ba96391fb25e784a9bbc411ef8d9ff174eafa07625fb",
+      "preview_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-019-a-v08-4x5.mp4",
+      "native_dimensions": "1080x1350",
+      "export_dimensions": "1080x1350",
+      "duration_seconds": 54.5,
+      "script": "plan/FLAGSHIP-SCRIPTS-V2.md; fix log edits/flagship-finals/work/FIX-PROGRESS.md (ROUND 4)",
+      "verified_transcript": "This is take 40 of one ad for one week. He's the writer, the actor, the editor, and the guy who has to run the business tomorrow. Every month there's a new tool that's supposed to make this easy. It never is. So the ad he finally made runs for two months. Customers stop seeing it. His media buyer keeps asking for something new to test. There's nothing. And every day the budget keeps paying for the ad everyone's tired of. So hand us the set. We're a real creative team. We write, shoot with AI, edit, and ship new ads every week. Every batch is tested. Losers get cut. Winners get more. That's how you find the next one faster. Real editors. AI speed. Fresh ads every week. Keep your media buyer. Your ads deserve better creative. (faster-whisper small.en on the mix, Oct 17)",
+      "hook": "Take forty of one ad for one week: the owner doing every job himself.",
+      "offer": "First 2 ads free. Starting at $2k/month.",
+      "cta": "Real editors. AI speed. Fresh ads every week.",
+      "voice_model": "VO reused from draft v2 (Higgsfield Voiceover); avatar lipsync Sync Lipsync 3 on Kling v3.0 clip",
+      "source_asset_ids": [
+        "rb-019-a-v08-9x16"
+      ],
+      "status": "Review",
+      "qa": {
+        "technical": "1080x1920 24fps H.264 CRF14 + AAC 256k; -14 LUFS integrated, true peak about -1.2 dBFS.",
+        "speech": "Whisper transcript matches script; no VO overlaps (checked span list).",
+        "lip_sync_motion": "Avatar lipsync checked by eye; acceptable at phone size.",
+        "branding_cta": "House Style C captions, one at a time, one orange accent word; end card First 2 ads free / $2k/month.",
+        "full_playback": "Frames every 0.5 s + 0.1 s frame-steps through every phone shot (Oct 18, edits/flagship-finals/work/v8/qa).",
+        "mobile_readability": "Bright/busy caption zones frosted; captions kept off faces.",
+        "remaining": [
+          "Pending Chase's review; v06 remains the approved The Set."
+        ]
+      },
+      "approval": null,
+      "rights_reuse": "AI-generated footage and Revboo-made mock ads; no third-party brands.",
+      "costs": {
+        "video": null,
+        "audio": null,
+        "edit": null,
+        "review": null
+      },
+      "cost_note": "See edits/flagship-finals/work/v8/PROGRESS.md.",
+      "live_platform_ids": [],
+      "agent_tags": [
+        "Grok"
+      ],
+      "history": [
+        {
+          "at": "2026-10-18T10:56:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Rendered v08-4x5.",
+          "parent_asset_id": "rb-019-a-v08-9x16"
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Filed in the library: Review.",
+          "parent_asset_id": "rb-019-a-v08-9x16"
+        }
+      ]
+    },
+    "rb-018-b-v01-9x16": {
+      "concept_id": "RB-018",
+      "asset_id": "rb-018-b-v01-9x16",
+      "title": "Monday Night",
+      "kind": "ad",
+      "collection": "Revboo",
+      "advertiser": "RevBoo",
+      "audience": "Brands running paid social / media buyers",
+      "category": "Brand promo",
+      "aliases": [
+        "shorts/monday-night-short.mp4"
+      ],
+      "branch": "B",
+      "revision": 1,
+      "format": "9x16",
+      "parent_asset_id": "rb-018-a-v07-9x16",
+      "request": "Made Oct 17 on a misread of 'make them a 10' (short cutdown).",
+      "change_log": [
+        "PENDING REVIEW: 25 s cutdown (branch B), not approved, do not run."
+      ],
+      "created_by": "Grok",
+      "last_edited_by": "Grok Bot",
+      "created_at": "2026-10-17T21:07:00-06:00",
+      "master_reference": "box:/workspace/revboo/edits/flagship-finals/shorts/monday-night-short.mp4 (also -720p, -4x5, -4x5-720p)",
+      "sha256": "45a45f1fc0d8504ede236ac28fd512a8dfcb864a889ad719fb2581416c35dc54",
+      "preview_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-018-b-v01-9x16.mp4",
+      "native_dimensions": "1080x1920",
+      "export_dimensions": "1080x1920",
+      "duration_seconds": 24.83,
+      "script": "plan/FLAGSHIP-SCRIPTS-V2.md; plan + log edits/flagship-finals/work/r6/REBUILD-PLAN.md, r6/PROGRESS.md",
+      "hook": "Your ad from March vs. a competitor who posts new ones every week (football matchup).",
+      "offer": "First 2 ads free. Starting at $2k/month.",
+      "cta": "Real editors. AI speed. Fresh ads every week.",
+      "voice_model": "VO reused from draft v2 (Higgsfield Voiceover, announcer \"brian\"); no lipsync",
+      "source_asset_ids": [
+        "rb-018-a-v07-9x16"
+      ],
+      "status": "Review",
+      "qa": {
+        "technical": "1080x1920 24fps H.264 CRF14 + AAC 256k; -14.2 LUFS integrated, true peak -1.1 dBFS.",
+        "speech": "Single announcer voice (Brian) throughout; Whisper small.en transcript matches the script; captions re-timed to m6 word times.",
+        "lip_sync_motion": "No lipsync shots in v7. New Kling shots QA'd frame by frame (S1 legs/hands, S2 screens/heads, S3 car).",
+        "branding_cta": "House Style C captions, one at a time, one orange accent word, never over faces. End card: persistent Revboo wordmark over the fire to the last frame, First 2 ads free / Starting at $2k/month large, no black hold.",
+        "full_playback": "Contact sheets reviewed at render time (Oct 17).",
+        "mobile_readability": "Bright caption zones banded/frosted; 4:5 crop keeps top captions in frame.",
+        "remaining": [
+          "Pending Chase's review; made on a misread (he asked for full-length 10/10 versions)."
+        ]
+      },
+      "approval": null,
+      "rights_reuse": "AI-generated footage and Revboo-made mock ads; no third-party brands.",
+      "costs": {
+        "video": null,
+        "audio": null,
+        "edit": null,
+        "review": null
+      },
+      "cost_note": "No new generation spend recorded.",
+      "live_platform_ids": [],
+      "agent_tags": [
+        "Grok"
+      ],
+      "history": [
+        {
+          "at": "2026-10-17T21:07:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Rendered v01-9x16.",
+          "parent_asset_id": "rb-018-a-v07-9x16"
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Filed in the library: Review.",
+          "parent_asset_id": "rb-018-a-v07-9x16"
+        }
+      ]
+    },
+    "rb-019-b-v01-9x16": {
+      "concept_id": "RB-019",
+      "asset_id": "rb-019-b-v01-9x16",
+      "title": "The Set",
+      "kind": "ad",
+      "collection": "Revboo",
+      "advertiser": "RevBoo",
+      "audience": "Brands running paid social / media buyers",
+      "category": "Brand promo",
+      "aliases": [
+        "shorts/the-set-short.mp4"
+      ],
+      "branch": "B",
+      "revision": 1,
+      "format": "9x16",
+      "parent_asset_id": "rb-019-a-v06-9x16",
+      "request": "Made Oct 17 on a misread of 'make them a 10' (short cutdown).",
+      "change_log": [
+        "PENDING REVIEW: 25 s cutdown (branch B), not approved, do not run."
+      ],
+      "created_by": "Grok",
+      "last_edited_by": "Grok Bot",
+      "created_at": "2026-10-17T21:00:00-06:00",
+      "master_reference": "box:/workspace/revboo/edits/flagship-finals/shorts/the-set-short.mp4 (also -720p, -4x5, -4x5-720p)",
+      "sha256": "2e709cc9d85b98f429637272c57ab51d6abc6d5789d019382206f3e4709774ce",
+      "preview_url": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/rb-019-b-v01-9x16.mp4",
+      "native_dimensions": "1080x1920",
+      "export_dimensions": "1080x1920",
+      "duration_seconds": 23.38,
+      "script": "plan/FLAGSHIP-SCRIPTS-V2.md; fix log edits/flagship-finals/work/FIX-PROGRESS.md (ROUND 4)",
+      "hook": "Take forty of one ad for one week: the owner doing every job himself.",
+      "offer": "First 2 ads free. Starting at $2k/month.",
+      "cta": "Real editors. AI speed. Fresh ads every week.",
+      "voice_model": "VO reused from draft v2 (Higgsfield Voiceover); avatar lipsync Sync Lipsync 3 on Kling v3.0 clip",
+      "source_asset_ids": [
+        "rb-019-a-v06-9x16"
+      ],
+      "status": "Review",
+      "qa": {
+        "technical": "1080x1920 24fps H.264 CRF14 + AAC 256k; -14 LUFS integrated, true peak about -1.2 dBFS.",
+        "speech": "Whisper transcript matches script; no VO overlaps (checked span list).",
+        "lip_sync_motion": "Avatar lipsync checked by eye; acceptable at phone size.",
+        "branding_cta": "House Style C captions, one at a time, one orange accent word; end card First 2 ads free / $2k/month.",
+        "full_playback": "Contact sheets reviewed at render time (Oct 17).",
+        "mobile_readability": "Bright/busy caption zones frosted; captions kept off faces.",
+        "remaining": [
+          "Pending Chase's review; made on a misread (he asked for full-length 10/10 versions)."
+        ]
+      },
+      "approval": null,
+      "rights_reuse": "AI-generated footage and Revboo-made mock ads; no third-party brands.",
+      "costs": {
+        "video": null,
+        "audio": null,
+        "edit": null,
+        "review": null
+      },
+      "cost_note": "No new generation spend recorded.",
+      "live_platform_ids": [],
+      "agent_tags": [
+        "Grok"
+      ],
+      "history": [
+        {
+          "at": "2026-10-17T21:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Rendered v01-9x16.",
+          "parent_asset_id": "rb-019-a-v06-9x16"
+        },
+        {
+          "at": "2026-10-19T07:00:00-06:00",
+          "agent": "Grok Bot",
+          "action": "Filed in the library: Review.",
+          "parent_asset_id": "rb-019-a-v06-9x16"
         }
       ]
     }
@@ -9408,15 +10089,15 @@
       "concept_id": "RB-018",
       "title": "Monday Night",
       "asset_ids": [
-        "rb-018-a-v07-9x16",
-        "rb-018-a-v07-4x5"
+        "rb-018-a-v09-9x16",
+        "rb-018-a-v09-4x5"
       ],
       "cover_ids": [],
       "approved_by": "Chase Fowler",
-      "approved_at": "2026-10-17T18:42:00-06:00",
+      "approved_at": "2026-10-19T07:00:00-06:00",
       "status": "★ Approved – Ready to Run",
       "fix_in_progress": false,
-      "note": "Monday Night final cut v7 (Oct 17, 2026; round-6 rebuild, 51.5 s; 9:16 + 4:5, 720p copies on the box) is the approved pick. Appended as #13 on approval; Chase can reorder. Earlier cuts v03-v06b stay in Drafts & Mockups."
+      "note": "Monday Night final cut v9 (Oct 18, 2026; 49.6 s; 9:16 + 4:5, 720p copies on the box) is the approved pick (Chase, Oct 19, 2026, 7:00 AM MT), replacing v07. Earlier cuts v03-v08 stay in Drafts & Mockups (v07/v08 superseded)."
     }
   ]
 }
