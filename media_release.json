@@ -14,6 +14,21 @@
   "size": 3097811,
   "sha256": "f61a149c5cf95a20690daafae3997725f32260f1577882976faed7c15f1cd9b6"
  },
+ "advantage-heating-guy-math-2-flash-sale-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5568790,
+  "sha256": "a164ca3d739b7512cc2d6271398c12beea5e09856c1e983c67be9d79453171a7"
+ },
+ "advantage-heating-i-ll-call-tomorrow-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5567939,
+  "sha256": "764e262a089eace92a47047d3ba7f6f5f3b13d8926ce02c366fb928e42aa8756"
+ },
+ "advantage-heating-nobody-knows-we-do-plumbing-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5599425,
+  "sha256": "39b232543341bc07d1b83eade0d247117b168a3d0f04c879136a6ae4c799ac50"
+ },
  "assist-01-dave-grok.mp4": {
   "tag": "media-v1",
   "size": 842686,
@@ -329,6 +344,16 @@
   "size": 5343401,
   "sha256": "848514fcafaa8a87e1be23563b0511eea4afa17a022d70f9542a1973b8a1b308"
  },
+ "freezing-man-in-parka-on-couch.mp4": {
+  "tag": "media-v1",
+  "size": 690866,
+  "sha256": "545b8123cb7b69d829282957eb36fedf352de32e7947161bae6081a32e2c1a1c"
+ },
+ "fridge-magnet-logo-push-in.mp4": {
+  "tag": "media-v1",
+  "size": 421037,
+  "sha256": "43fac35160cb890a58837b6f41dccbf31abbaa216c1e865d1e864af37fb74d2c"
+ },
  "furnace-captioned-4x5-v1-MASTER.mp4": {
   "tag": "media-v1",
   "size": 12845551,
@@ -401,6 +426,11 @@
   "tag": "media-v1",
   "size": 5554315,
   "sha256": "5c4773903e1c0bda753741386d839e3696a4a0ebab7d877579c383d743abc107"
+ },
+ "guy-math-whiteboard-in-kitchen.mp4": {
+  "tag": "media-v1",
+  "size": 488961,
+  "sha256": "347efe9627c33bd0cef4c9016b840395549b264a9af475f85d463ee7ed0bb658"
  },
  "gym-owner-box-jump-fail-onto-mat.mp4": {
   "tag": "media-v1",
@@ -559,6 +589,11 @@
   "tag": "media-v1",
   "size": 704914,
   "sha256": "a66ffb2e4d20776c46eba1d1568bd91ca7a03418ea798544ae38e5a1a0e15495"
+ },
+ "kiddie-pool-heatwave-backyard.mp4": {
+  "tag": "media-v1",
+  "size": 735491,
+  "sha256": "f6a4c2f46565ff002151e83b15d97e22b356db1fcce5622df53e2a2df661a4d9"
  },
  "kinetic-type-reel-take1.mp4": {
   "tag": "media-v1",
@@ -1365,5 +1400,15 @@
   "tag": "media-v1",
   "size": 1048622,
   "sha256": "fb37174ffdd84878266857be3df852545142842b0e1af3a006032fcc5619afab"
+ },
+ "warm-house-relief-beanie-toss.mp4": {
+  "tag": "media-v1",
+  "size": 689328,
+  "sha256": "2a3aad2d661ce35b4a44e8bd2ae20a04a479c001967c5e9f06c537f8ffa2cb8d"
+ },
+ "woman-plunging-flooded-toilet.mp4": {
+  "tag": "media-v1",
+  "size": 726785,
+  "sha256": "3d9eedddb67e1c588da5707a1696058797b82f182f40e374561dfcb421bb1164"
  }
 }

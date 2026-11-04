@@ -1685,6 +1685,48 @@
       "title": "Flying Car · Gridlock",
       "version": "draft v2 (Oct 17)",
       "category": "Mockups · Flying Car"
+    },
+    {
+      "id": "advantage-heating-i-ll-call-tomorrow-v1",
+      "src": "/workspace/revboo/research/advantage-heating/finals/AH-01-ill-call-tomorrow.mp4",
+      "brand": "HVAC Samples",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Sequel to their #1 heatwave skit: furnace dies, he stalls, finally calls.",
+      "date_override": [
+        "Nov 3, 2026",
+        "2026-11-03T00:00:00"
+      ],
+      "group": "Advantage Heating – I'll Call Tomorrow",
+      "title": "Advantage Heating – I'll Call Tomorrow",
+      "version": "v1",
+      "category": "Comedy/skit"
+    },
+    {
+      "id": "advantage-heating-nobody-knows-we-do-plumbing-v1",
+      "src": "/workspace/revboo/research/advantage-heating/finals/AH-02-nobody-knows-we-do-plumbing.mp4",
+      "brand": "HVAC Samples",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Plumbing-launch skit with fridge-magnet logo payoff.",
+      "date_override": [
+        "Nov 3, 2026",
+        "2026-11-03T00:00:00"
+      ],
+      "group": "Advantage Heating – Nobody Knows We Do Plumbing",
+      "title": "Advantage Heating – Nobody Knows We Do Plumbing",
+      "version": "v1",
+      "category": "Comedy/skit"
+    },
+    {
+      "id": "advantage-heating-guy-math-2-flash-sale-v1",
+      "src": "/workspace/revboo/research/advantage-heating/finals/AH-03-guy-math-2-flash-sale.mp4",
+      "brand": "HVAC Samples",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Guy Math sequel leading with the furnace flash-sale price.",
+      "date_override": [
+        "Nov 3, 2026",
+        "2026-11-03T00:00:00"
+      ],
+      "group": "Advantage Heating – Guy Math 2 Flash Sale",
+      "title": "Advantage Heating – Guy Math 2 Flash Sale",
+      "version": "v1",
+      "category": "Comedy/skit"
     }
   ],
   "clips": [
@@ -2571,6 +2613,108 @@
         "Transitions/FX"
       ],
       "used_in": []
+    },
+    {
+      "id": "freezing-man-in-parka-on-couch",
+      "src": "/workspace/revboo/research/advantage-heating/gen/v1_parka.mp4",
+      "brand": "HVAC Samples",
+      "note": "Higgsfield Kling 3.0, 5s 9:16, made Nov 3 2026 4:51-4:53 PM MT for Advantage Heating spec.",
+      "date_override": [
+        "Nov 3, 2026",
+        "2026-11-03T00:00:00"
+      ],
+      "name": "Freezing man in parka on couch",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads"
+      ]
+    },
+    {
+      "id": "woman-plunging-flooded-toilet",
+      "src": "/workspace/revboo/research/advantage-heating/gen/v2_toilet.mp4",
+      "brand": "HVAC Samples",
+      "note": "Higgsfield Kling 3.0, 5s 9:16, made Nov 3 2026 4:51-4:53 PM MT for Advantage Heating spec.",
+      "date_override": [
+        "Nov 3, 2026",
+        "2026-11-03T00:00:00"
+      ],
+      "name": "Woman plunging flooded toilet",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads"
+      ]
+    },
+    {
+      "id": "fridge-magnet-logo-push-in",
+      "src": "/workspace/revboo/research/advantage-heating/gen/v3_magnet.mp4",
+      "brand": "HVAC Samples",
+      "note": "Higgsfield Kling 3.0, 5s 9:16, made Nov 3 2026 4:51-4:53 PM MT for Advantage Heating spec.",
+      "date_override": [
+        "Nov 3, 2026",
+        "2026-11-03T00:00:00"
+      ],
+      "name": "Fridge magnet logo push-in",
+      "categories": [
+        "Brand cards & Logo"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads"
+      ]
+    },
+    {
+      "id": "warm-house-relief-beanie-toss",
+      "src": "/workspace/revboo/research/advantage-heating/gen/v4_warm.mp4",
+      "brand": "HVAC Samples",
+      "note": "Higgsfield Kling 3.0, 5s 9:16, made Nov 3 2026 4:51-4:53 PM MT for Advantage Heating spec.",
+      "date_override": [
+        "Nov 3, 2026",
+        "2026-11-03T00:00:00"
+      ],
+      "name": "Warm house relief, beanie toss",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads"
+      ]
+    },
+    {
+      "id": "guy-math-whiteboard-in-kitchen",
+      "src": "/workspace/revboo/research/advantage-heating/gen/v5_guymath.mp4",
+      "brand": "HVAC Samples",
+      "note": "Higgsfield Kling 3.0, 5s 9:16, made Nov 3 2026 4:51-4:53 PM MT for Advantage Heating spec.",
+      "date_override": [
+        "Nov 3, 2026",
+        "2026-11-03T00:00:00"
+      ],
+      "name": "Guy math whiteboard in kitchen",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads"
+      ]
+    },
+    {
+      "id": "kiddie-pool-heatwave-backyard",
+      "src": "/workspace/revboo/research/advantage-heating/gen/v6_pool.mp4",
+      "brand": "HVAC Samples",
+      "note": "Higgsfield Kling 3.0, 5s 9:16, made Nov 3 2026 4:51-4:53 PM MT for Advantage Heating spec.",
+      "date_override": [
+        "Nov 3, 2026",
+        "2026-11-03T00:00:00"
+      ],
+      "name": "Kiddie pool heatwave backyard",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads"
+      ]
     }
   ]
 }
