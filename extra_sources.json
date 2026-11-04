@@ -1690,7 +1690,7 @@
       "id": "advantage-heating-i-ll-call-tomorrow-v1",
       "src": "/workspace/revboo/research/advantage-heating/finals/AH-01-ill-call-tomorrow.mp4",
       "brand": "HVAC Samples",
-      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Sequel to their #1 heatwave skit: furnace dies, he stalls, finally calls.",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Sequel to their #1 heatwave skit: furnace dies, he stalls, finally calls. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props.",
       "date_override": [
         "Nov 3, 2026",
         "2026-11-03T00:00:00"
@@ -1704,7 +1704,7 @@
       "id": "advantage-heating-nobody-knows-we-do-plumbing-v1",
       "src": "/workspace/revboo/research/advantage-heating/finals/AH-02-nobody-knows-we-do-plumbing.mp4",
       "brand": "HVAC Samples",
-      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Plumbing-launch skit with fridge-magnet logo payoff.",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Plumbing-launch skit with fridge-magnet logo payoff. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props.",
       "date_override": [
         "Nov 3, 2026",
         "2026-11-03T00:00:00"
@@ -1716,15 +1716,15 @@
     },
     {
       "id": "advantage-heating-guy-math-2-flash-sale-v1",
-      "src": "/workspace/revboo/research/advantage-heating/finals/AH-03-guy-math-2-flash-sale.mp4",
+      "src": "/workspace/revboo/research/advantage-heating/finals/AH-03-penguin.mp4",
       "brand": "HVAC Samples",
-      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Guy Math sequel leading with the furnace flash-sale price.",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Guy Math sequel leading with the furnace flash-sale price. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Reworked as PENGUIN version (HV-001 'Fire the Penguin' premise); previous Guy Math 2 cut kept as release asset advantage-heating-guy-math-2-flash-sale-v1-guymath-backup.mp4.",
       "date_override": [
         "Nov 3, 2026",
         "2026-11-03T00:00:00"
       ],
-      "group": "Advantage Heating – Guy Math 2 Flash Sale",
-      "title": "Advantage Heating – Guy Math 2 Flash Sale",
+      "group": "Advantage Heating – Fire the Penguin Flash Sale",
+      "title": "Advantage Heating – Fire the Penguin Flash Sale",
       "version": "v1",
       "category": "Comedy/skit"
     }
