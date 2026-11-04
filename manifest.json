@@ -31,7 +31,7 @@
       "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/advantage-heating-guy-math-2-flash-sale-v1.mp4",
       "poster": "media/posters/advantage-heating-guy-math-2-flash-sale-v1.jpg",
       "status": "final",
-      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Guy Math sequel leading with the furnace flash-sale price. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Rev2 Nov 4 2026: captions default to TOP safe zone (y 290+), engine/caption_place.py avoids faces, hands, phones/held objects, props and action; zero hard overlaps. Reworked as PENGUIN version (HV-001 'Fire the Penguin' premise); previous Guy Math 2 cut kept as release asset advantage-heating-guy-math-2-flash-sale-v1-guymath-backup.mp4.",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Guy Math sequel leading with the furnace flash-sale price. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Rev2 Nov 4 2026: captions default to TOP safe zone (y 290+), engine/caption_place.py avoids faces, hands, phones/held objects, props and action; zero hard overlaps. Rev3: busy shots use an 'inset' (shot scaled down over a blurred fill) for top caption headroom; all captions in safe/top band, 0 violations. Reworked as PENGUIN version (HV-001 'Fire the Penguin' premise); previous Guy Math 2 cut kept as release asset advantage-heating-guy-math-2-flash-sale-v1-guymath-backup.mp4.",
       "source": "/workspace/revboo/research/advantage-heating/finals/AH-03-penguin.mp4",
       "size_mb": 5.6,
       "file": "media/finals/advantage-heating-guy-math-2-flash-sale-v1.mp4"
@@ -51,7 +51,7 @@
       "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/advantage-heating-nobody-knows-we-do-plumbing-v1.mp4",
       "poster": "media/posters/advantage-heating-nobody-knows-we-do-plumbing-v1.jpg",
       "status": "final",
-      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Plumbing-launch skit with fridge-magnet logo payoff. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Rev2 Nov 4 2026: captions default to TOP safe zone (y 290+), engine/caption_place.py avoids faces, hands, phones/held objects, props and action; zero hard overlaps.",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Plumbing-launch skit with fridge-magnet logo payoff. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Rev2 Nov 4 2026: captions default to TOP safe zone (y 290+), engine/caption_place.py avoids faces, hands, phones/held objects, props and action; zero hard overlaps. Rev3: busy shots use an 'inset' (shot scaled down over a blurred fill) for top caption headroom; all captions in safe/top band, 0 violations.",
       "source": "/workspace/revboo/research/advantage-heating/finals/AH-02-nobody-knows-we-do-plumbing.mp4",
       "size_mb": 5.4,
       "file": "media/finals/advantage-heating-nobody-knows-we-do-plumbing-v1.mp4"
@@ -71,7 +71,7 @@
       "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/advantage-heating-i-ll-call-tomorrow-v1.mp4",
       "poster": "media/posters/advantage-heating-i-ll-call-tomorrow-v1.jpg",
       "status": "final",
-      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Sequel to their #1 heatwave skit: furnace dies, he stalls, finally calls. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Rev2 Nov 4 2026: captions default to TOP safe zone (y 290+), engine/caption_place.py avoids faces, hands, phones/held objects, props and action; zero hard overlaps.",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Sequel to their #1 heatwave skit: furnace dies, he stalls, finally calls. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Rev2 Nov 4 2026: captions default to TOP safe zone (y 290+), engine/caption_place.py avoids faces, hands, phones/held objects, props and action; zero hard overlaps. Rev3: busy shots use an 'inset' (shot scaled down over a blurred fill) for top caption headroom; all captions in safe/top band, 0 violations.",
       "source": "/workspace/revboo/research/advantage-heating/finals/AH-01-ill-call-tomorrow.mp4",
       "size_mb": 5.4,
       "file": "media/finals/advantage-heating-i-ll-call-tomorrow-v1.mp4"
