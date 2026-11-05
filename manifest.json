@@ -27,11 +27,11 @@
       "height": 1920,
       "date": "Nov 3, 2026",
       "datetime": "2026-11-03T00:00:00",
-      "duration": 29.8,
+      "duration": 28.4,
       "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/advantage-heating-guy-math-2-flash-sale-v1.mp4",
       "poster": "media/posters/advantage-heating-guy-math-2-flash-sale-v1.jpg",
       "status": "final",
-      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Guy Math sequel leading with the furnace flash-sale price. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Rev2 Nov 4 2026: captions default to TOP safe zone (y 290+), engine/caption_place.py avoids faces, hands, phones/held objects, props and action; zero hard overlaps. Rev3: busy shots use an 'inset' (shot scaled down over a blurred fill) for top caption headroom; all captions in safe/top band, 0 violations. Reworked as PENGUIN version (HV-001 'Fire the Penguin' premise); previous Guy Math 2 cut kept as release asset advantage-heating-guy-math-2-flash-sale-v1-guymath-backup.mp4.",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Guy Math sequel leading with the furnace flash-sale price. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Reworked as PENGUIN version (HV-001 'Fire the Penguin' premise); previous Guy Math 2 cut kept as release asset advantage-heating-guy-math-2-flash-sale-v1-guymath-backup.mp4.",
       "source": "/workspace/revboo/research/advantage-heating/finals/AH-03-penguin.mp4",
       "size_mb": 5.6,
       "file": "media/finals/advantage-heating-guy-math-2-flash-sale-v1.mp4"
@@ -47,13 +47,13 @@
       "height": 1920,
       "date": "Nov 3, 2026",
       "datetime": "2026-11-03T00:00:00",
-      "duration": 29.8,
+      "duration": 28.6,
       "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/advantage-heating-nobody-knows-we-do-plumbing-v1.mp4",
       "poster": "media/posters/advantage-heating-nobody-knows-we-do-plumbing-v1.jpg",
       "status": "final",
-      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Plumbing-launch skit with fridge-magnet logo payoff. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Rev2 Nov 4 2026: captions default to TOP safe zone (y 290+), engine/caption_place.py avoids faces, hands, phones/held objects, props and action; zero hard overlaps. Rev3: busy shots use an 'inset' (shot scaled down over a blurred fill) for top caption headroom; all captions in safe/top band, 0 violations.",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Plumbing-launch skit with fridge-magnet logo payoff. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props.",
       "source": "/workspace/revboo/research/advantage-heating/finals/AH-02-nobody-knows-we-do-plumbing.mp4",
-      "size_mb": 5.4,
+      "size_mb": 5.6,
       "file": "media/finals/advantage-heating-nobody-knows-we-do-plumbing-v1.mp4"
     },
     {
@@ -67,13 +67,13 @@
       "height": 1920,
       "date": "Nov 3, 2026",
       "datetime": "2026-11-03T00:00:00",
-      "duration": 28.0,
+      "duration": 26.8,
       "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/advantage-heating-i-ll-call-tomorrow-v1.mp4",
       "poster": "media/posters/advantage-heating-i-ll-call-tomorrow-v1.jpg",
       "status": "final",
-      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Sequel to their #1 heatwave skit: furnace dies, he stalls, finally calls. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props. Rev2 Nov 4 2026: captions default to TOP safe zone (y 290+), engine/caption_place.py avoids faces, hands, phones/held objects, props and action; zero hard overlaps. Rev3: busy shots use an 'inset' (shot scaled down over a blurred fill) for top caption headroom; all captions in safe/top band, 0 violations.",
+      "note": "Advantage Heating (Salem OR) prospect spec ad, built Nov 3 2026 from their Meta B-roll + Higgsfield Kling 3.0 clips. Not sent to prospect. Sequel to their #1 heatwave skit: furnace dies, he stalls, finally calls. Rev Nov 4 2026: end card/VO now 503-393-5315 (published main number); captions auto-placed clear of faces/props.",
       "source": "/workspace/revboo/research/advantage-heating/finals/AH-01-ill-call-tomorrow.mp4",
-      "size_mb": 5.4,
+      "size_mb": 5.6,
       "file": "media/finals/advantage-heating-i-ll-call-tomorrow-v1.mp4"
     },
     {
@@ -3043,6 +3043,68 @@
     }
   ],
   "clips": [
+    {
+      "id": "diy-duct-tape-sink-pipe",
+      "brand": "HVAC Samples",
+      "name": "DIY guy duct-taping leaky sink pipe",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads (unused so far)"
+      ],
+      "note": "Higgsfield Kling 3.0, 3s 9:16 (1076x1924), made Nov 4 2026 2:06 PM MT; not yet used in an AH render on the box.",
+      "date": "Nov 4, 2026",
+      "datetime": "2026-11-04T00:00:00",
+      "duration": 3.0,
+      "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/diy-duct-tape-sink-pipe.mp4",
+      "poster": "media/posters/diy-duct-tape-sink-pipe.jpg",
+      "source": "/workspace/revboo/assets/Generic/hf_20261104_210635_50fc57ff-d687-42a0-85f9-1a51f3d9e50e.mp4",
+      "size_mb": 0.42,
+      "file": "media/clips/diy-duct-tape-sink-pipe.mp4"
+    },
+    {
+      "id": "penguin-tech-fired-walks-out",
+      "brand": "HVAC Samples",
+      "name": "Penguin-suit tech fired, walks out with box (warm room)",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads",
+        "AH-03 Fire the Penguin"
+      ],
+      "note": "Higgsfield Kling 3.0, 5s 9:16 (716x1284), made Nov 4 2026 8:20 AM MT for Advantage Heating spec.",
+      "date": "Nov 4, 2026",
+      "datetime": "2026-11-04T00:00:00",
+      "duration": 5.0,
+      "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/penguin-tech-fired-walks-out.mp4",
+      "poster": "media/posters/penguin-tech-fired-walks-out.jpg",
+      "source": "/workspace/revboo/assets/Generic/hf_20261104_152040_da2ab807-b0c9-4bdc-ae71-6254aa057f3c.mp4",
+      "size_mb": 0.52,
+      "file": "media/clips/penguin-tech-fired-walks-out.mp4"
+    },
+    {
+      "id": "penguin-tech-thumbs-up-cold-house",
+      "brand": "HVAC Samples",
+      "name": "Penguin-suit tech thumbs-up at furnace, freezing homeowner",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads",
+        "AH-03 Fire the Penguin"
+      ],
+      "note": "Higgsfield Kling 3.0, 5s 9:16 (716x1284), made Nov 4 2026 8:20 AM MT for Advantage Heating spec.",
+      "date": "Nov 4, 2026",
+      "datetime": "2026-11-04T00:00:00",
+      "duration": 5.0,
+      "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/penguin-tech-thumbs-up-cold-house.mp4",
+      "poster": "media/posters/penguin-tech-thumbs-up-cold-house.jpg",
+      "source": "/workspace/revboo/assets/Generic/hf_20261104_152037_4a91c102-2cc4-433c-abba-08e5f8e0a478.mp4",
+      "size_mb": 0.54,
+      "file": "media/clips/penguin-tech-thumbs-up-cold-house.mp4"
+    },
     {
       "id": "kiddie-pool-heatwave-backyard",
       "brand": "HVAC Samples",

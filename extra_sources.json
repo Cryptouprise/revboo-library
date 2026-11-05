@@ -2715,6 +2715,59 @@
       "used_in": [
         "Advantage Heating spec ads"
       ]
+    },
+    {
+      "id": "penguin-tech-thumbs-up-cold-house",
+      "src": "/workspace/revboo/assets/Generic/hf_20261104_152037_4a91c102-2cc4-433c-abba-08e5f8e0a478.mp4",
+      "brand": "HVAC Samples",
+      "note": "Higgsfield Kling 3.0, 5s 9:16 (716x1284), made Nov 4 2026 8:20 AM MT for Advantage Heating spec.",
+      "date_override": [
+        "Nov 4, 2026",
+        "2026-11-04T00:00:00"
+      ],
+      "name": "Penguin-suit tech thumbs-up at furnace, freezing homeowner",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads",
+        "AH-03 Fire the Penguin"
+      ]
+    },
+    {
+      "id": "penguin-tech-fired-walks-out",
+      "src": "/workspace/revboo/assets/Generic/hf_20261104_152040_da2ab807-b0c9-4bdc-ae71-6254aa057f3c.mp4",
+      "brand": "HVAC Samples",
+      "note": "Higgsfield Kling 3.0, 5s 9:16 (716x1284), made Nov 4 2026 8:20 AM MT for Advantage Heating spec.",
+      "date_override": [
+        "Nov 4, 2026",
+        "2026-11-04T00:00:00"
+      ],
+      "name": "Penguin-suit tech fired, walks out with box (warm room)",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads",
+        "AH-03 Fire the Penguin"
+      ]
+    },
+    {
+      "id": "diy-duct-tape-sink-pipe",
+      "src": "/workspace/revboo/assets/Generic/hf_20261104_210635_50fc57ff-d687-42a0-85f9-1a51f3d9e50e.mp4",
+      "brand": "HVAC Samples",
+      "note": "Higgsfield Kling 3.0, 3s 9:16 (1076x1924), made Nov 4 2026 2:06 PM MT; not yet used in an AH render on the box.",
+      "date_override": [
+        "Nov 4, 2026",
+        "2026-11-04T00:00:00"
+      ],
+      "name": "DIY guy duct-taping leaky sink pipe",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Advantage Heating spec ads (unused so far)"
+      ]
     }
   ]
 }

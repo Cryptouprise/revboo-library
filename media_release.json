@@ -1,1419 +1,1434 @@
 {
-  "ad-autopsy-v1.mp4": {
-    "tag": "media-v1",
-    "size": 2703168,
-    "sha256": "ad12e5ce1227986c7f702a7424a647fc551b0fb37af747c601fef3677e866ad5"
-  },
-  "ad-autopsy-v2.mp4": {
-    "tag": "media-v1",
-    "size": 2407767,
-    "sha256": "61802e7eb5712605f36de608cc4f989c16c27c96f6d85bfedaaef5ac994232fb"
-  },
-  "ad-autopsy-v3.mp4": {
-    "tag": "media-v1",
-    "size": 3097811,
-    "sha256": "f61a149c5cf95a20690daafae3997725f32260f1577882976faed7c15f1cd9b6"
-  },
-  "advantage-heating-guy-math-2-flash-sale-v1-guymath-backup.mp4": {
-    "tag": "media-v1",
-    "size": 5777125,
-    "sha256": "6be2e7751767ade20fcaf3457ebd3eb45106608418401a1ebabc9245e809b261"
-  },
-  "advantage-heating-guy-math-2-flash-sale-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5524885,
-    "sha256": "2374a7b1eb3a2bac0c9a6e171b9254801d266ebfc583666bf5c4678aa31f0a6b"
-  },
-  "advantage-heating-i-ll-call-tomorrow-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5226717,
-    "sha256": "e117b83f6042e169fffc18eeaea7b4f230bcd795980e851dc103745f7e8c9033"
-  },
-  "advantage-heating-nobody-knows-we-do-plumbing-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4862127,
-    "sha256": "105fabc3be8c2a4d1e067d24f8ff2003a6f1d3c50bc622d7013bec42f14b2870"
-  },
-  "assist-01-dave-grok.mp4": {
-    "tag": "media-v1",
-    "size": 842686,
-    "sha256": "e316e137d518d8a7bab267069c8fad4159b216121287801eca37a5455f06498b"
-  },
-  "assist-01-dave-vertical.mp4": {
-    "tag": "media-v1",
-    "size": 1382699,
-    "sha256": "0969a747e9d6b6cb8e70b63c0a944d8d1e68ecf73d27227c980c6b77e208c9fb"
-  },
-  "assist-01-dave.mp4": {
-    "tag": "media-v1",
-    "size": 1676814,
-    "sha256": "36f87570746ff899a98b0cd921c7593a5f6182c904067e78cf99644a7f2b955c"
-  },
-  "assist-02-mug-their-line-grok.mp4": {
-    "tag": "media-v1",
-    "size": 1041862,
-    "sha256": "c7ec60a308551e8c6da7084ff01992a939468c82c8a4df169ec83cbd4d19f359"
-  },
-  "assist-02-sayno.mp4": {
-    "tag": "media-v1",
-    "size": 1517069,
-    "sha256": "18ea109db5ed9a7f72896839165fb4ee7c823f5eff2fed9f8c12f016c4c5fec2"
-  },
-  "assist-03-office-mom-grok.mp4": {
-    "tag": "media-v1",
-    "size": 940136,
-    "sha256": "27c67bed3a3688eb7d71d5c2182711e868ab37e0e4e7e1a8cb16949c06888b5e"
-  },
-  "assist-03-oneone.mp4": {
-    "tag": "media-v1",
-    "size": 1717143,
-    "sha256": "97345ebb1b7c59d34a235abf22b592ba95f20f1a70e6f8a5cac8e765fe4a6b76"
-  },
-  "assist-04-ai.mp4": {
-    "tag": "media-v1",
-    "size": 1286486,
-    "sha256": "8efbd4204516be9e8cd20e56cf515c24357541dfba7ad16070b20445cb3068cf"
-  },
-  "assist-05-matched.mp4": {
-    "tag": "media-v1",
-    "size": 1692995,
-    "sha256": "f21d0017e85701245bfb905c544b24c449c0a805aaad898fa935ff23b6e9bbf3"
-  },
-  "assist-dave-official-301697.mp4": {
-    "tag": "media-v1",
-    "size": 1950319,
-    "sha256": "16e401e6227d1b3c01099b0ee8a2994ccd5f208039d323ed20d6821601814827"
-  },
-  "assist-dave-official-days.mp4": {
-    "tag": "media-v1",
-    "size": 1952553,
-    "sha256": "0076234de95291d39ff36386940838efd008eef1f2e870486f9816989f6162f3"
-  },
-  "assist-dave-official-gmsd.mp4": {
-    "tag": "media-v1",
-    "size": 1956304,
-    "sha256": "b37269323261081c1266deacde5032163b90a6dc1b54cd5bcbb30008e3c6d0c9"
-  },
-  "assist-dave-official-unfair.mp4": {
-    "tag": "media-v1",
-    "size": 1944952,
-    "sha256": "b78d38a4acde0fa01e86e523298bb9d2e3a77a89eb8deedf3f003baf61139b36"
-  },
-  "assist-dave-overlay-301k.mp4": {
-    "tag": "media-v1",
-    "size": 1951985,
-    "sha256": "dbac5c0c0c9677bda5c9f4048b224cef8fccadd0521533b0fd141232663f440f"
-  },
-  "assist-dave-overlay-hepeat.mp4": {
-    "tag": "media-v1",
-    "size": 1946587,
-    "sha256": "d0721113735c45de0dd9c47a05504ae094097cb786cc7dc440ce546292a6b3e2"
-  },
-  "assist-dave-overlay-their-line.mp4": {
-    "tag": "media-v1",
-    "size": 1948001,
-    "sha256": "a0e140fa047fbaa4f681247e2e4cd20c1916faef0c2c815d6af20d1a0cc51c72"
-  },
-  "athlete-slams-battle-ropes-orange-rim-light.mp4": {
-    "tag": "media-v1",
-    "size": 733040,
-    "sha256": "4c76cfa18f8b9b52606d4084f12fb7cb4fecfc7aca1d8b7baa343d98b3adec92"
-  },
-  "attorney-buttons-jacket-dark-premium-office.mp4": {
-    "tag": "media-v1",
-    "size": 438935,
-    "sha256": "3da240e07d23100110d280a0ceaaf6d585002a8c1de3b0df3f919ba81af092ef"
-  },
-  "before-the-paperwork-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4432796,
-    "sha256": "7cee503d51ecc89a3c87cb37ad7c103c5bb825e591aeaa153e9eaf60d901af05"
-  },
-  "billboard-lawyer-covered-in-pigeons-blank-billboard.mp4": {
-    "tag": "media-v1",
-    "size": 325671,
-    "sha256": "dd939892cd6d957666dff5ac65091cf93d888acf2cb7d2100b60711ed7cf9b23"
-  },
-  "blast-furnace-take1.mp4": {
-    "tag": "media-v1",
-    "size": 3402389,
-    "sha256": "945adbdf9854e45127bb63bab83b05f2a325e1638b90f31b6e197a04134695c0"
-  },
-  "blast-furnace-take2.mp4": {
-    "tag": "media-v1",
-    "size": 3363492,
-    "sha256": "236da934d4ccf400d3c8407069dcf22c5e913bf3dcd7b7af86c587c05fa7087b"
-  },
-  "calm-attorney-consultation-reassuring-smile.mp4": {
-    "tag": "media-v1",
-    "size": 292816,
-    "sha256": "a0df6bf5471a56ad9a3cab88e7797405482905f74cf6eddb779eeb1474cd35d4"
-  },
-  "car.mp4": {
-    "tag": "media-v1",
-    "size": 256888,
-    "sha256": "ad26d8e0ef94de1061a01b1b9bddd8c5aed0acbeb6986e156774230afe50c303"
-  },
-  "chalk-hands-clap-dust-cloud-grip-barbell-macro.mp4": {
-    "tag": "media-v1",
-    "size": 1440770,
-    "sha256": "921eacac55bc5a42dcd6ccad24ac1d9ae130e93f925f591635e5053d54f8d23b"
-  },
-  "chase-asset1.mp4": {
-    "tag": "media-v1",
-    "size": 896940,
-    "sha256": "97cf06faea2ae280249a483fb7ce2387922857b606b6d10e5de6f50a87a9b542"
-  },
-  "chase-asset2.mp4": {
-    "tag": "media-v1",
-    "size": 652537,
-    "sha256": "e5c662ddb64f09bbe3d5f6a38f26a63ff0c766a02a2a66c2e7356fe99541c7bf"
-  },
-  "chase-card-exhaust-light-streaks.mp4": {
-    "tag": "media-v1",
-    "size": 1319745,
-    "sha256": "a026580421383274d2987fc433aabf4281645e123f0c9396161b4ba7ec01e2d8"
-  },
-  "chase-card-logo-explodes-lightning.mp4": {
-    "tag": "media-v1",
-    "size": 960833,
-    "sha256": "6571c069bc1d5fe8363929f4d5895fc73b6d257e0113cf10341d248c65cab5e7"
-  },
-  "chase-card-monolith-fire-to-supercar.mp4": {
-    "tag": "media-v1",
-    "size": 1174408,
-    "sha256": "058f4c50535ae1cf110148e6f0991ad0f66b5ed0ac4f48dc9641ef5a9ac16609"
-  },
-  "chase-card-monolith-play-button-burst.mp4": {
-    "tag": "media-v1",
-    "size": 1317509,
-    "sha256": "df0d29fd7107f7a66a30a67fc72cd380fb833fcf1d343cf86329de038ff4878b"
-  },
-  "chase-card-r-monolith-push-in.mp4": {
-    "tag": "media-v1",
-    "size": 753065,
-    "sha256": "05666c65f426c859b6216d681ddad2d2ed8a1a6dff991d05c2534299fbbb8281"
-  },
-  "cheesy-car-salesman-shouting-fisheye.mp4": {
-    "tag": "media-v1",
-    "size": 809369,
-    "sha256": "3e0e08033185a0ecad7ca38f3e5fc92c90518eae1d22dfc1aa3202764adad05f"
-  },
-  "clayton-jones-serious-experience-15s.mp4": {
-    "tag": "media-v1",
-    "size": 3220261,
-    "sha256": "68ab4c328f12900fba40e6a621ca3d7ad9d8affbdb4170d5230e3a5a6e427f29"
-  },
-  "clayton-jones-serious-experience-5s-office.mp4": {
-    "tag": "media-v1",
-    "size": 1159464,
-    "sha256": "1da83bff50dd45b47037074a880a649f45a7470e354d510a744f4d653045eac8"
-  },
-  "clayton-jones-serious-experience-5s.mp4": {
-    "tag": "media-v1",
-    "size": 1088750,
-    "sha256": "a55b70fc0359ebf614af245fcec9bb6098f08b0b49367c587c9c8c6b40fed1a5"
-  },
-  "clone-war-room.mp4": {
-    "tag": "media-v1",
-    "size": 3356494,
-    "sha256": "ca5b56a43f9696533f03a12b0f1f915ceda083a5af5358874c2f9d7c2c093c75"
-  },
-  "coach-arms-crossed-confident-nod-dark-gym.mp4": {
-    "tag": "media-v1",
-    "size": 273769,
-    "sha256": "395e1666f69613194045b8d91a59bf03e9ad278ca40876dbb7f8d76aad46d349"
-  },
-  "counselor-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5388045,
-    "sha256": "5811806ef9ea10d535385984e3e38d456bf129b944e197426dcff0f0b41ba641"
-  },
-  "counselor-v2.mp4": {
-    "tag": "media-v1",
-    "size": 5541528,
-    "sha256": "32b92cd8f07f47dc66889024234e4ee77fdf128326bd8695ef5a3f759f635363"
-  },
-  "crowson-alaska-15s-call-today.mp4": {
-    "tag": "media-v1",
-    "size": 4856782,
-    "sha256": "aa68450af3f8178da5fbb6f4ed17da249f48741206e9f7373d0f6f0acfdb43c1"
-  },
-  "crowson-alaska-15s-text-beats.mp4": {
-    "tag": "media-v1",
-    "size": 5569548,
-    "sha256": "027a42e5b0d1fc5ea39c613f00730873584366fee5bb4290b5fe9abd2dde4b61"
-  },
-  "crowson-alaska-5s-semi.mp4": {
-    "tag": "media-v1",
-    "size": 1557520,
-    "sha256": "051dcda5803b5c5ca150ce4287230ec065938fd0576d70cca9f812241a207055"
-  },
-  "crowson-alaska-5s.mp4": {
-    "tag": "media-v1",
-    "size": 1118152,
-    "sha256": "d3139fba2ed3174c37575f2ded28e0752897a5bedc1ed45d7af03684f10063da"
-  },
-  "davis-truck-accident-15s.mp4": {
-    "tag": "media-v1",
-    "size": 3332404,
-    "sha256": "627e92cb9260fcbdb2a69fb3f463c822c67d7bb9691a0c21dfb61ce28584bd16"
-  },
-  "davis-truck-accident-5s-chicago.mp4": {
-    "tag": "media-v1",
-    "size": 1251041,
-    "sha256": "52b577a93a50ce20ea963838bd5ad7a47fb811e50cbbfd41aeb79d64c202ff30"
-  },
-  "davis-truck-accident-5s.mp4": {
-    "tag": "media-v1",
-    "size": 1115547,
-    "sha256": "a310cc834645398aa91d0825f105d22b07285fcd971c600e84c3a7bb001f23ef"
-  },
-  "deadpan-woman-on-exercise-bike-stares-at-camera.mp4": {
-    "tag": "media-v1",
-    "size": 293754,
-    "sha256": "4a6128c395cae0008fe63846afef003d0c47f259e6a1001631ab78e82b60ccbb"
-  },
-  "er-operating-room-phone-on-the-table-push-in.mp4": {
-    "tag": "media-v1",
-    "size": 802564,
-    "sha256": "320ab9fc16a81ddfe9c392cb64cda54939608b0badf30c0c00943f7fc1ff0ac1"
-  },
-  "finger-taps-blank-white-phone-screen.mp4": {
-    "tag": "media-v1",
-    "size": 328852,
-    "sha256": "d6d7df7a9ea0230bd016fdd5a495f927956f4570824a0d3997dc7ed4a0c502cd"
-  },
-  "flagship-v1-every-genre-draft.mp4": {
-    "tag": "media-v1",
-    "size": 5368126,
-    "sha256": "67c65b8b59e361232135d75872abb3ab6b4c465c6d6ea20220e65032db25e3bf"
-  },
-  "flagship-v1-monday-night-draft.mp4": {
-    "tag": "media-v1",
-    "size": 5383089,
-    "sha256": "9cca4068e459a5be55f31f4fe5204fd03928a9cad2e7609036f5baab0edde78c"
-  },
-  "flagship-v1-planet-ad-draft.mp4": {
-    "tag": "media-v1",
-    "size": 5452219,
-    "sha256": "8bc7905ba74884b63433d23a355d40075fd274c4cd8a428bf4c64c73a6315e41"
-  },
-  "flagship-v1-the-set-draft.mp4": {
-    "tag": "media-v1",
-    "size": 7593617,
-    "sha256": "7f6b2a3704e8160eb5b380d71612f1342c611dece7415687862bf7ee44b69f43"
-  },
-  "flagship-v2-monday-night-draft.mp4": {
-    "tag": "media-v1",
-    "size": 6688416,
-    "sha256": "0bbb3f794e8aaefddf1fe3437149b69e8b42de13a7a118e230fb55b2fe10cca8"
-  },
-  "flagship-v2-planet-ad-draft.mp4": {
-    "tag": "media-v1",
-    "size": 5390168,
-    "sha256": "00036c54f0c02852cdfeb8267162529780a3dceb344ef7ddfae450fb857843de"
-  },
-  "flagship-v2-the-set-draft.mp4": {
-    "tag": "media-v1",
-    "size": 7284949,
-    "sha256": "629734dc2ee3d7fae38bc150271ffa94c3b9301a6a6e40e0c43c4ec9288e2157"
-  },
-  "flying-car-fumes-draft-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5386992,
-    "sha256": "94d6a60bcb5f02f9993c69163766c3c1fd5baa771c1a1bb769db91e79d3106b6"
-  },
-  "flying-car-fumes-draft-v2.mp4": {
-    "tag": "media-v1",
-    "size": 5409261,
-    "sha256": "04de599ff7cb3dc7308d542efa932518684fba5669543bf57296d71896dcd2c5"
-  },
-  "flying-car-gridlock-draft-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5391375,
-    "sha256": "f2642cdafe2b400b489f869f04a1b1b5c4a2c673a646592154d66b2a265d5dbe"
-  },
-  "flying-car-gridlock-draft-v2.mp4": {
-    "tag": "media-v1",
-    "size": 5418137,
-    "sha256": "27099afbf5d94baf921ce563f5018f99a287d4850e07f9d7b1eda260c96c8632"
-  },
-  "flying-car-reveal-draft-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5306016,
-    "sha256": "49249a19f59a88c720a87f9d0fd8132da4dfcac4c90d0562bf78af3f19966a3b"
-  },
-  "flying-car-reveal-draft-v2.mp4": {
-    "tag": "media-v1",
-    "size": 5343401,
-    "sha256": "848514fcafaa8a87e1be23563b0511eea4afa17a022d70f9542a1973b8a1b308"
-  },
-  "freezing-man-in-parka-on-couch.mp4": {
-    "tag": "media-v1",
-    "size": 690866,
-    "sha256": "545b8123cb7b69d829282957eb36fedf352de32e7947161bae6081a32e2c1a1c"
-  },
-  "fridge-magnet-logo-push-in.mp4": {
-    "tag": "media-v1",
-    "size": 421037,
-    "sha256": "43fac35160cb890a58837b6f41dccbf31abbaa216c1e865d1e864af37fb74d2c"
-  },
-  "furnace-captioned-4x5-v1-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 12845551,
-    "sha256": "998df66d6010502fc31e55c937a62982858833cb77d765e13754ae169c40af80",
-    "master": true
-  },
-  "furnace-captioned-4x5-v1.mp4": {
-    "tag": "media-v1",
-    "size": 3848732,
-    "sha256": "9fb04b50510443daa4509ab7be9038376f28ac0c5e7d6b1dc56f5b14455e9601"
-  },
-  "furnace-captioned-9x16-hookcover-v1-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 14201955,
-    "sha256": "b5a1660045541a5255d66bde3491646eff609b1dcd31e83249585d5a0aa860e3",
-    "master": true
-  },
-  "furnace-captioned-9x16-hookcover-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4147728,
-    "sha256": "24b08294717d0437e777a04e94000dabb60a17a73c76ccfe0068941958699922"
-  },
-  "furnace-captioned-9x16-v1-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 15036451,
-    "sha256": "b6cfde6c74286864256e7c9b0166b7cc59541f375636ec9146485806f51b4554",
-    "master": true
-  },
-  "furnace-captioned-9x16-v1.mp4": {
-    "tag": "media-v1",
-    "size": 3851278,
-    "sha256": "a9367103c94ed00e5c21ba6939ee4fbf6ef0a36609fc87a2245e013013472ef2"
-  },
-  "grave-g1.mp4": {
-    "tag": "media-v1",
-    "size": 971113,
-    "sha256": "300dfedc394c1e7d540fca4c68b4ca7f5e620d833d99d50d239cf4f74121a106"
-  },
-  "grave-g2.mp4": {
-    "tag": "media-v1",
-    "size": 296857,
-    "sha256": "423fd62bedee0aef9ccbc9bc11ae82812cd3d4755fd65032cd9a57e4809b5fa6"
-  },
-  "grave-g3.mp4": {
-    "tag": "media-v1",
-    "size": 762824,
-    "sha256": "9c7df75f0a8fced1e9b6fac4eb9c5b2c057351af01da458228ed72ef1bd55d01"
-  },
-  "grave-g4.mp4": {
-    "tag": "media-v1",
-    "size": 815940,
-    "sha256": "9e8ae543d1ac0bf9f967b6587502f2c4e405185f720e2d57caff7ff2156d2fc1"
-  },
-  "grave-g5.mp4": {
-    "tag": "media-v1",
-    "size": 633763,
-    "sha256": "c77bd8f3b4acef3bbffdba8e8488b783d33bab6d98e50e33144345aa937a32ac"
-  },
-  "grave-g6.mp4": {
-    "tag": "media-v1",
-    "size": 569932,
-    "sha256": "ee94b76d4c41d11b2c6904012a1f3e70020390d17b78c1e40aa1b7c4d2877d5a"
-  },
-  "graveyard-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5149404,
-    "sha256": "432de94eb910429d6c1db157d6f3ed782b1353b7f9c0c3f176e1b80cf7303f9e"
-  },
-  "graveyard-v2.mp4": {
-    "tag": "media-v1",
-    "size": 5554315,
-    "sha256": "5c4773903e1c0bda753741386d839e3696a4a0ebab7d877579c383d743abc107"
-  },
-  "guy-math-whiteboard-in-kitchen.mp4": {
-    "tag": "media-v1",
-    "size": 488961,
-    "sha256": "347efe9627c33bd0cef4c9016b840395549b264a9af475f85d463ee7ed0bb658"
-  },
-  "gym-owner-box-jump-fail-onto-mat.mp4": {
-    "tag": "media-v1",
-    "size": 382011,
-    "sha256": "a6035253789a648779cb6eaf0a7e0940f98a0da9c3f60d648073fc17865c0eec"
-  },
-  "gym-owner-flat-on-mat-gives-weak-thumbs-up.mp4": {
-    "tag": "media-v1",
-    "size": 288823,
-    "sha256": "7c90b01dd50b4bbff2acd4809ace5e988458f33d6fe4c78e38f89dd29b121922"
-  },
-  "gym-owner-flexes-leans-on-exercise-ball-faceplants-out-of-frame.mp4": {
-    "tag": "media-v1",
-    "size": 550181,
-    "sha256": "e6a33c241ae144b49ccbb3d0b863afa773a04913fd45e6bcf02be59d930fa320"
-  },
-  "hf-aerial-new-townhomes-old-house.mp4": {
-    "tag": "media-v1",
-    "size": 1114163,
-    "sha256": "7fc844556d08844fcbf04c1cf026520056cb4a08370c6ff92a73b838aed2fad9"
-  },
-  "hf-car-night-hand-hold.mp4": {
-    "tag": "media-v1",
-    "size": 286033,
-    "sha256": "708a4a1ee2080e2ffc80816b65d61d7df955fa178b65e5aac6dd014eafef3ae9"
-  },
-  "hf-consult-before-the-paperwork.mp4": {
-    "tag": "media-v1",
-    "size": 580094,
-    "sha256": "554b139610e4ec9d0ae6d27bde9b5ab1191900a3bef1f385648c6a6f300e9813"
-  },
-  "hf-contract-keys-handshake-kitchen.mp4": {
-    "tag": "media-v1",
-    "size": 638685,
-    "sha256": "e9e2587e97988e81e36597ab978217e663a03af90f7cd2bc8152ee0f4b155b95"
-  },
-  "hf-data-wall-rising-gold-chart.mp4": {
-    "tag": "media-v1",
-    "size": 1006330,
-    "sha256": "9d82716b3145e50ec28f1602f1e826f086e412efa7426fe36b00748dbc5a6913"
-  },
-  "hf-excavator-tears-down-old-house.mp4": {
-    "tag": "media-v1",
-    "size": 794419,
-    "sha256": "d181f0ab0a1a4d3b9bab6abbca760f230eb9fb109ef73f6ae5f80c8fa2d42254"
-  },
-  "hf-hands-close-folder-phone.mp4": {
-    "tag": "media-v1",
-    "size": 558597,
-    "sha256": "b963324c269a8bf8098cd0044dd7a92e0c4739f5af36f08e71555bf6674fcf84"
-  },
-  "hf-hands-sort-accident-paperwork.mp4": {
-    "tag": "media-v1",
-    "size": 587264,
-    "sha256": "7a4ba796923d4e594611db76f021c3cd562a899a367821e19368c8bf65dc8673"
-  },
-  "hf-hard-hat-gloves-workbench.mp4": {
-    "tag": "media-v1",
-    "size": 549300,
-    "sha256": "98320ff099108675902611202efdee4930bda3d1d382e88bd5a2fbb06798bc2a"
-  },
-  "hf-kitchen-wrist-brace.mp4": {
-    "tag": "media-v1",
-    "size": 198345,
-    "sha256": "e807b641cf6c077667fd325e91dd41c15ae3f9b77dd96f7ee54c80b222e5c261"
-  },
-  "hf-milwaukee-driver-bumper.mp4": {
-    "tag": "media-v1",
-    "size": 503720,
-    "sha256": "83a11ba8214cb816c98fcd1a0d5757215326f045c1d0bfc237423b45e7ca876f"
-  },
-  "hf-raindrops-brake-light-macro.mp4": {
-    "tag": "media-v1",
-    "size": 478686,
-    "sha256": "f532ce7f3300fddd1d2dd52509ec6beb11a3670b345f708f6c012da72c430c80"
-  },
-  "hf-stressed-late-night-desk-bills.mp4": {
-    "tag": "media-v1",
-    "size": 514595,
-    "sha256": "58e01b4f94e3c7588bc4ca0612fb234745d82982bf4fa612c877faa3b6513b6f"
-  },
-  "hf-woman-phone-damaged-sedan.mp4": {
-    "tag": "media-v1",
-    "size": 1009926,
-    "sha256": "4dad15b44c277941b7aa8c6c3ebfbaadacd6d9ee10eaa321bb2e8948a7dba1d1"
-  },
-  "hv-001-jacket-revision-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 3597171,
-    "sha256": "5e398c97f7d56fffbf2f14c04d6e3f1a198a9a391df17f06543eab3395d3ee56"
-  },
-  "hv-001-jacket-revision.mp4": {
-    "tag": "media-v1",
-    "size": 3596848,
-    "sha256": "b973847069698b9b6654461495478acc1a08ca8185388b6c076cb5e24f099da8",
-    "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
-  },
-  "hv-002-original-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 3662626,
-    "sha256": "7c8ccf7b2162fcbced0309a2df27ff2a8f00efc7c1893ed40b0afee40c7c0613"
-  },
-  "hv-002-original.mp4": {
-    "tag": "media-v1",
-    "size": 3673136,
-    "sha256": "256aae78bc71106e2db8f4ccbdc3386413e545ad72994e004c1a5a1707c72dde",
-    "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
-  },
-  "hv-003-fixed-voice-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 3015123,
-    "sha256": "aa48bac8450c00f9471f0ca3068d0afb8c1303e21244029d6a293e42350e62da"
-  },
-  "hv-003-fixed-voice.mp4": {
-    "tag": "media-v1",
-    "size": 3011091,
-    "sha256": "26e0202151db3b7c89fa97a189ee1092a91c43075347c92b6026c0e0deec6202",
-    "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
-  },
-  "infinite-control-tower-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 2345901,
-    "sha256": "4f4c5ca0df11db4d46ebb90d21e674da4feff6592a1feeb1a485d0cee285c5f2"
-  },
-  "infinite-control-tower.mp4": {
-    "tag": "media-v1",
-    "size": 3367542,
-    "sha256": "93427c33facd5be7e798e039c3c2bf03785c42596c3a0b272af0765c4e537777"
-  },
-  "infinite-hero-vsl-repaired.mp4": {
-    "tag": "media-v1",
-    "size": 5404623,
-    "sha256": "2d1bf72f45900fb30749129f5c57a9096fafdb248337357bdd00b089302dd7c0"
-  },
-  "infinite-hero-vsl-source.mp4": {
-    "tag": "media-v1",
-    "size": 5394605,
-    "sha256": "ab335c7be93dc1474fbef1d273e93e31ddcad6f65076e7689a16906af053140c"
-  },
-  "infinite-hero-vsl.mp4": {
-    "tag": "media-v1",
-    "size": 5410156,
-    "sha256": "8382becc94d818c506c4a326ccf9ce688ecd483c9ae7fdbb07b82be8fd70b4cc"
-  },
-  "infinite-lead-response-teaser.mp4": {
-    "tag": "media-v1",
-    "size": 1863102,
-    "sha256": "c2d64afbe322eb7f560296f72715ed5c890186f05992356172c3a0c8eb10d503"
-  },
-  "infinite-speed-to-lead.mp4": {
-    "tag": "media-v1",
-    "size": 1884478,
-    "sha256": "283286fb51524208c5dc2a10d9e5454a796d2905a8669415bf0538cdf4186895"
-  },
-  "inflatable-tube-man-used-car-lot.mp4": {
-    "tag": "media-v1",
-    "size": 704914,
-    "sha256": "a66ffb2e4d20776c46eba1d1568bd91ca7a03418ea798544ae38e5a1a0e15495"
-  },
-  "kiddie-pool-heatwave-backyard.mp4": {
-    "tag": "media-v1",
-    "size": 735491,
-    "sha256": "f6a4c2f46565ff002151e83b15d97e22b356db1fcce5622df53e2a2df661a4d9"
-  },
-  "kinetic-type-reel-take1.mp4": {
-    "tag": "media-v1",
-    "size": 3387032,
-    "sha256": "2d18143423f76fb02b209b9149660334e3e7ec0668c70a9094e337bf3ec40848"
-  },
-  "kinetic-type-reel-take2.mp4": {
-    "tag": "media-v1",
-    "size": 3385532,
-    "sha256": "f96131c67890e62a14aee38808905ce4b207918af19b9c2064edb7a670e10290"
-  },
-  "lawyer-points-at-camera-trips-over-cone.mp4": {
-    "tag": "media-v1",
-    "size": 461997,
-    "sha256": "2bdae950166d8d96eef48ff0730edda7e50eb65127703efc6c64147f3e22b84b"
-  },
-  "lawyer-s-mallet-head-flies-off-desk-folds.mp4": {
-    "tag": "media-v1",
-    "size": 513519,
-    "sha256": "29aa6f5f5be2442c5361fb2e59cd2a0eb2652a799aa5f4e540b29ed09f0fec1a"
-  },
-  "leasestack-explainer-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 5367608,
-    "sha256": "9a576854ed23bdd122242f7ea4f55ed980a9b5e43365aca17a7aa1b7cde867c5"
-  },
-  "leasestack-explainer-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 5396218,
-    "sha256": "3b1e18bdbc83268aa4864fc49c2b6c9c3eab945c0bf70b092665abf28b45ffa6"
-  },
-  "media-buyer-cringes-behind-hands-then-grins.mp4": {
-    "tag": "media-v1",
-    "size": 465859,
-    "sha256": "ffd5ba62f2531e018ca3e6d5bf234936ca994cd609ea8832688f68e10471855c"
-  },
-  "media-buyer-face-in-hands-then-grins.mp4": {
-    "tag": "media-v1",
-    "size": 653347,
-    "sha256": "b6757f2942e9c62b2112f676a84d4ab457635f88cdd12bd613bcec4f85cb6f1b"
-  },
-  "monday-morning-drop-v1.mp4": {
-    "tag": "media-v1",
-    "size": 1864693,
-    "sha256": "8bd2f468464a8019b32030102b9a6ebcf1cb692f44d1ed11e8bdd2e20ff1c791"
-  },
-  "monday-morning-drop-v2-edit-test.mp4": {
-    "tag": "media-v1",
-    "size": 4262738,
-    "sha256": "decd93224b0ffe27330111ed77bc0f07717eb6c2dc89b06b6b78f7828cb1300f"
-  },
-  "monday-morning-drop-v3-v3.mp4": {
-    "tag": "media-v1",
-    "size": 4381746,
-    "sha256": "d1b6d5218ce0bc880cd3021ad9ca16385b63f2f0b3a0f4060af36ea00167fecc"
-  },
-  "neck-brace-guy-and-tow-truck-driver-stare-at-phone-nod.mp4": {
-    "tag": "media-v1",
-    "size": 329537,
-    "sha256": "c812b9b42a4c39d90a9fc8647a7fb1aa347c60b0c8f6906d0f6d2707faa1355c"
-  },
-  "neck-brace-guy-at-tow-yard-bored-scrolling.mp4": {
-    "tag": "media-v1",
-    "size": 520922,
-    "sha256": "55449be27f0c7c44bf23fe9671fbc6229a487a49fb77359197eb51cf62cb1bd7"
-  },
-  "neck-brace-guy-jabs-volume-button-phone-to-ear.mp4": {
-    "tag": "media-v1",
-    "size": 695346,
-    "sha256": "b3fa9a9ac8b56b40f59849594340884f3b647c8ec5a296134e8ae9945d505ada"
-  },
-  "neck-brace-guy-stops-scrolling-jaw-drop.mp4": {
-    "tag": "media-v1",
-    "size": 492128,
-    "sha256": "473116f9085a6c5dbff9d30092e0c1d106a8eca7efdfa1da505ce8f0b0803e04"
-  },
-  "new-hat-captioned-4x5-v1-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 55876969,
-    "sha256": "45e219a6668a46a241fe48f7c0014675845739b29e9dd17266dca9faa2f0c400",
-    "master": true
-  },
-  "new-hat-captioned-4x5-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4823882,
-    "sha256": "f1597951cc90b2e2b5898e9a4697cd32465984e72cf4950c88eafabea079c292"
-  },
-  "new-hat-captioned-9x16-v1-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 78529669,
-    "sha256": "353a491e894c1c4a88d8efdacf757b7fb53ccd03fe26ed9f837b42adaf61dcf8",
-    "master": true
-  },
-  "new-hat-captioned-9x16-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4594534,
-    "sha256": "bc62f49509fd207dae57627656782bcaf17ba780aceac2d9df344882a149280f"
-  },
-  "new-hat-therapy-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4968495,
-    "sha256": "f43a1cd085e46f743a66f054fbea83f93a0f4d380128cc647c1a7a56568fdba0"
-  },
-  "old-busted-ads-supercar-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5305448,
-    "sha256": "7de2cae25f2acd934cc55c340391228a508f1be59d396bece6650e032e5cbf26"
-  },
-  "one-moment-v1.mp4": {
-    "tag": "media-v1",
-    "size": 3258381,
-    "sha256": "434ddc3100d95915c3e99340fee9318802888503ee4a924f0e7358ed9f6de357"
-  },
-  "or-kling-black-car-studio.mp4": {
-    "tag": "media-v1",
-    "size": 327152,
-    "sha256": "7d16509b1d42101d294363226fd1f0ac0f0d08f43b7a1ac570e8d312deae3307"
-  },
-  "over-shoulder-phone-blank-white-screen-thumb-flick.mp4": {
-    "tag": "media-v1",
-    "size": 276351,
-    "sha256": "ad5393736fe702f080b3d683ed39491080a4d59bccb7140846e6a93dd3bed2fb"
-  },
-  "overacting-actor-in-backwards-neck-brace-thumbs-up-and-wave.mp4": {
-    "tag": "media-v1",
-    "size": 366223,
-    "sha256": "eb2398cde6ff73bca5ff7a47718c603535d74525332159b9ec2e9003c895300b"
-  },
-  "phone-standing-on-steel-table-blank-white-screen-composite-plate.mp4": {
-    "tag": "media-v1",
-    "size": 333170,
-    "sha256": "7e755c09cf70133f76507398db05c04ecf2a044b0373bdb92fcb588bf87c2815"
-  },
-  "pi-007-a-v02-4x5-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 61161068,
-    "sha256": "e78071b156da5485741b1674ec60a4083fd8d21726fdf7dec1bac9287d5153db",
-    "master": true
-  },
-  "pi-007-a-v02-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 5383579,
-    "sha256": "08e197790a4b9ba4b8fb8098265c56015ee82eb1bca9882db31e39bb9cea6d5f"
-  },
-  "pi-007-a-v02-9x16-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 85151782,
-    "sha256": "9f54d492541b1c2e2fe23301e26e662c120bcbdc7154b45a51a7be86ef7adecb",
-    "master": true
-  },
-  "pi-007-a-v02-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 5447111,
-    "sha256": "39fb7ae27093d8f7a39019e9f28899218646d83adf809a8ba56547f25920b753"
-  },
-  "pi-008-a-v02-4x5-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 58781099,
-    "sha256": "fe85275a17481cd0e8042ce6292e286aae3acd4da57073360d5c690aa7be5a4d",
-    "master": true
-  },
-  "pi-008-a-v02-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 5442265,
-    "sha256": "0602fd0d6ca621530a35828798d26ce7de24f93d854eba968a30f7917c1daf07"
-  },
-  "pi-008-a-v02-9x16-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 79161745,
-    "sha256": "c65def0b849e6c726acca80b68789d1ac9850169a0f77ddadbf393672735e566",
-    "master": true
-  },
-  "pi-008-a-v02-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 5344042,
-    "sha256": "44fa969b789ef49584db80f2305b49092ab8e2bb03644ccd6125dd44f0d52546"
-  },
-  "pi-attorneys-hammer-broke-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5672875,
-    "sha256": "e8df349c0535db5f9449671e28bd096c281c8bbb072622213c075eea69b76b0f"
-  },
-  "pi-attorneys-scroll-past-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5460359,
-    "sha256": "6bad55b1ae302f76f7ffa3b1a77a82de43dca87e81b14942258d488babcd9e14"
-  },
-  "pi-attorneys.mp4": {
-    "tag": "media-v1",
-    "size": 5396536,
-    "sha256": "d84a59041b6375489b7b18715a132c9ab34d2573ce1c862909c60a9fa15fc219"
-  },
-  "pi-k1.mp4": {
-    "tag": "media-v1",
-    "size": 325232,
-    "sha256": "5bfa6bd841759529fd93274e41e0309e1ada7c8d5141a6f57672bbea56dcc380"
-  },
-  "pi-k2.mp4": {
-    "tag": "media-v1",
-    "size": 1111598,
-    "sha256": "ba6d7aa96781ff8a97d8fb998f21f95f8b67b9c2fb5aa0b44857ec530795ae86"
-  },
-  "pi-k3.mp4": {
-    "tag": "media-v1",
-    "size": 564076,
-    "sha256": "cc1fd08e83611650f06cbff69ea87f4f81b14e8c4643b8a2c4e2346002edf666"
-  },
-  "pi-k4.mp4": {
-    "tag": "media-v1",
-    "size": 707962,
-    "sha256": "fec2930bf0f0a06a5a7c1c23a5abf1fd7b1167260162d2314ef03e3a909c9642"
-  },
-  "pi-k5.mp4": {
-    "tag": "media-v1",
-    "size": 272519,
-    "sha256": "d0d6d7bb01618133161c9c53892982f488b5f7c04d9c49bfeb04076d47fb8f3a"
-  },
-  "promo-v1.mp4": {
-    "tag": "media-v1",
-    "size": 1735137,
-    "sha256": "1511e5de2acdc14843d4a7eaacbb9c997a90aec83584a46b5552ba71ddeff452"
-  },
-  "promo-v2.mp4": {
-    "tag": "media-v1",
-    "size": 3854122,
-    "sha256": "bfc2f088d02cfb56546c662fca72e6fb66f44facc47be561b922cec6be321be2"
-  },
-  "promo-v3.mp4": {
-    "tag": "media-v1",
-    "size": 3845360,
-    "sha256": "c48dd2a600282386769f6d99f801005cfe28019c6b6f7e3f9c5f281eeb2d7b8c"
-  },
-  "rb-001-a-v04-9x16-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 6447109,
-    "sha256": "8b04d7e951f3b489d4b38c8fe11cbc79a3ccef3ba3e94835380edef617b74657",
-    "master": true
-  },
-  "rb-001-a-v04-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 2620245,
-    "sha256": "b9d5dc08e376547550ff8ce622a375f053687a24c8c6a27e1b852259dbdb1b9f"
-  },
-  "rb-006-a-v02-4x5-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 10090964,
-    "sha256": "a88b2376cc5ca8ee697e59f4afd847f07b3e34d0e43d43a2bbd3e624b76b3a73",
-    "master": true
-  },
-  "rb-006-a-v02-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 4321887,
-    "sha256": "55612d50f8864bf09cb1283230a135269eb637f937564fe4901cd83c2e4d65ee"
-  },
-  "rb-006-a-v02-9x16-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 13166204,
-    "sha256": "e0e1cb71ccdca20838a695b314118f04eeb6d36d659327cd17545aaa4a33e660",
-    "master": true
-  },
-  "rb-006-a-v02-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 4338717,
-    "sha256": "e42dc1fa8800770808ea477ea9af08513b3b06fe110dabab2524b59648613545"
-  },
-  "rb-008-a-v02-4x5-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 65693781,
-    "sha256": "81db65dd35d8f6a6fdcc3c6c434b4e6d7b4628b41d880aaeb16bde92ad5a79a9",
-    "master": true
-  },
-  "rb-008-a-v02-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 5163581,
-    "sha256": "c5d99b036ea42db01ec36bae3db91d0159bb12201e8effc74cb1af51426497ae"
-  },
-  "rb-008-a-v02-9x16-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 86444210,
-    "sha256": "ff4380e2a8e39e1d1ac0cd46331ea84743cd2c10e42b74b75c6a4103ba8b7fbc",
-    "master": true
-  },
-  "rb-008-a-v02-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 5062479,
-    "sha256": "0b4948805c8860a39fa0c5d53f8a0e98bf979597869860561251ffac8b8fc529"
-  },
-  "rb-009-a-v02-4x5-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 67459492,
-    "sha256": "cf26ac73dfd2fa4f2eb1d1d886f1b2b12addc3096a14d11844788721cb320800",
-    "master": true
-  },
-  "rb-009-a-v02-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 5198552,
-    "sha256": "efe5175423efc2e60a35a24be5be578e6cb0a8729e851abbae5e75bc5ed7f9bb"
-  },
-  "rb-009-a-v02-9x16-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 87806089,
-    "sha256": "bb1b061adc7d6122be12a1febcdc36b50326ae47cf9835dd74d9805b6e547912",
-    "master": true
-  },
-  "rb-009-a-v02-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 5214829,
-    "sha256": "c279de1b72ea8c87bbc945134a503f344c1ac11037865259b99daf88dd1dec85"
-  },
-  "rb-010-a-v02-4x5-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 63716748,
-    "sha256": "c25c5ad901a86d7ba02f97e40759f398092fe67d68e1de880cc7bbd8e7f67e45",
-    "master": true
-  },
-  "rb-010-a-v02-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 5394582,
-    "sha256": "5a298046db9f8e4c68a550fbfac73e8223d376e2d446c7f1bdda5d0dcf6d671e"
-  },
-  "rb-010-a-v02-9x16-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 81057665,
-    "sha256": "15a787d7c8385fe2bf7952fd5a3162e420f42bf3644744a50f5718eb9e71e274",
-    "master": true
-  },
-  "rb-010-a-v02-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 5308814,
-    "sha256": "622aa932cf12c7cd87bf725e1555fc5ef13b36e8fa32f091d1e2d2ba19049a66"
-  },
-  "rb-012-a-v02-4x5-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 66340976,
-    "sha256": "1416e09b6b40eaf8ede04e3bbb6ca71be95484b165c34dc9106d64856af4726a",
-    "master": true
-  },
-  "rb-012-a-v02-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 5462253,
-    "sha256": "9133432125e0994589b0cd3ff4647940e32bf592c988b9d7cdee0eef8cf5ad94"
-  },
-  "rb-012-a-v02-9x16-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 85408161,
-    "sha256": "3854600dba9501f754af6fb374af5a4cc14b75fd35966080ce15fdbd8b1fcb1c",
-    "master": true
-  },
-  "rb-012-a-v02-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 5488901,
-    "sha256": "baebd837360e98d1705909d1e127c9b148644d4c89063f3fe1ed6680a1b5fa2e"
-  },
-  "rb-013-car-smash-v2-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 4986918,
-    "sha256": "04602e8b788556a5518fc11e800ee0c2cc5ac8978c2c4d7bffef8d7e57e5283f"
-  },
-  "rb-013-car-smash-v2.mp4": {
-    "tag": "media-v1",
-    "size": 4992224,
-    "sha256": "a2b594b2da375027a93e148cbcd19e33765e97f303b43e064f70d83ea0cadc2c",
-    "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
-  },
-  "rb-013-fictional-v1-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 5129184,
-    "sha256": "d780b3661195c7fae25899fd3dda754f2f191a512b116b28e7914d84840590de"
-  },
-  "rb-013-fictional-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5125927,
-    "sha256": "d19319827a90cf3b4220a3cf0b8553485121d9c59529affba376a5bee059c15c",
-    "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
-  },
-  "rb-013-fresh-orus-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 4981432,
-    "sha256": "a52d0f5322a46ef69db1bd052a8b352dd5fec6d88bb8a89abceb1a7dde580568"
-  },
-  "rb-013-fresh-orus.mp4": {
-    "tag": "media-v1",
-    "size": 4985300,
-    "sha256": "c8f6cd82d84324903ed23129bc44c48818d89c6b6206ea59b3ee5765fb3597ca",
-    "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
-  },
-  "rb-013-ken-labelled-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 5017061,
-    "sha256": "66f5f5681cb5232c03723c297cc42be432f6a5b8117435f8e7045de3a60d02e6"
-  },
-  "rb-013-ken-labelled.mp4": {
-    "tag": "media-v1",
-    "size": 5022852,
-    "sha256": "a3829c4c3f97097015616f4e6b70633640b607cf18d0fe8d6a264d404451b100",
-    "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
-  },
-  "rb-013-ken-warm-labelled-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 5017225,
-    "sha256": "2d0cfaf78148ef33d6fb61446f6acc3ae794fd46651112c4f32cad68ac9afb86"
-  },
-  "rb-013-ken-warm-labelled.mp4": {
-    "tag": "media-v1",
-    "size": 5022524,
-    "sha256": "43d96355faf95b46883a2db56636d3b3e11c326c478d78760a965048acfdea76",
-    "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
-  },
-  "rb-013-reveal-segment-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 4322017,
-    "sha256": "a9820728526b4408f841a48ffb1fa8c4790f5e6d4d7c1dcc6b08a50c3c6020b8"
-  },
-  "rb-013-reveal-segment.mp4": {
-    "tag": "media-v1",
-    "size": 4322893,
-    "sha256": "95c06df3b45b5705268e009b35805154af71c19b8491e86622c048c54a84ad8b",
-    "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
-  },
-  "rb-014-real-ad-opening-16x9.mp4": {
-    "tag": "media-v1",
-    "size": 5017532,
-    "sha256": "e6e1e1ad474b536ebea48ab60f1eeb155de90c33ec316dafe265d993986d40f2"
-  },
-  "rb-014-real-ad-opening.mp4": {
-    "tag": "media-v1",
-    "size": 5016759,
-    "sha256": "220f531805e7e24ff73648791beddd8b2d08b323f32109dfbee93313cad9a6a9",
-    "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
-  },
-  "rb-018-a-v03-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7599062,
-    "sha256": "af318e446c1e98bf4ba84b77f28b8d1b9ad9995f9cb395e08bc1f580db8febcd"
-  },
-  "rb-018-a-v04-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7668926,
-    "sha256": "0fe43c8cc4ec346d6f0dd601e371fcab3bf0198100dfc63123d8f14f2340965d"
-  },
-  "rb-018-a-v05-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7609819,
-    "sha256": "bfa3078941f9de0bec113933d713cd0ed7ebbb2f92fa86fd56cfe578ee48f1f6"
-  },
-  "rb-018-a-v06-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7536209,
-    "sha256": "b54cb308de6a73dba94139edcfee20fb77795914c898ec290b699ea5acee2171"
-  },
-  "rb-018-a-v06b-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7555056,
-    "sha256": "a2686bbadad7773d039391117457a122568ec669231518d62ef2e9d170932468"
-  },
-  "rb-018-a-v07-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 7684384,
-    "sha256": "eb9fb91ae6836aabe7fc0617cfb51c00e29653be9a76681c726aedb9dc9f9c43"
-  },
-  "rb-018-a-v07-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7721526,
-    "sha256": "ec0d345e3b95bd1433ac0471221ea933ffe84629403cbe7f2eb1685aa4a49cf0"
-  },
-  "rb-018-a-v08-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 7683495,
-    "sha256": "509ec58969dc0b8e862e82b4aa9eb89be1afe547faa42396dcf700d3cb7b9ba2"
-  },
-  "rb-018-a-v08-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7705351,
-    "sha256": "dc2003890cdf0ee088a2093ab1deef54cd5c09ad3d331e23df61ef3c47989a80"
-  },
-  "rb-018-a-v09-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 7700738,
-    "sha256": "9c93fc9ee44700a81362fa20ceabff00497f54eaa2968be102fb8ac7651c1c58"
-  },
-  "rb-018-a-v09-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7738469,
-    "sha256": "72be9206b7cb7bc1fe2a7ca1da9e819daa6da5306d7ba12db49487f03dbec89e"
-  },
-  "rb-018-b-v01-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 5397190,
-    "sha256": "9ab290cbc513e16e333d797cbb364d3ad6a478d6ffb152f1f062a64debbb2145"
-  },
-  "rb-019-a-v03-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7617058,
-    "sha256": "b4d49067c6f88831f0986af957fd5a538a4052d07a55396b571ca54b741af369"
-  },
-  "rb-019-a-v04-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7515385,
-    "sha256": "37eb61d17fb8963a4d75fbc15adac8c684551e466fcecfa7b0d81499af95738c"
-  },
-  "rb-019-a-v05-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7687136,
-    "sha256": "840a631ed697eb6d64d5ecd542490324d073550ff0fc06e22eff3781d5e87e2a"
-  },
-  "rb-019-a-v06-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 7624628,
-    "sha256": "579617558fa624eda0d9f55becf639035893f3f1bae7751e001124393f657329"
-  },
-  "rb-019-a-v06-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7499403,
-    "sha256": "f19fd21ff6b1d532be093ba54097e18b8ae7ce14feade2fbb541d0fc28777c7e"
-  },
-  "rb-019-a-v08-4x5.mp4": {
-    "tag": "media-v1",
-    "size": 7492224,
-    "sha256": "4e23426a451b1c87395d7fb7559bbedcf837270093c0c98bf98b1d572812ed81"
-  },
-  "rb-019-a-v08-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 7463788,
-    "sha256": "b78636b646be80e30a22a22976b3d863d64496a44c638fd91c99c3fc7e7c988e"
-  },
-  "rb-019-b-v01-9x16.mp4": {
-    "tag": "media-v1",
-    "size": 5122640,
-    "sha256": "1fea72971723c611ecd303563628e90f322937847bc7aca5b2999f8c1f3cd337"
-  },
-  "remake-r1.mp4": {
-    "tag": "media-v1",
-    "size": 329961,
-    "sha256": "9f4c3f363897ea1750382ff98583c2c85383db427f3dcaedbbcfbcc31a2f5798"
-  },
-  "remake-r2.mp4": {
-    "tag": "media-v1",
-    "size": 270101,
-    "sha256": "acdb6c333355599cea091d64e300101da01f9d11ac8413d5b91f903e4df7834a"
-  },
-  "remake-r3.mp4": {
-    "tag": "media-v1",
-    "size": 331847,
-    "sha256": "0c116621c97e54b422b3e14971179e468696a8cc323047f50ee5a6493718c211"
-  },
-  "remake-r4.mp4": {
-    "tag": "media-v1",
-    "size": 594442,
-    "sha256": "bb40425005d3ef3684048c5e1ea03de700521677368c7241a252bf2bf31af2bd"
-  },
-  "remake-r5.mp4": {
-    "tag": "media-v1",
-    "size": 1068626,
-    "sha256": "86da0bfdb7cd35194b3c4ad75c40b0f3de4bc8445bf93eef9f39c330a8b00683"
-  },
-  "remake-r6.mp4": {
-    "tag": "media-v1",
-    "size": 491600,
-    "sha256": "28baf726ee783ea39d47ecad21fa1cce1addcd3e93758fe97257c1dbd2c8611c"
-  },
-  "remake.mp4": {
-    "tag": "media-v1",
-    "size": 5434069,
-    "sha256": "2bb3a90c0ce9cb4c5d792fa812ab1d12f1ad2a63fdfe8db9c45a042c235127b6"
-  },
-  "revboo-bestof-4x5-v1-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 134551102,
-    "sha256": "975d118fbf6a8b405d74070e78546fbfb51ad6b4ac3042bf3cafa064817b2cea",
-    "master": true
-  },
-  "revboo-bestof-4x5-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5395082,
-    "sha256": "c1578f4a8eb495fc26c0b9015db14b02e857bfb8f6729d8cc7147ee40a74e787"
-  },
-  "revboo-bestof-9x16-v1-MASTER.mp4": {
-    "tag": "media-v1",
-    "size": 179362728,
-    "sha256": "246d59d8a310ad2c8511c930dc393df9fbed4c377d2c92ec1421837360eeb05d",
-    "master": true
-  },
-  "revboo-bestof-9x16-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5475503,
-    "sha256": "3aa953dea0d0ea0f4fdf7beca81b27039726f0e43d57392161b861b7ebf2397d"
-  },
-  "revboo-supercar-launches-down-vineyard-road-golden-hour.mp4": {
-    "tag": "media-v1",
-    "size": 1043473,
-    "sha256": "4fd1311d0a31687d0908f6d481e58278a8b06cfe0761447a262bf3564855b6f8"
-  },
-  "rock.mp4": {
-    "tag": "media-v1",
-    "size": 272708,
-    "sha256": "170188a1795d5835d0044e5768d491b91671924da2e4070b858692c0d8c99387"
-  },
-  "s1.mp4": {
-    "tag": "media-v1",
-    "size": 12956,
-    "sha256": "974ec0350d786aef6af2a2dd41034d3bde9e255c26417908f0d4a746fb36249f"
-  },
-  "s2.mp4": {
-    "tag": "media-v1",
-    "size": 13224,
-    "sha256": "26f14ff94f2857a6cc6b2ef4ac9e42b2a2db013e921f09cd1318841713b901f2"
-  },
-  "s5.mp4": {
-    "tag": "media-v1",
-    "size": 20613,
-    "sha256": "0232b2ba25c05f90d4c575e0d1b2b3e62550e64a8adbbf54bc48807bb1bb0608"
-  },
-  "s6.mp4": {
-    "tag": "media-v1",
-    "size": 25857,
-    "sha256": "f23aa8554c2f5901f0b30b4a7732b1e3511422deb230755ee91dc5d250138cdb"
-  },
-  "screaming-tv-lawyer-bonks-the-fisheye-lens.mp4": {
-    "tag": "media-v1",
-    "size": 878349,
-    "sha256": "47473e2fa7a19891c7f7d8e959deb048339fb9f33f7f7602479a6f17ccf5fab0"
-  },
-  "sedan-dark-studio-clean.mp4": {
-    "tag": "media-v1",
-    "size": 403265,
-    "sha256": "a4cf2df4353c50e625fcedd2faae84fda169a9d13df798be8ffe46b093cbaa89"
-  },
-  "sedan-in-dark-studio-orange-rim-light-headlights-on.mp4": {
-    "tag": "media-v1",
-    "size": 482177,
-    "sha256": "48df80c4bd217e372ac76cf92971a5bc597c9249b19653baaeb8ff3bf2f94084"
-  },
-  "sedan-launches-out-of-smoke-and-passes-camera.mp4": {
-    "tag": "media-v1",
-    "size": 740349,
-    "sha256": "0e995108dd5ca41650e27531def994deacea04fb6515161b2da31db11857298d"
-  },
-  "sedan-launches-out-of-smoke-clean.mp4": {
-    "tag": "media-v1",
-    "size": 614554,
-    "sha256": "f21926929683ba1e7f98446e515b5c93d350d29973716067569ea3d47087254d"
-  },
-  "showroom-handshake-and-key-handoff-night.mp4": {
-    "tag": "media-v1",
-    "size": 710834,
-    "sha256": "473d3aa24972fa2e261b1f251b15c8a943c7c9c098e15f9ee6f51a21844a7bd0"
-  },
-  "showroom-handshake-clean.mp4": {
-    "tag": "media-v1",
-    "size": 717390,
-    "sha256": "6194c9690a84f17c26142d01329cda5a62338703467590df06eed21c863d3012"
-  },
-  "sm-001-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4957250,
-    "sha256": "c1043f750d9af1e876699ae6746ea775b4d0c2f2e236107edc0dfd43352eb04c"
-  },
-  "sm-002-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4407221,
-    "sha256": "e9c4c6d8175622240e7d808b0ab225bd5088cb7decdf9dd3662bd8cc7094585d"
-  },
-  "sm-003-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4236972,
-    "sha256": "2319146b6c8f3fa6055deab725a0f6a8f9a5b6a73743bc5f136e7d7091506268"
-  },
-  "sm-004-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4844051,
-    "sha256": "e00127579d0ffe23e284658e04c22d26e041166e2ee83f3b5cf793f7236fc071"
-  },
-  "sm-005-v1.mp4": {
-    "tag": "media-v1",
-    "size": 3279304,
-    "sha256": "171be6f8553b2887ce620af45d9c605eca2ce17cac204350a4d860b952215acd"
-  },
-  "sm-006-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4167504,
-    "sha256": "98a6405179078deff5e09f01f34ee8e91e94d11919c065c6cae7eb9e871aa4d9"
-  },
-  "sm-007-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4233645,
-    "sha256": "aff494e4aa87e5d3b2ce953294f4e2099466b2b4f1809643bd685c8863346673"
-  },
-  "sm-008-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4271405,
-    "sha256": "6c92020523f5e93b6fc5d0645d4b4d3c02950583881986c9fba956142069ef3b"
-  },
-  "sm-009-v1.mp4": {
-    "tag": "media-v1",
-    "size": 4279606,
-    "sha256": "8f649f615b0464aa5db013c385e2f4d42e3826c3f418b3f542f71e33d1d2bb27"
-  },
-  "smartphone-spinning-in-orange-light-trails-3d-product.mp4": {
-    "tag": "media-v1",
-    "size": 1264180,
-    "sha256": "c59ea5ed68e3836c6996ebe9a7ffb83e6d0c191781892620e3c41763e5db4bb6"
-  },
-  "someone-in-your-corner-v1.mp4": {
-    "tag": "media-v1",
-    "size": 3232554,
-    "sha256": "76061f2f62bda086056b0e15d129b1bbb3142be485d34aea86a45cbf294fc55c"
-  },
-  "stephens-fort-worth-15s.mp4": {
-    "tag": "media-v1",
-    "size": 2811397,
-    "sha256": "4164a6aa303bb920fc1c81b0b3a489d509183dd6bc1cb34d1bee3c19a8a7eeaf"
-  },
-  "stephens-fort-worth-5s-color.mp4": {
-    "tag": "media-v1",
-    "size": 1275329,
-    "sha256": "5a85cec688091f1a7bf94f80a05b7374cbc42eabed9b7d0fd12a2b12cf86fbac"
-  },
-  "stephens-fort-worth-5s.mp4": {
-    "tag": "media-v1",
-    "size": 1114669,
-    "sha256": "094b49716de5dc0d555193eb1afd453d31205d27854b2451db3c4cd5838c4917"
-  },
-  "stephens-insurance-lawyers-15s.mp4": {
-    "tag": "media-v1",
-    "size": 3319197,
-    "sha256": "1ce0b5d831cc619b3869f767ef6a4c075ad9539a360aff883f4c7f773299ea0a"
-  },
-  "surgeon-in-tears-looks-up-red-alarm-light.mp4": {
-    "tag": "media-v1",
-    "size": 750517,
-    "sha256": "0d638cac24155e80c2720a48011af948e7d7c281f876c8eb7b6a7ef18e2a1e61"
-  },
-  "surgeon-slams-orange-defibrillator-paddles-on-phone-sparks.mp4": {
-    "tag": "media-v1",
-    "size": 918193,
-    "sha256": "b2c43de2e3afca5fddca32a7a4b1aaf97def189422c9271ac176b75654ff123c"
-  },
-  "surgical-team-celebrates-phone-revived-glowing-orange.mp4": {
-    "tag": "media-v1",
-    "size": 761610,
-    "sha256": "300e7a8d072a629157c3d3c74500884e30ea3778a52d4a069d40943ed6892a3f"
-  },
-  "the-ad-doctor-flatlining-ads-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5463776,
-    "sha256": "76b0c304c9df70ae772942ea8ce2c2f69497126ae9f31738128241126b2b99fa"
-  },
-  "trovy-cardcut.mp4": {
-    "tag": "media-v1",
-    "size": 3503207,
-    "sha256": "9e0fd422215ec9ec7b70bcae15793a57cf1dcc52d6358ed6445f2937372bb761"
-  },
-  "trovy-yellow-card.mp4": {
-    "tag": "media-v1",
-    "size": 3279285,
-    "sha256": "f35458337ac9b191e7420f47461a9c76c17acce56a54a0f9b7692803752d5830"
-  },
-  "tube-man-deflates-and-collapses.mp4": {
-    "tag": "media-v1",
-    "size": 521065,
-    "sha256": "154aff301f63063400a9d94e448f6dfbfe420c80c28e606656e9c68ba553fa53"
-  },
-  "tube-man-v1.mp4": {
-    "tag": "media-v1",
-    "size": 5605230,
-    "sha256": "6ffadbc7ccdcf89f1f8e0439b11cb26de6f837a2697b20163438abecf3dc232f"
-  },
-  "v.mp4": {
-    "tag": "media-v1",
-    "size": 566463,
-    "sha256": "fa4bce9932e595ca40726e2744e511c06563d02548146705cef139dfaf07769d"
-  },
-  "v2-c1.mp4": {
-    "tag": "media-v1",
-    "size": 332373,
-    "sha256": "1134db6e071b5a886ba521165806299578ccb112f4fdc4e41692743c05c8a3a6"
-  },
-  "v2-c2.mp4": {
-    "tag": "media-v1",
-    "size": 270402,
-    "sha256": "0f4edf9f8bf45da0f5390b7d8ba73b82b71a063d81b8cf8f2f1991c7c726bab1"
-  },
-  "v2-c3.mp4": {
-    "tag": "media-v1",
-    "size": 597023,
-    "sha256": "31d00e9d52f3d5b2986c05bf1d63e83cec1503537cac54d33c65bee54f658a5c"
-  },
-  "v2-c4.mp4": {
-    "tag": "media-v1",
-    "size": 575377,
-    "sha256": "6a77ce6bd24369f8b95ed606cb62e667d4c38c64580c1cced94eaac2af1514d7"
-  },
-  "v2-c5.mp4": {
-    "tag": "media-v1",
-    "size": 1077311,
-    "sha256": "dc32870545e151a674475934521e88d71dcffcd4f34cfed23cb3ddbae60e08ba"
-  },
-  "v2-c6.mp4": {
-    "tag": "media-v1",
-    "size": 918726,
-    "sha256": "5ed713391968f4ef2fb7fd2e4a684a787d7e58aee098413d25a4f74187533fe2"
-  },
-  "v2-c7.mp4": {
-    "tag": "media-v1",
-    "size": 1048622,
-    "sha256": "fb37174ffdd84878266857be3df852545142842b0e1af3a006032fcc5619afab"
-  },
-  "warm-house-relief-beanie-toss.mp4": {
-    "tag": "media-v1",
-    "size": 689328,
-    "sha256": "2a3aad2d661ce35b4a44e8bd2ae20a04a479c001967c5e9f06c537f8ffa2cb8d"
-  },
-  "woman-plunging-flooded-toilet.mp4": {
-    "tag": "media-v1",
-    "size": 726785,
-    "sha256": "3d9eedddb67e1c588da5707a1696058797b82f182f40e374561dfcb421bb1164"
-  }
+ "ad-autopsy-v1.mp4": {
+  "tag": "media-v1",
+  "size": 2703168,
+  "sha256": "ad12e5ce1227986c7f702a7424a647fc551b0fb37af747c601fef3677e866ad5"
+ },
+ "ad-autopsy-v2.mp4": {
+  "tag": "media-v1",
+  "size": 2407767,
+  "sha256": "61802e7eb5712605f36de608cc4f989c16c27c96f6d85bfedaaef5ac994232fb"
+ },
+ "ad-autopsy-v3.mp4": {
+  "tag": "media-v1",
+  "size": 3097811,
+  "sha256": "f61a149c5cf95a20690daafae3997725f32260f1577882976faed7c15f1cd9b6"
+ },
+ "advantage-heating-guy-math-2-flash-sale-v1-guymath-backup.mp4": {
+  "tag": "media-v1",
+  "size": 5777125,
+  "sha256": "6be2e7751767ade20fcaf3457ebd3eb45106608418401a1ebabc9245e809b261"
+ },
+ "advantage-heating-guy-math-2-flash-sale-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5524885,
+  "sha256": "2374a7b1eb3a2bac0c9a6e171b9254801d266ebfc583666bf5c4678aa31f0a6b"
+ },
+ "advantage-heating-i-ll-call-tomorrow-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5226717,
+  "sha256": "e117b83f6042e169fffc18eeaea7b4f230bcd795980e851dc103745f7e8c9033"
+ },
+ "advantage-heating-nobody-knows-we-do-plumbing-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4862127,
+  "sha256": "105fabc3be8c2a4d1e067d24f8ff2003a6f1d3c50bc622d7013bec42f14b2870"
+ },
+ "assist-01-dave-grok.mp4": {
+  "tag": "media-v1",
+  "size": 842686,
+  "sha256": "e316e137d518d8a7bab267069c8fad4159b216121287801eca37a5455f06498b"
+ },
+ "assist-01-dave-vertical.mp4": {
+  "tag": "media-v1",
+  "size": 1382699,
+  "sha256": "0969a747e9d6b6cb8e70b63c0a944d8d1e68ecf73d27227c980c6b77e208c9fb"
+ },
+ "assist-01-dave.mp4": {
+  "tag": "media-v1",
+  "size": 1676814,
+  "sha256": "36f87570746ff899a98b0cd921c7593a5f6182c904067e78cf99644a7f2b955c"
+ },
+ "assist-02-mug-their-line-grok.mp4": {
+  "tag": "media-v1",
+  "size": 1041862,
+  "sha256": "c7ec60a308551e8c6da7084ff01992a939468c82c8a4df169ec83cbd4d19f359"
+ },
+ "assist-02-sayno.mp4": {
+  "tag": "media-v1",
+  "size": 1517069,
+  "sha256": "18ea109db5ed9a7f72896839165fb4ee7c823f5eff2fed9f8c12f016c4c5fec2"
+ },
+ "assist-03-office-mom-grok.mp4": {
+  "tag": "media-v1",
+  "size": 940136,
+  "sha256": "27c67bed3a3688eb7d71d5c2182711e868ab37e0e4e7e1a8cb16949c06888b5e"
+ },
+ "assist-03-oneone.mp4": {
+  "tag": "media-v1",
+  "size": 1717143,
+  "sha256": "97345ebb1b7c59d34a235abf22b592ba95f20f1a70e6f8a5cac8e765fe4a6b76"
+ },
+ "assist-04-ai.mp4": {
+  "tag": "media-v1",
+  "size": 1286486,
+  "sha256": "8efbd4204516be9e8cd20e56cf515c24357541dfba7ad16070b20445cb3068cf"
+ },
+ "assist-05-matched.mp4": {
+  "tag": "media-v1",
+  "size": 1692995,
+  "sha256": "f21d0017e85701245bfb905c544b24c449c0a805aaad898fa935ff23b6e9bbf3"
+ },
+ "assist-dave-official-301697.mp4": {
+  "tag": "media-v1",
+  "size": 1950319,
+  "sha256": "16e401e6227d1b3c01099b0ee8a2994ccd5f208039d323ed20d6821601814827"
+ },
+ "assist-dave-official-days.mp4": {
+  "tag": "media-v1",
+  "size": 1952553,
+  "sha256": "0076234de95291d39ff36386940838efd008eef1f2e870486f9816989f6162f3"
+ },
+ "assist-dave-official-gmsd.mp4": {
+  "tag": "media-v1",
+  "size": 1956304,
+  "sha256": "b37269323261081c1266deacde5032163b90a6dc1b54cd5bcbb30008e3c6d0c9"
+ },
+ "assist-dave-official-unfair.mp4": {
+  "tag": "media-v1",
+  "size": 1944952,
+  "sha256": "b78d38a4acde0fa01e86e523298bb9d2e3a77a89eb8deedf3f003baf61139b36"
+ },
+ "assist-dave-overlay-301k.mp4": {
+  "tag": "media-v1",
+  "size": 1951985,
+  "sha256": "dbac5c0c0c9677bda5c9f4048b224cef8fccadd0521533b0fd141232663f440f"
+ },
+ "assist-dave-overlay-hepeat.mp4": {
+  "tag": "media-v1",
+  "size": 1946587,
+  "sha256": "d0721113735c45de0dd9c47a05504ae094097cb786cc7dc440ce546292a6b3e2"
+ },
+ "assist-dave-overlay-their-line.mp4": {
+  "tag": "media-v1",
+  "size": 1948001,
+  "sha256": "a0e140fa047fbaa4f681247e2e4cd20c1916faef0c2c815d6af20d1a0cc51c72"
+ },
+ "athlete-slams-battle-ropes-orange-rim-light.mp4": {
+  "tag": "media-v1",
+  "size": 733040,
+  "sha256": "4c76cfa18f8b9b52606d4084f12fb7cb4fecfc7aca1d8b7baa343d98b3adec92"
+ },
+ "attorney-buttons-jacket-dark-premium-office.mp4": {
+  "tag": "media-v1",
+  "size": 438935,
+  "sha256": "3da240e07d23100110d280a0ceaaf6d585002a8c1de3b0df3f919ba81af092ef"
+ },
+ "before-the-paperwork-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4432796,
+  "sha256": "7cee503d51ecc89a3c87cb37ad7c103c5bb825e591aeaa153e9eaf60d901af05"
+ },
+ "billboard-lawyer-covered-in-pigeons-blank-billboard.mp4": {
+  "tag": "media-v1",
+  "size": 325671,
+  "sha256": "dd939892cd6d957666dff5ac65091cf93d888acf2cb7d2100b60711ed7cf9b23"
+ },
+ "blast-furnace-take1.mp4": {
+  "tag": "media-v1",
+  "size": 3402389,
+  "sha256": "945adbdf9854e45127bb63bab83b05f2a325e1638b90f31b6e197a04134695c0"
+ },
+ "blast-furnace-take2.mp4": {
+  "tag": "media-v1",
+  "size": 3363492,
+  "sha256": "236da934d4ccf400d3c8407069dcf22c5e913bf3dcd7b7af86c587c05fa7087b"
+ },
+ "calm-attorney-consultation-reassuring-smile.mp4": {
+  "tag": "media-v1",
+  "size": 292816,
+  "sha256": "a0df6bf5471a56ad9a3cab88e7797405482905f74cf6eddb779eeb1474cd35d4"
+ },
+ "car.mp4": {
+  "tag": "media-v1",
+  "size": 256888,
+  "sha256": "ad26d8e0ef94de1061a01b1b9bddd8c5aed0acbeb6986e156774230afe50c303"
+ },
+ "chalk-hands-clap-dust-cloud-grip-barbell-macro.mp4": {
+  "tag": "media-v1",
+  "size": 1440770,
+  "sha256": "921eacac55bc5a42dcd6ccad24ac1d9ae130e93f925f591635e5053d54f8d23b"
+ },
+ "chase-asset1.mp4": {
+  "tag": "media-v1",
+  "size": 896940,
+  "sha256": "97cf06faea2ae280249a483fb7ce2387922857b606b6d10e5de6f50a87a9b542"
+ },
+ "chase-asset2.mp4": {
+  "tag": "media-v1",
+  "size": 652537,
+  "sha256": "e5c662ddb64f09bbe3d5f6a38f26a63ff0c766a02a2a66c2e7356fe99541c7bf"
+ },
+ "chase-card-exhaust-light-streaks.mp4": {
+  "tag": "media-v1",
+  "size": 1319745,
+  "sha256": "a026580421383274d2987fc433aabf4281645e123f0c9396161b4ba7ec01e2d8"
+ },
+ "chase-card-logo-explodes-lightning.mp4": {
+  "tag": "media-v1",
+  "size": 960833,
+  "sha256": "6571c069bc1d5fe8363929f4d5895fc73b6d257e0113cf10341d248c65cab5e7"
+ },
+ "chase-card-monolith-fire-to-supercar.mp4": {
+  "tag": "media-v1",
+  "size": 1174408,
+  "sha256": "058f4c50535ae1cf110148e6f0991ad0f66b5ed0ac4f48dc9641ef5a9ac16609"
+ },
+ "chase-card-monolith-play-button-burst.mp4": {
+  "tag": "media-v1",
+  "size": 1317509,
+  "sha256": "df0d29fd7107f7a66a30a67fc72cd380fb833fcf1d343cf86329de038ff4878b"
+ },
+ "chase-card-r-monolith-push-in.mp4": {
+  "tag": "media-v1",
+  "size": 753065,
+  "sha256": "05666c65f426c859b6216d681ddad2d2ed8a1a6dff991d05c2534299fbbb8281"
+ },
+ "cheesy-car-salesman-shouting-fisheye.mp4": {
+  "tag": "media-v1",
+  "size": 809369,
+  "sha256": "3e0e08033185a0ecad7ca38f3e5fc92c90518eae1d22dfc1aa3202764adad05f"
+ },
+ "clayton-jones-serious-experience-15s.mp4": {
+  "tag": "media-v1",
+  "size": 3220261,
+  "sha256": "68ab4c328f12900fba40e6a621ca3d7ad9d8affbdb4170d5230e3a5a6e427f29"
+ },
+ "clayton-jones-serious-experience-5s-office.mp4": {
+  "tag": "media-v1",
+  "size": 1159464,
+  "sha256": "1da83bff50dd45b47037074a880a649f45a7470e354d510a744f4d653045eac8"
+ },
+ "clayton-jones-serious-experience-5s.mp4": {
+  "tag": "media-v1",
+  "size": 1088750,
+  "sha256": "a55b70fc0359ebf614af245fcec9bb6098f08b0b49367c587c9c8c6b40fed1a5"
+ },
+ "clone-war-room.mp4": {
+  "tag": "media-v1",
+  "size": 3356494,
+  "sha256": "ca5b56a43f9696533f03a12b0f1f915ceda083a5af5358874c2f9d7c2c093c75"
+ },
+ "coach-arms-crossed-confident-nod-dark-gym.mp4": {
+  "tag": "media-v1",
+  "size": 273769,
+  "sha256": "395e1666f69613194045b8d91a59bf03e9ad278ca40876dbb7f8d76aad46d349"
+ },
+ "counselor-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5388045,
+  "sha256": "5811806ef9ea10d535385984e3e38d456bf129b944e197426dcff0f0b41ba641"
+ },
+ "counselor-v2.mp4": {
+  "tag": "media-v1",
+  "size": 5541528,
+  "sha256": "32b92cd8f07f47dc66889024234e4ee77fdf128326bd8695ef5a3f759f635363"
+ },
+ "crowson-alaska-15s-call-today.mp4": {
+  "tag": "media-v1",
+  "size": 4856782,
+  "sha256": "aa68450af3f8178da5fbb6f4ed17da249f48741206e9f7373d0f6f0acfdb43c1"
+ },
+ "crowson-alaska-15s-text-beats.mp4": {
+  "tag": "media-v1",
+  "size": 5569548,
+  "sha256": "027a42e5b0d1fc5ea39c613f00730873584366fee5bb4290b5fe9abd2dde4b61"
+ },
+ "crowson-alaska-5s-semi.mp4": {
+  "tag": "media-v1",
+  "size": 1557520,
+  "sha256": "051dcda5803b5c5ca150ce4287230ec065938fd0576d70cca9f812241a207055"
+ },
+ "crowson-alaska-5s.mp4": {
+  "tag": "media-v1",
+  "size": 1118152,
+  "sha256": "d3139fba2ed3174c37575f2ded28e0752897a5bedc1ed45d7af03684f10063da"
+ },
+ "davis-truck-accident-15s.mp4": {
+  "tag": "media-v1",
+  "size": 3332404,
+  "sha256": "627e92cb9260fcbdb2a69fb3f463c822c67d7bb9691a0c21dfb61ce28584bd16"
+ },
+ "davis-truck-accident-5s-chicago.mp4": {
+  "tag": "media-v1",
+  "size": 1251041,
+  "sha256": "52b577a93a50ce20ea963838bd5ad7a47fb811e50cbbfd41aeb79d64c202ff30"
+ },
+ "davis-truck-accident-5s.mp4": {
+  "tag": "media-v1",
+  "size": 1115547,
+  "sha256": "a310cc834645398aa91d0825f105d22b07285fcd971c600e84c3a7bb001f23ef"
+ },
+ "deadpan-woman-on-exercise-bike-stares-at-camera.mp4": {
+  "tag": "media-v1",
+  "size": 293754,
+  "sha256": "4a6128c395cae0008fe63846afef003d0c47f259e6a1001631ab78e82b60ccbb"
+ },
+ "diy-duct-tape-sink-pipe.mp4": {
+  "tag": "media-v1",
+  "size": 419008,
+  "sha256": "1d2542c599f3911dd3d0dd9349dbf8d02f898e2ae38a4b76b436b3cf9c965802"
+ },
+ "er-operating-room-phone-on-the-table-push-in.mp4": {
+  "tag": "media-v1",
+  "size": 802564,
+  "sha256": "320ab9fc16a81ddfe9c392cb64cda54939608b0badf30c0c00943f7fc1ff0ac1"
+ },
+ "finger-taps-blank-white-phone-screen.mp4": {
+  "tag": "media-v1",
+  "size": 328852,
+  "sha256": "d6d7df7a9ea0230bd016fdd5a495f927956f4570824a0d3997dc7ed4a0c502cd"
+ },
+ "flagship-v1-every-genre-draft.mp4": {
+  "tag": "media-v1",
+  "size": 5368126,
+  "sha256": "67c65b8b59e361232135d75872abb3ab6b4c465c6d6ea20220e65032db25e3bf"
+ },
+ "flagship-v1-monday-night-draft.mp4": {
+  "tag": "media-v1",
+  "size": 5383089,
+  "sha256": "9cca4068e459a5be55f31f4fe5204fd03928a9cad2e7609036f5baab0edde78c"
+ },
+ "flagship-v1-planet-ad-draft.mp4": {
+  "tag": "media-v1",
+  "size": 5452219,
+  "sha256": "8bc7905ba74884b63433d23a355d40075fd274c4cd8a428bf4c64c73a6315e41"
+ },
+ "flagship-v1-the-set-draft.mp4": {
+  "tag": "media-v1",
+  "size": 7593617,
+  "sha256": "7f6b2a3704e8160eb5b380d71612f1342c611dece7415687862bf7ee44b69f43"
+ },
+ "flagship-v2-monday-night-draft.mp4": {
+  "tag": "media-v1",
+  "size": 6688416,
+  "sha256": "0bbb3f794e8aaefddf1fe3437149b69e8b42de13a7a118e230fb55b2fe10cca8"
+ },
+ "flagship-v2-planet-ad-draft.mp4": {
+  "tag": "media-v1",
+  "size": 5390168,
+  "sha256": "00036c54f0c02852cdfeb8267162529780a3dceb344ef7ddfae450fb857843de"
+ },
+ "flagship-v2-the-set-draft.mp4": {
+  "tag": "media-v1",
+  "size": 7284949,
+  "sha256": "629734dc2ee3d7fae38bc150271ffa94c3b9301a6a6e40e0c43c4ec9288e2157"
+ },
+ "flying-car-fumes-draft-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5386992,
+  "sha256": "94d6a60bcb5f02f9993c69163766c3c1fd5baa771c1a1bb769db91e79d3106b6"
+ },
+ "flying-car-fumes-draft-v2.mp4": {
+  "tag": "media-v1",
+  "size": 5409261,
+  "sha256": "04de599ff7cb3dc7308d542efa932518684fba5669543bf57296d71896dcd2c5"
+ },
+ "flying-car-gridlock-draft-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5391375,
+  "sha256": "f2642cdafe2b400b489f869f04a1b1b5c4a2c673a646592154d66b2a265d5dbe"
+ },
+ "flying-car-gridlock-draft-v2.mp4": {
+  "tag": "media-v1",
+  "size": 5418137,
+  "sha256": "27099afbf5d94baf921ce563f5018f99a287d4850e07f9d7b1eda260c96c8632"
+ },
+ "flying-car-reveal-draft-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5306016,
+  "sha256": "49249a19f59a88c720a87f9d0fd8132da4dfcac4c90d0562bf78af3f19966a3b"
+ },
+ "flying-car-reveal-draft-v2.mp4": {
+  "tag": "media-v1",
+  "size": 5343401,
+  "sha256": "848514fcafaa8a87e1be23563b0511eea4afa17a022d70f9542a1973b8a1b308"
+ },
+ "freezing-man-in-parka-on-couch.mp4": {
+  "tag": "media-v1",
+  "size": 690866,
+  "sha256": "545b8123cb7b69d829282957eb36fedf352de32e7947161bae6081a32e2c1a1c"
+ },
+ "fridge-magnet-logo-push-in.mp4": {
+  "tag": "media-v1",
+  "size": 421037,
+  "sha256": "43fac35160cb890a58837b6f41dccbf31abbaa216c1e865d1e864af37fb74d2c"
+ },
+ "furnace-captioned-4x5-v1-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 12845551,
+  "sha256": "998df66d6010502fc31e55c937a62982858833cb77d765e13754ae169c40af80",
+  "master": true
+ },
+ "furnace-captioned-4x5-v1.mp4": {
+  "tag": "media-v1",
+  "size": 3848732,
+  "sha256": "9fb04b50510443daa4509ab7be9038376f28ac0c5e7d6b1dc56f5b14455e9601"
+ },
+ "furnace-captioned-9x16-hookcover-v1-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 14201955,
+  "sha256": "b5a1660045541a5255d66bde3491646eff609b1dcd31e83249585d5a0aa860e3",
+  "master": true
+ },
+ "furnace-captioned-9x16-hookcover-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4147728,
+  "sha256": "24b08294717d0437e777a04e94000dabb60a17a73c76ccfe0068941958699922"
+ },
+ "furnace-captioned-9x16-v1-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 15036451,
+  "sha256": "b6cfde6c74286864256e7c9b0166b7cc59541f375636ec9146485806f51b4554",
+  "master": true
+ },
+ "furnace-captioned-9x16-v1.mp4": {
+  "tag": "media-v1",
+  "size": 3851278,
+  "sha256": "a9367103c94ed00e5c21ba6939ee4fbf6ef0a36609fc87a2245e013013472ef2"
+ },
+ "grave-g1.mp4": {
+  "tag": "media-v1",
+  "size": 971113,
+  "sha256": "300dfedc394c1e7d540fca4c68b4ca7f5e620d833d99d50d239cf4f74121a106"
+ },
+ "grave-g2.mp4": {
+  "tag": "media-v1",
+  "size": 296857,
+  "sha256": "423fd62bedee0aef9ccbc9bc11ae82812cd3d4755fd65032cd9a57e4809b5fa6"
+ },
+ "grave-g3.mp4": {
+  "tag": "media-v1",
+  "size": 762824,
+  "sha256": "9c7df75f0a8fced1e9b6fac4eb9c5b2c057351af01da458228ed72ef1bd55d01"
+ },
+ "grave-g4.mp4": {
+  "tag": "media-v1",
+  "size": 815940,
+  "sha256": "9e8ae543d1ac0bf9f967b6587502f2c4e405185f720e2d57caff7ff2156d2fc1"
+ },
+ "grave-g5.mp4": {
+  "tag": "media-v1",
+  "size": 633763,
+  "sha256": "c77bd8f3b4acef3bbffdba8e8488b783d33bab6d98e50e33144345aa937a32ac"
+ },
+ "grave-g6.mp4": {
+  "tag": "media-v1",
+  "size": 569932,
+  "sha256": "ee94b76d4c41d11b2c6904012a1f3e70020390d17b78c1e40aa1b7c4d2877d5a"
+ },
+ "graveyard-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5149404,
+  "sha256": "432de94eb910429d6c1db157d6f3ed782b1353b7f9c0c3f176e1b80cf7303f9e"
+ },
+ "graveyard-v2.mp4": {
+  "tag": "media-v1",
+  "size": 5554315,
+  "sha256": "5c4773903e1c0bda753741386d839e3696a4a0ebab7d877579c383d743abc107"
+ },
+ "guy-math-whiteboard-in-kitchen.mp4": {
+  "tag": "media-v1",
+  "size": 488961,
+  "sha256": "347efe9627c33bd0cef4c9016b840395549b264a9af475f85d463ee7ed0bb658"
+ },
+ "gym-owner-box-jump-fail-onto-mat.mp4": {
+  "tag": "media-v1",
+  "size": 382011,
+  "sha256": "a6035253789a648779cb6eaf0a7e0940f98a0da9c3f60d648073fc17865c0eec"
+ },
+ "gym-owner-flat-on-mat-gives-weak-thumbs-up.mp4": {
+  "tag": "media-v1",
+  "size": 288823,
+  "sha256": "7c90b01dd50b4bbff2acd4809ace5e988458f33d6fe4c78e38f89dd29b121922"
+ },
+ "gym-owner-flexes-leans-on-exercise-ball-faceplants-out-of-frame.mp4": {
+  "tag": "media-v1",
+  "size": 550181,
+  "sha256": "e6a33c241ae144b49ccbb3d0b863afa773a04913fd45e6bcf02be59d930fa320"
+ },
+ "hf-aerial-new-townhomes-old-house.mp4": {
+  "tag": "media-v1",
+  "size": 1114163,
+  "sha256": "7fc844556d08844fcbf04c1cf026520056cb4a08370c6ff92a73b838aed2fad9"
+ },
+ "hf-car-night-hand-hold.mp4": {
+  "tag": "media-v1",
+  "size": 286033,
+  "sha256": "708a4a1ee2080e2ffc80816b65d61d7df955fa178b65e5aac6dd014eafef3ae9"
+ },
+ "hf-consult-before-the-paperwork.mp4": {
+  "tag": "media-v1",
+  "size": 580094,
+  "sha256": "554b139610e4ec9d0ae6d27bde9b5ab1191900a3bef1f385648c6a6f300e9813"
+ },
+ "hf-contract-keys-handshake-kitchen.mp4": {
+  "tag": "media-v1",
+  "size": 638685,
+  "sha256": "e9e2587e97988e81e36597ab978217e663a03af90f7cd2bc8152ee0f4b155b95"
+ },
+ "hf-data-wall-rising-gold-chart.mp4": {
+  "tag": "media-v1",
+  "size": 1006330,
+  "sha256": "9d82716b3145e50ec28f1602f1e826f086e412efa7426fe36b00748dbc5a6913"
+ },
+ "hf-excavator-tears-down-old-house.mp4": {
+  "tag": "media-v1",
+  "size": 794419,
+  "sha256": "d181f0ab0a1a4d3b9bab6abbca760f230eb9fb109ef73f6ae5f80c8fa2d42254"
+ },
+ "hf-hands-close-folder-phone.mp4": {
+  "tag": "media-v1",
+  "size": 558597,
+  "sha256": "b963324c269a8bf8098cd0044dd7a92e0c4739f5af36f08e71555bf6674fcf84"
+ },
+ "hf-hands-sort-accident-paperwork.mp4": {
+  "tag": "media-v1",
+  "size": 587264,
+  "sha256": "7a4ba796923d4e594611db76f021c3cd562a899a367821e19368c8bf65dc8673"
+ },
+ "hf-hard-hat-gloves-workbench.mp4": {
+  "tag": "media-v1",
+  "size": 549300,
+  "sha256": "98320ff099108675902611202efdee4930bda3d1d382e88bd5a2fbb06798bc2a"
+ },
+ "hf-kitchen-wrist-brace.mp4": {
+  "tag": "media-v1",
+  "size": 198345,
+  "sha256": "e807b641cf6c077667fd325e91dd41c15ae3f9b77dd96f7ee54c80b222e5c261"
+ },
+ "hf-milwaukee-driver-bumper.mp4": {
+  "tag": "media-v1",
+  "size": 503720,
+  "sha256": "83a11ba8214cb816c98fcd1a0d5757215326f045c1d0bfc237423b45e7ca876f"
+ },
+ "hf-raindrops-brake-light-macro.mp4": {
+  "tag": "media-v1",
+  "size": 478686,
+  "sha256": "f532ce7f3300fddd1d2dd52509ec6beb11a3670b345f708f6c012da72c430c80"
+ },
+ "hf-stressed-late-night-desk-bills.mp4": {
+  "tag": "media-v1",
+  "size": 514595,
+  "sha256": "58e01b4f94e3c7588bc4ca0612fb234745d82982bf4fa612c877faa3b6513b6f"
+ },
+ "hf-woman-phone-damaged-sedan.mp4": {
+  "tag": "media-v1",
+  "size": 1009926,
+  "sha256": "4dad15b44c277941b7aa8c6c3ebfbaadacd6d9ee10eaa321bb2e8948a7dba1d1"
+ },
+ "hv-001-jacket-revision-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 3597171,
+  "sha256": "5e398c97f7d56fffbf2f14c04d6e3f1a198a9a391df17f06543eab3395d3ee56"
+ },
+ "hv-001-jacket-revision.mp4": {
+  "tag": "media-v1",
+  "size": 3596848,
+  "sha256": "b973847069698b9b6654461495478acc1a08ca8185388b6c076cb5e24f099da8",
+  "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
+ },
+ "hv-002-original-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 3662626,
+  "sha256": "7c8ccf7b2162fcbced0309a2df27ff2a8f00efc7c1893ed40b0afee40c7c0613"
+ },
+ "hv-002-original.mp4": {
+  "tag": "media-v1",
+  "size": 3673136,
+  "sha256": "256aae78bc71106e2db8f4ccbdc3386413e545ad72994e004c1a5a1707c72dde",
+  "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
+ },
+ "hv-003-fixed-voice-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 3015123,
+  "sha256": "aa48bac8450c00f9471f0ca3068d0afb8c1303e21244029d6a293e42350e62da"
+ },
+ "hv-003-fixed-voice.mp4": {
+  "tag": "media-v1",
+  "size": 3011091,
+  "sha256": "26e0202151db3b7c89fa97a189ee1092a91c43075347c92b6026c0e0deec6202",
+  "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
+ },
+ "infinite-control-tower-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 2345901,
+  "sha256": "4f4c5ca0df11db4d46ebb90d21e674da4feff6592a1feeb1a485d0cee285c5f2"
+ },
+ "infinite-control-tower.mp4": {
+  "tag": "media-v1",
+  "size": 3367542,
+  "sha256": "93427c33facd5be7e798e039c3c2bf03785c42596c3a0b272af0765c4e537777"
+ },
+ "infinite-hero-vsl-repaired.mp4": {
+  "tag": "media-v1",
+  "size": 5404623,
+  "sha256": "2d1bf72f45900fb30749129f5c57a9096fafdb248337357bdd00b089302dd7c0"
+ },
+ "infinite-hero-vsl-source.mp4": {
+  "tag": "media-v1",
+  "size": 5394605,
+  "sha256": "ab335c7be93dc1474fbef1d273e93e31ddcad6f65076e7689a16906af053140c"
+ },
+ "infinite-hero-vsl.mp4": {
+  "tag": "media-v1",
+  "size": 5410156,
+  "sha256": "8382becc94d818c506c4a326ccf9ce688ecd483c9ae7fdbb07b82be8fd70b4cc"
+ },
+ "infinite-lead-response-teaser.mp4": {
+  "tag": "media-v1",
+  "size": 1863102,
+  "sha256": "c2d64afbe322eb7f560296f72715ed5c890186f05992356172c3a0c8eb10d503"
+ },
+ "infinite-speed-to-lead.mp4": {
+  "tag": "media-v1",
+  "size": 1884478,
+  "sha256": "283286fb51524208c5dc2a10d9e5454a796d2905a8669415bf0538cdf4186895"
+ },
+ "inflatable-tube-man-used-car-lot.mp4": {
+  "tag": "media-v1",
+  "size": 704914,
+  "sha256": "a66ffb2e4d20776c46eba1d1568bd91ca7a03418ea798544ae38e5a1a0e15495"
+ },
+ "kiddie-pool-heatwave-backyard.mp4": {
+  "tag": "media-v1",
+  "size": 735491,
+  "sha256": "f6a4c2f46565ff002151e83b15d97e22b356db1fcce5622df53e2a2df661a4d9"
+ },
+ "kinetic-type-reel-take1.mp4": {
+  "tag": "media-v1",
+  "size": 3387032,
+  "sha256": "2d18143423f76fb02b209b9149660334e3e7ec0668c70a9094e337bf3ec40848"
+ },
+ "kinetic-type-reel-take2.mp4": {
+  "tag": "media-v1",
+  "size": 3385532,
+  "sha256": "f96131c67890e62a14aee38808905ce4b207918af19b9c2064edb7a670e10290"
+ },
+ "lawyer-points-at-camera-trips-over-cone.mp4": {
+  "tag": "media-v1",
+  "size": 461997,
+  "sha256": "2bdae950166d8d96eef48ff0730edda7e50eb65127703efc6c64147f3e22b84b"
+ },
+ "lawyer-s-mallet-head-flies-off-desk-folds.mp4": {
+  "tag": "media-v1",
+  "size": 513519,
+  "sha256": "29aa6f5f5be2442c5361fb2e59cd2a0eb2652a799aa5f4e540b29ed09f0fec1a"
+ },
+ "leasestack-explainer-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 5367608,
+  "sha256": "9a576854ed23bdd122242f7ea4f55ed980a9b5e43365aca17a7aa1b7cde867c5"
+ },
+ "leasestack-explainer-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5396218,
+  "sha256": "3b1e18bdbc83268aa4864fc49c2b6c9c3eab945c0bf70b092665abf28b45ffa6"
+ },
+ "media-buyer-cringes-behind-hands-then-grins.mp4": {
+  "tag": "media-v1",
+  "size": 465859,
+  "sha256": "ffd5ba62f2531e018ca3e6d5bf234936ca994cd609ea8832688f68e10471855c"
+ },
+ "media-buyer-face-in-hands-then-grins.mp4": {
+  "tag": "media-v1",
+  "size": 653347,
+  "sha256": "b6757f2942e9c62b2112f676a84d4ab457635f88cdd12bd613bcec4f85cb6f1b"
+ },
+ "monday-morning-drop-v1.mp4": {
+  "tag": "media-v1",
+  "size": 1864693,
+  "sha256": "8bd2f468464a8019b32030102b9a6ebcf1cb692f44d1ed11e8bdd2e20ff1c791"
+ },
+ "monday-morning-drop-v2-edit-test.mp4": {
+  "tag": "media-v1",
+  "size": 4262738,
+  "sha256": "decd93224b0ffe27330111ed77bc0f07717eb6c2dc89b06b6b78f7828cb1300f"
+ },
+ "monday-morning-drop-v3-v3.mp4": {
+  "tag": "media-v1",
+  "size": 4381746,
+  "sha256": "d1b6d5218ce0bc880cd3021ad9ca16385b63f2f0b3a0f4060af36ea00167fecc"
+ },
+ "neck-brace-guy-and-tow-truck-driver-stare-at-phone-nod.mp4": {
+  "tag": "media-v1",
+  "size": 329537,
+  "sha256": "c812b9b42a4c39d90a9fc8647a7fb1aa347c60b0c8f6906d0f6d2707faa1355c"
+ },
+ "neck-brace-guy-at-tow-yard-bored-scrolling.mp4": {
+  "tag": "media-v1",
+  "size": 520922,
+  "sha256": "55449be27f0c7c44bf23fe9671fbc6229a487a49fb77359197eb51cf62cb1bd7"
+ },
+ "neck-brace-guy-jabs-volume-button-phone-to-ear.mp4": {
+  "tag": "media-v1",
+  "size": 695346,
+  "sha256": "b3fa9a9ac8b56b40f59849594340884f3b647c8ec5a296134e8ae9945d505ada"
+ },
+ "neck-brace-guy-stops-scrolling-jaw-drop.mp4": {
+  "tag": "media-v1",
+  "size": 492128,
+  "sha256": "473116f9085a6c5dbff9d30092e0c1d106a8eca7efdfa1da505ce8f0b0803e04"
+ },
+ "new-hat-captioned-4x5-v1-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 55876969,
+  "sha256": "45e219a6668a46a241fe48f7c0014675845739b29e9dd17266dca9faa2f0c400",
+  "master": true
+ },
+ "new-hat-captioned-4x5-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4823882,
+  "sha256": "f1597951cc90b2e2b5898e9a4697cd32465984e72cf4950c88eafabea079c292"
+ },
+ "new-hat-captioned-9x16-v1-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 78529669,
+  "sha256": "353a491e894c1c4a88d8efdacf757b7fb53ccd03fe26ed9f837b42adaf61dcf8",
+  "master": true
+ },
+ "new-hat-captioned-9x16-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4594534,
+  "sha256": "bc62f49509fd207dae57627656782bcaf17ba780aceac2d9df344882a149280f"
+ },
+ "new-hat-therapy-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4968495,
+  "sha256": "f43a1cd085e46f743a66f054fbea83f93a0f4d380128cc647c1a7a56568fdba0"
+ },
+ "old-busted-ads-supercar-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5305448,
+  "sha256": "7de2cae25f2acd934cc55c340391228a508f1be59d396bece6650e032e5cbf26"
+ },
+ "one-moment-v1.mp4": {
+  "tag": "media-v1",
+  "size": 3258381,
+  "sha256": "434ddc3100d95915c3e99340fee9318802888503ee4a924f0e7358ed9f6de357"
+ },
+ "or-kling-black-car-studio.mp4": {
+  "tag": "media-v1",
+  "size": 327152,
+  "sha256": "7d16509b1d42101d294363226fd1f0ac0f0d08f43b7a1ac570e8d312deae3307"
+ },
+ "over-shoulder-phone-blank-white-screen-thumb-flick.mp4": {
+  "tag": "media-v1",
+  "size": 276351,
+  "sha256": "ad5393736fe702f080b3d683ed39491080a4d59bccb7140846e6a93dd3bed2fb"
+ },
+ "overacting-actor-in-backwards-neck-brace-thumbs-up-and-wave.mp4": {
+  "tag": "media-v1",
+  "size": 366223,
+  "sha256": "eb2398cde6ff73bca5ff7a47718c603535d74525332159b9ec2e9003c895300b"
+ },
+ "penguin-tech-fired-walks-out.mp4": {
+  "tag": "media-v1",
+  "size": 518219,
+  "sha256": "de7a21641aa20db59d67b3fcd4204fdc65e2b6f3360df834d86a28f8f7dc3fa1"
+ },
+ "penguin-tech-thumbs-up-cold-house.mp4": {
+  "tag": "media-v1",
+  "size": 540053,
+  "sha256": "57ac691446701aa69e356bb3a8de3d5ff4f31dd8459f90aeee2e22c09b9b87ba"
+ },
+ "phone-standing-on-steel-table-blank-white-screen-composite-plate.mp4": {
+  "tag": "media-v1",
+  "size": 333170,
+  "sha256": "7e755c09cf70133f76507398db05c04ecf2a044b0373bdb92fcb588bf87c2815"
+ },
+ "pi-007-a-v02-4x5-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 61161068,
+  "sha256": "e78071b156da5485741b1674ec60a4083fd8d21726fdf7dec1bac9287d5153db",
+  "master": true
+ },
+ "pi-007-a-v02-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 5383579,
+  "sha256": "08e197790a4b9ba4b8fb8098265c56015ee82eb1bca9882db31e39bb9cea6d5f"
+ },
+ "pi-007-a-v02-9x16-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 85151782,
+  "sha256": "9f54d492541b1c2e2fe23301e26e662c120bcbdc7154b45a51a7be86ef7adecb",
+  "master": true
+ },
+ "pi-007-a-v02-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5447111,
+  "sha256": "39fb7ae27093d8f7a39019e9f28899218646d83adf809a8ba56547f25920b753"
+ },
+ "pi-008-a-v02-4x5-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 58781099,
+  "sha256": "fe85275a17481cd0e8042ce6292e286aae3acd4da57073360d5c690aa7be5a4d",
+  "master": true
+ },
+ "pi-008-a-v02-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 5442265,
+  "sha256": "0602fd0d6ca621530a35828798d26ce7de24f93d854eba968a30f7917c1daf07"
+ },
+ "pi-008-a-v02-9x16-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 79161745,
+  "sha256": "c65def0b849e6c726acca80b68789d1ac9850169a0f77ddadbf393672735e566",
+  "master": true
+ },
+ "pi-008-a-v02-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5344042,
+  "sha256": "44fa969b789ef49584db80f2305b49092ab8e2bb03644ccd6125dd44f0d52546"
+ },
+ "pi-attorneys-hammer-broke-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5672875,
+  "sha256": "e8df349c0535db5f9449671e28bd096c281c8bbb072622213c075eea69b76b0f"
+ },
+ "pi-attorneys-scroll-past-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5460359,
+  "sha256": "6bad55b1ae302f76f7ffa3b1a77a82de43dca87e81b14942258d488babcd9e14"
+ },
+ "pi-attorneys.mp4": {
+  "tag": "media-v1",
+  "size": 5396536,
+  "sha256": "d84a59041b6375489b7b18715a132c9ab34d2573ce1c862909c60a9fa15fc219"
+ },
+ "pi-k1.mp4": {
+  "tag": "media-v1",
+  "size": 325232,
+  "sha256": "5bfa6bd841759529fd93274e41e0309e1ada7c8d5141a6f57672bbea56dcc380"
+ },
+ "pi-k2.mp4": {
+  "tag": "media-v1",
+  "size": 1111598,
+  "sha256": "ba6d7aa96781ff8a97d8fb998f21f95f8b67b9c2fb5aa0b44857ec530795ae86"
+ },
+ "pi-k3.mp4": {
+  "tag": "media-v1",
+  "size": 564076,
+  "sha256": "cc1fd08e83611650f06cbff69ea87f4f81b14e8c4643b8a2c4e2346002edf666"
+ },
+ "pi-k4.mp4": {
+  "tag": "media-v1",
+  "size": 707962,
+  "sha256": "fec2930bf0f0a06a5a7c1c23a5abf1fd7b1167260162d2314ef03e3a909c9642"
+ },
+ "pi-k5.mp4": {
+  "tag": "media-v1",
+  "size": 272519,
+  "sha256": "d0d6d7bb01618133161c9c53892982f488b5f7c04d9c49bfeb04076d47fb8f3a"
+ },
+ "promo-v1.mp4": {
+  "tag": "media-v1",
+  "size": 1735137,
+  "sha256": "1511e5de2acdc14843d4a7eaacbb9c997a90aec83584a46b5552ba71ddeff452"
+ },
+ "promo-v2.mp4": {
+  "tag": "media-v1",
+  "size": 3854122,
+  "sha256": "bfc2f088d02cfb56546c662fca72e6fb66f44facc47be561b922cec6be321be2"
+ },
+ "promo-v3.mp4": {
+  "tag": "media-v1",
+  "size": 3845360,
+  "sha256": "c48dd2a600282386769f6d99f801005cfe28019c6b6f7e3f9c5f281eeb2d7b8c"
+ },
+ "rb-001-a-v04-9x16-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 6447109,
+  "sha256": "8b04d7e951f3b489d4b38c8fe11cbc79a3ccef3ba3e94835380edef617b74657",
+  "master": true
+ },
+ "rb-001-a-v04-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 2620245,
+  "sha256": "b9d5dc08e376547550ff8ce622a375f053687a24c8c6a27e1b852259dbdb1b9f"
+ },
+ "rb-006-a-v02-4x5-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 10090964,
+  "sha256": "a88b2376cc5ca8ee697e59f4afd847f07b3e34d0e43d43a2bbd3e624b76b3a73",
+  "master": true
+ },
+ "rb-006-a-v02-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 4321887,
+  "sha256": "55612d50f8864bf09cb1283230a135269eb637f937564fe4901cd83c2e4d65ee"
+ },
+ "rb-006-a-v02-9x16-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 13166204,
+  "sha256": "e0e1cb71ccdca20838a695b314118f04eeb6d36d659327cd17545aaa4a33e660",
+  "master": true
+ },
+ "rb-006-a-v02-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 4338717,
+  "sha256": "e42dc1fa8800770808ea477ea9af08513b3b06fe110dabab2524b59648613545"
+ },
+ "rb-008-a-v02-4x5-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 65693781,
+  "sha256": "81db65dd35d8f6a6fdcc3c6c434b4e6d7b4628b41d880aaeb16bde92ad5a79a9",
+  "master": true
+ },
+ "rb-008-a-v02-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 5163581,
+  "sha256": "c5d99b036ea42db01ec36bae3db91d0159bb12201e8effc74cb1af51426497ae"
+ },
+ "rb-008-a-v02-9x16-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 86444210,
+  "sha256": "ff4380e2a8e39e1d1ac0cd46331ea84743cd2c10e42b74b75c6a4103ba8b7fbc",
+  "master": true
+ },
+ "rb-008-a-v02-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5062479,
+  "sha256": "0b4948805c8860a39fa0c5d53f8a0e98bf979597869860561251ffac8b8fc529"
+ },
+ "rb-009-a-v02-4x5-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 67459492,
+  "sha256": "cf26ac73dfd2fa4f2eb1d1d886f1b2b12addc3096a14d11844788721cb320800",
+  "master": true
+ },
+ "rb-009-a-v02-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 5198552,
+  "sha256": "efe5175423efc2e60a35a24be5be578e6cb0a8729e851abbae5e75bc5ed7f9bb"
+ },
+ "rb-009-a-v02-9x16-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 87806089,
+  "sha256": "bb1b061adc7d6122be12a1febcdc36b50326ae47cf9835dd74d9805b6e547912",
+  "master": true
+ },
+ "rb-009-a-v02-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5214829,
+  "sha256": "c279de1b72ea8c87bbc945134a503f344c1ac11037865259b99daf88dd1dec85"
+ },
+ "rb-010-a-v02-4x5-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 63716748,
+  "sha256": "c25c5ad901a86d7ba02f97e40759f398092fe67d68e1de880cc7bbd8e7f67e45",
+  "master": true
+ },
+ "rb-010-a-v02-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 5394582,
+  "sha256": "5a298046db9f8e4c68a550fbfac73e8223d376e2d446c7f1bdda5d0dcf6d671e"
+ },
+ "rb-010-a-v02-9x16-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 81057665,
+  "sha256": "15a787d7c8385fe2bf7952fd5a3162e420f42bf3644744a50f5718eb9e71e274",
+  "master": true
+ },
+ "rb-010-a-v02-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5308814,
+  "sha256": "622aa932cf12c7cd87bf725e1555fc5ef13b36e8fa32f091d1e2d2ba19049a66"
+ },
+ "rb-012-a-v02-4x5-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 66340976,
+  "sha256": "1416e09b6b40eaf8ede04e3bbb6ca71be95484b165c34dc9106d64856af4726a",
+  "master": true
+ },
+ "rb-012-a-v02-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 5462253,
+  "sha256": "9133432125e0994589b0cd3ff4647940e32bf592c988b9d7cdee0eef8cf5ad94"
+ },
+ "rb-012-a-v02-9x16-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 85408161,
+  "sha256": "3854600dba9501f754af6fb374af5a4cc14b75fd35966080ce15fdbd8b1fcb1c",
+  "master": true
+ },
+ "rb-012-a-v02-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5488901,
+  "sha256": "baebd837360e98d1705909d1e127c9b148644d4c89063f3fe1ed6680a1b5fa2e"
+ },
+ "rb-013-car-smash-v2-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 4986918,
+  "sha256": "04602e8b788556a5518fc11e800ee0c2cc5ac8978c2c4d7bffef8d7e57e5283f"
+ },
+ "rb-013-car-smash-v2.mp4": {
+  "tag": "media-v1",
+  "size": 4992224,
+  "sha256": "a2b594b2da375027a93e148cbcd19e33765e97f303b43e064f70d83ea0cadc2c",
+  "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
+ },
+ "rb-013-fictional-v1-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 5129184,
+  "sha256": "d780b3661195c7fae25899fd3dda754f2f191a512b116b28e7914d84840590de"
+ },
+ "rb-013-fictional-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5125927,
+  "sha256": "d19319827a90cf3b4220a3cf0b8553485121d9c59529affba376a5bee059c15c",
+  "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
+ },
+ "rb-013-fresh-orus-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 4981432,
+  "sha256": "a52d0f5322a46ef69db1bd052a8b352dd5fec6d88bb8a89abceb1a7dde580568"
+ },
+ "rb-013-fresh-orus.mp4": {
+  "tag": "media-v1",
+  "size": 4985300,
+  "sha256": "c8f6cd82d84324903ed23129bc44c48818d89c6b6206ea59b3ee5765fb3597ca",
+  "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
+ },
+ "rb-013-ken-labelled-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 5017061,
+  "sha256": "66f5f5681cb5232c03723c297cc42be432f6a5b8117435f8e7045de3a60d02e6"
+ },
+ "rb-013-ken-labelled.mp4": {
+  "tag": "media-v1",
+  "size": 5022852,
+  "sha256": "a3829c4c3f97097015616f4e6b70633640b607cf18d0fe8d6a264d404451b100",
+  "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
+ },
+ "rb-013-ken-warm-labelled-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 5017225,
+  "sha256": "2d0cfaf78148ef33d6fb61446f6acc3ae794fd46651112c4f32cad68ac9afb86"
+ },
+ "rb-013-ken-warm-labelled.mp4": {
+  "tag": "media-v1",
+  "size": 5022524,
+  "sha256": "43d96355faf95b46883a2db56636d3b3e11c326c478d78760a965048acfdea76",
+  "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
+ },
+ "rb-013-reveal-segment-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 4322017,
+  "sha256": "a9820728526b4408f841a48ffb1fa8c4790f5e6d4d7c1dcc6b08a50c3c6020b8"
+ },
+ "rb-013-reveal-segment.mp4": {
+  "tag": "media-v1",
+  "size": 4322893,
+  "sha256": "95c06df3b45b5705268e009b35805154af71c19b8491e86622c048c54a84ad8b",
+  "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
+ },
+ "rb-014-real-ad-opening-16x9.mp4": {
+  "tag": "media-v1",
+  "size": 5017532,
+  "sha256": "e6e1e1ad474b536ebea48ab60f1eeb155de90c33ec316dafe265d993986d40f2"
+ },
+ "rb-014-real-ad-opening.mp4": {
+  "tag": "media-v1",
+  "size": 5016759,
+  "sha256": "220f531805e7e24ff73648791beddd8b2d08b323f32109dfbee93313cad9a6a9",
+  "note": "Incorrect aspect-ratio upload attempt; not used by the gallery. Correct widescreen export has the -16x9 suffix."
+ },
+ "rb-018-a-v03-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7599062,
+  "sha256": "af318e446c1e98bf4ba84b77f28b8d1b9ad9995f9cb395e08bc1f580db8febcd"
+ },
+ "rb-018-a-v04-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7668926,
+  "sha256": "0fe43c8cc4ec346d6f0dd601e371fcab3bf0198100dfc63123d8f14f2340965d"
+ },
+ "rb-018-a-v05-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7609819,
+  "sha256": "bfa3078941f9de0bec113933d713cd0ed7ebbb2f92fa86fd56cfe578ee48f1f6"
+ },
+ "rb-018-a-v06-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7536209,
+  "sha256": "b54cb308de6a73dba94139edcfee20fb77795914c898ec290b699ea5acee2171"
+ },
+ "rb-018-a-v06b-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7555056,
+  "sha256": "a2686bbadad7773d039391117457a122568ec669231518d62ef2e9d170932468"
+ },
+ "rb-018-a-v07-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 7684384,
+  "sha256": "eb9fb91ae6836aabe7fc0617cfb51c00e29653be9a76681c726aedb9dc9f9c43"
+ },
+ "rb-018-a-v07-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7721526,
+  "sha256": "ec0d345e3b95bd1433ac0471221ea933ffe84629403cbe7f2eb1685aa4a49cf0"
+ },
+ "rb-018-a-v08-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 7683495,
+  "sha256": "509ec58969dc0b8e862e82b4aa9eb89be1afe547faa42396dcf700d3cb7b9ba2"
+ },
+ "rb-018-a-v08-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7705351,
+  "sha256": "dc2003890cdf0ee088a2093ab1deef54cd5c09ad3d331e23df61ef3c47989a80"
+ },
+ "rb-018-a-v09-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 7700738,
+  "sha256": "9c93fc9ee44700a81362fa20ceabff00497f54eaa2968be102fb8ac7651c1c58"
+ },
+ "rb-018-a-v09-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7738469,
+  "sha256": "72be9206b7cb7bc1fe2a7ca1da9e819daa6da5306d7ba12db49487f03dbec89e"
+ },
+ "rb-018-b-v01-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5397190,
+  "sha256": "9ab290cbc513e16e333d797cbb364d3ad6a478d6ffb152f1f062a64debbb2145"
+ },
+ "rb-019-a-v03-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7617058,
+  "sha256": "b4d49067c6f88831f0986af957fd5a538a4052d07a55396b571ca54b741af369"
+ },
+ "rb-019-a-v04-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7515385,
+  "sha256": "37eb61d17fb8963a4d75fbc15adac8c684551e466fcecfa7b0d81499af95738c"
+ },
+ "rb-019-a-v05-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7687136,
+  "sha256": "840a631ed697eb6d64d5ecd542490324d073550ff0fc06e22eff3781d5e87e2a"
+ },
+ "rb-019-a-v06-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 7624628,
+  "sha256": "579617558fa624eda0d9f55becf639035893f3f1bae7751e001124393f657329"
+ },
+ "rb-019-a-v06-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7499403,
+  "sha256": "f19fd21ff6b1d532be093ba54097e18b8ae7ce14feade2fbb541d0fc28777c7e"
+ },
+ "rb-019-a-v08-4x5.mp4": {
+  "tag": "media-v1",
+  "size": 7492224,
+  "sha256": "4e23426a451b1c87395d7fb7559bbedcf837270093c0c98bf98b1d572812ed81"
+ },
+ "rb-019-a-v08-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 7463788,
+  "sha256": "b78636b646be80e30a22a22976b3d863d64496a44c638fd91c99c3fc7e7c988e"
+ },
+ "rb-019-b-v01-9x16.mp4": {
+  "tag": "media-v1",
+  "size": 5122640,
+  "sha256": "1fea72971723c611ecd303563628e90f322937847bc7aca5b2999f8c1f3cd337"
+ },
+ "remake-r1.mp4": {
+  "tag": "media-v1",
+  "size": 329961,
+  "sha256": "9f4c3f363897ea1750382ff98583c2c85383db427f3dcaedbbcfbcc31a2f5798"
+ },
+ "remake-r2.mp4": {
+  "tag": "media-v1",
+  "size": 270101,
+  "sha256": "acdb6c333355599cea091d64e300101da01f9d11ac8413d5b91f903e4df7834a"
+ },
+ "remake-r3.mp4": {
+  "tag": "media-v1",
+  "size": 331847,
+  "sha256": "0c116621c97e54b422b3e14971179e468696a8cc323047f50ee5a6493718c211"
+ },
+ "remake-r4.mp4": {
+  "tag": "media-v1",
+  "size": 594442,
+  "sha256": "bb40425005d3ef3684048c5e1ea03de700521677368c7241a252bf2bf31af2bd"
+ },
+ "remake-r5.mp4": {
+  "tag": "media-v1",
+  "size": 1068626,
+  "sha256": "86da0bfdb7cd35194b3c4ad75c40b0f3de4bc8445bf93eef9f39c330a8b00683"
+ },
+ "remake-r6.mp4": {
+  "tag": "media-v1",
+  "size": 491600,
+  "sha256": "28baf726ee783ea39d47ecad21fa1cce1addcd3e93758fe97257c1dbd2c8611c"
+ },
+ "remake.mp4": {
+  "tag": "media-v1",
+  "size": 5434069,
+  "sha256": "2bb3a90c0ce9cb4c5d792fa812ab1d12f1ad2a63fdfe8db9c45a042c235127b6"
+ },
+ "revboo-bestof-4x5-v1-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 134551102,
+  "sha256": "975d118fbf6a8b405d74070e78546fbfb51ad6b4ac3042bf3cafa064817b2cea",
+  "master": true
+ },
+ "revboo-bestof-4x5-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5395082,
+  "sha256": "c1578f4a8eb495fc26c0b9015db14b02e857bfb8f6729d8cc7147ee40a74e787"
+ },
+ "revboo-bestof-9x16-v1-MASTER.mp4": {
+  "tag": "media-v1",
+  "size": 179362728,
+  "sha256": "246d59d8a310ad2c8511c930dc393df9fbed4c377d2c92ec1421837360eeb05d",
+  "master": true
+ },
+ "revboo-bestof-9x16-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5475503,
+  "sha256": "3aa953dea0d0ea0f4fdf7beca81b27039726f0e43d57392161b861b7ebf2397d"
+ },
+ "revboo-supercar-launches-down-vineyard-road-golden-hour.mp4": {
+  "tag": "media-v1",
+  "size": 1043473,
+  "sha256": "4fd1311d0a31687d0908f6d481e58278a8b06cfe0761447a262bf3564855b6f8"
+ },
+ "rock.mp4": {
+  "tag": "media-v1",
+  "size": 272708,
+  "sha256": "170188a1795d5835d0044e5768d491b91671924da2e4070b858692c0d8c99387"
+ },
+ "s1.mp4": {
+  "tag": "media-v1",
+  "size": 12956,
+  "sha256": "974ec0350d786aef6af2a2dd41034d3bde9e255c26417908f0d4a746fb36249f"
+ },
+ "s2.mp4": {
+  "tag": "media-v1",
+  "size": 13224,
+  "sha256": "26f14ff94f2857a6cc6b2ef4ac9e42b2a2db013e921f09cd1318841713b901f2"
+ },
+ "s5.mp4": {
+  "tag": "media-v1",
+  "size": 20613,
+  "sha256": "0232b2ba25c05f90d4c575e0d1b2b3e62550e64a8adbbf54bc48807bb1bb0608"
+ },
+ "s6.mp4": {
+  "tag": "media-v1",
+  "size": 25857,
+  "sha256": "f23aa8554c2f5901f0b30b4a7732b1e3511422deb230755ee91dc5d250138cdb"
+ },
+ "screaming-tv-lawyer-bonks-the-fisheye-lens.mp4": {
+  "tag": "media-v1",
+  "size": 878349,
+  "sha256": "47473e2fa7a19891c7f7d8e959deb048339fb9f33f7f7602479a6f17ccf5fab0"
+ },
+ "sedan-dark-studio-clean.mp4": {
+  "tag": "media-v1",
+  "size": 403265,
+  "sha256": "a4cf2df4353c50e625fcedd2faae84fda169a9d13df798be8ffe46b093cbaa89"
+ },
+ "sedan-in-dark-studio-orange-rim-light-headlights-on.mp4": {
+  "tag": "media-v1",
+  "size": 482177,
+  "sha256": "48df80c4bd217e372ac76cf92971a5bc597c9249b19653baaeb8ff3bf2f94084"
+ },
+ "sedan-launches-out-of-smoke-and-passes-camera.mp4": {
+  "tag": "media-v1",
+  "size": 740349,
+  "sha256": "0e995108dd5ca41650e27531def994deacea04fb6515161b2da31db11857298d"
+ },
+ "sedan-launches-out-of-smoke-clean.mp4": {
+  "tag": "media-v1",
+  "size": 614554,
+  "sha256": "f21926929683ba1e7f98446e515b5c93d350d29973716067569ea3d47087254d"
+ },
+ "showroom-handshake-and-key-handoff-night.mp4": {
+  "tag": "media-v1",
+  "size": 710834,
+  "sha256": "473d3aa24972fa2e261b1f251b15c8a943c7c9c098e15f9ee6f51a21844a7bd0"
+ },
+ "showroom-handshake-clean.mp4": {
+  "tag": "media-v1",
+  "size": 717390,
+  "sha256": "6194c9690a84f17c26142d01329cda5a62338703467590df06eed21c863d3012"
+ },
+ "sm-001-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4957250,
+  "sha256": "c1043f750d9af1e876699ae6746ea775b4d0c2f2e236107edc0dfd43352eb04c"
+ },
+ "sm-002-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4407221,
+  "sha256": "e9c4c6d8175622240e7d808b0ab225bd5088cb7decdf9dd3662bd8cc7094585d"
+ },
+ "sm-003-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4236972,
+  "sha256": "2319146b6c8f3fa6055deab725a0f6a8f9a5b6a73743bc5f136e7d7091506268"
+ },
+ "sm-004-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4844051,
+  "sha256": "e00127579d0ffe23e284658e04c22d26e041166e2ee83f3b5cf793f7236fc071"
+ },
+ "sm-005-v1.mp4": {
+  "tag": "media-v1",
+  "size": 3279304,
+  "sha256": "171be6f8553b2887ce620af45d9c605eca2ce17cac204350a4d860b952215acd"
+ },
+ "sm-006-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4167504,
+  "sha256": "98a6405179078deff5e09f01f34ee8e91e94d11919c065c6cae7eb9e871aa4d9"
+ },
+ "sm-007-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4233645,
+  "sha256": "aff494e4aa87e5d3b2ce953294f4e2099466b2b4f1809643bd685c8863346673"
+ },
+ "sm-008-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4271405,
+  "sha256": "6c92020523f5e93b6fc5d0645d4b4d3c02950583881986c9fba956142069ef3b"
+ },
+ "sm-009-v1.mp4": {
+  "tag": "media-v1",
+  "size": 4279606,
+  "sha256": "8f649f615b0464aa5db013c385e2f4d42e3826c3f418b3f542f71e33d1d2bb27"
+ },
+ "smartphone-spinning-in-orange-light-trails-3d-product.mp4": {
+  "tag": "media-v1",
+  "size": 1264180,
+  "sha256": "c59ea5ed68e3836c6996ebe9a7ffb83e6d0c191781892620e3c41763e5db4bb6"
+ },
+ "someone-in-your-corner-v1.mp4": {
+  "tag": "media-v1",
+  "size": 3232554,
+  "sha256": "76061f2f62bda086056b0e15d129b1bbb3142be485d34aea86a45cbf294fc55c"
+ },
+ "stephens-fort-worth-15s.mp4": {
+  "tag": "media-v1",
+  "size": 2811397,
+  "sha256": "4164a6aa303bb920fc1c81b0b3a489d509183dd6bc1cb34d1bee3c19a8a7eeaf"
+ },
+ "stephens-fort-worth-5s-color.mp4": {
+  "tag": "media-v1",
+  "size": 1275329,
+  "sha256": "5a85cec688091f1a7bf94f80a05b7374cbc42eabed9b7d0fd12a2b12cf86fbac"
+ },
+ "stephens-fort-worth-5s.mp4": {
+  "tag": "media-v1",
+  "size": 1114669,
+  "sha256": "094b49716de5dc0d555193eb1afd453d31205d27854b2451db3c4cd5838c4917"
+ },
+ "stephens-insurance-lawyers-15s.mp4": {
+  "tag": "media-v1",
+  "size": 3319197,
+  "sha256": "1ce0b5d831cc619b3869f767ef6a4c075ad9539a360aff883f4c7f773299ea0a"
+ },
+ "surgeon-in-tears-looks-up-red-alarm-light.mp4": {
+  "tag": "media-v1",
+  "size": 750517,
+  "sha256": "0d638cac24155e80c2720a48011af948e7d7c281f876c8eb7b6a7ef18e2a1e61"
+ },
+ "surgeon-slams-orange-defibrillator-paddles-on-phone-sparks.mp4": {
+  "tag": "media-v1",
+  "size": 918193,
+  "sha256": "b2c43de2e3afca5fddca32a7a4b1aaf97def189422c9271ac176b75654ff123c"
+ },
+ "surgical-team-celebrates-phone-revived-glowing-orange.mp4": {
+  "tag": "media-v1",
+  "size": 761610,
+  "sha256": "300e7a8d072a629157c3d3c74500884e30ea3778a52d4a069d40943ed6892a3f"
+ },
+ "the-ad-doctor-flatlining-ads-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5463776,
+  "sha256": "76b0c304c9df70ae772942ea8ce2c2f69497126ae9f31738128241126b2b99fa"
+ },
+ "trovy-cardcut.mp4": {
+  "tag": "media-v1",
+  "size": 3503207,
+  "sha256": "9e0fd422215ec9ec7b70bcae15793a57cf1dcc52d6358ed6445f2937372bb761"
+ },
+ "trovy-yellow-card.mp4": {
+  "tag": "media-v1",
+  "size": 3279285,
+  "sha256": "f35458337ac9b191e7420f47461a9c76c17acce56a54a0f9b7692803752d5830"
+ },
+ "tube-man-deflates-and-collapses.mp4": {
+  "tag": "media-v1",
+  "size": 521065,
+  "sha256": "154aff301f63063400a9d94e448f6dfbfe420c80c28e606656e9c68ba553fa53"
+ },
+ "tube-man-v1.mp4": {
+  "tag": "media-v1",
+  "size": 5605230,
+  "sha256": "6ffadbc7ccdcf89f1f8e0439b11cb26de6f837a2697b20163438abecf3dc232f"
+ },
+ "v.mp4": {
+  "tag": "media-v1",
+  "size": 566463,
+  "sha256": "fa4bce9932e595ca40726e2744e511c06563d02548146705cef139dfaf07769d"
+ },
+ "v2-c1.mp4": {
+  "tag": "media-v1",
+  "size": 332373,
+  "sha256": "1134db6e071b5a886ba521165806299578ccb112f4fdc4e41692743c05c8a3a6"
+ },
+ "v2-c2.mp4": {
+  "tag": "media-v1",
+  "size": 270402,
+  "sha256": "0f4edf9f8bf45da0f5390b7d8ba73b82b71a063d81b8cf8f2f1991c7c726bab1"
+ },
+ "v2-c3.mp4": {
+  "tag": "media-v1",
+  "size": 597023,
+  "sha256": "31d00e9d52f3d5b2986c05bf1d63e83cec1503537cac54d33c65bee54f658a5c"
+ },
+ "v2-c4.mp4": {
+  "tag": "media-v1",
+  "size": 575377,
+  "sha256": "6a77ce6bd24369f8b95ed606cb62e667d4c38c64580c1cced94eaac2af1514d7"
+ },
+ "v2-c5.mp4": {
+  "tag": "media-v1",
+  "size": 1077311,
+  "sha256": "dc32870545e151a674475934521e88d71dcffcd4f34cfed23cb3ddbae60e08ba"
+ },
+ "v2-c6.mp4": {
+  "tag": "media-v1",
+  "size": 918726,
+  "sha256": "5ed713391968f4ef2fb7fd2e4a684a787d7e58aee098413d25a4f74187533fe2"
+ },
+ "v2-c7.mp4": {
+  "tag": "media-v1",
+  "size": 1048622,
+  "sha256": "fb37174ffdd84878266857be3df852545142842b0e1af3a006032fcc5619afab"
+ },
+ "warm-house-relief-beanie-toss.mp4": {
+  "tag": "media-v1",
+  "size": 689328,
+  "sha256": "2a3aad2d661ce35b4a44e8bd2ae20a04a479c001967c5e9f06c537f8ffa2cb8d"
+ },
+ "woman-plunging-flooded-toilet.mp4": {
+  "tag": "media-v1",
+  "size": 726785,
+  "sha256": "3d9eedddb67e1c588da5707a1696058797b82f182f40e374561dfcb421bb1164"
+ }
 }

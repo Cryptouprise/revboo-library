@@ -158,9 +158,9 @@
  ],
  "counts": {
   "finals": 33,
-  "mockups": 211,
+  "mockups": 214,
   "final": 33,
-  "draft": 205,
+  "draft": 208,
   "rejected": 6
  },
  "items": [
@@ -171,13 +171,13 @@
    "section": "mockups",
    "status": "draft",
    "folder": "Comedy/skit",
-   "concept": "Advantage Heating – Guy Math 2 Flash Sale",
+   "concept": "Advantage Heating – Fire the Penguin Flash Sale",
    "concept_id": null,
    "title": "Advantage Heating – Fire the Penguin Flash Sale",
    "version": "v1",
    "date": "Nov 3, 2026",
    "datetime": "2026-11-03T00:00:00",
-   "duration": 29.8,
+   "duration": 28.4,
    "width": 1080,
    "height": 1920,
    "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/advantage-heating-guy-math-2-flash-sale-v1.mp4",
@@ -199,7 +199,7 @@
    "version": "v1",
    "date": "Nov 3, 2026",
    "datetime": "2026-11-03T00:00:00",
-   "duration": 29.8,
+   "duration": 28.6,
    "width": 1080,
    "height": 1920,
    "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/advantage-heating-nobody-knows-we-do-plumbing-v1.mp4",
@@ -221,7 +221,7 @@
    "version": "v1",
    "date": "Nov 3, 2026",
    "datetime": "2026-11-03T00:00:00",
-   "duration": 28.0,
+   "duration": 26.8,
    "width": 1080,
    "height": 1920,
    "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/advantage-heating-i-ll-call-tomorrow-v1.mp4",
@@ -3386,6 +3386,92 @@
    "poster": "media/posters/clayton-jones-serious-experience-5s-office.jpg",
    "note": "Earlier design: arms-crossed attorney in office, subtle push-in. Clean text. Rating 6/10.",
    "legacy_status": "final",
+   "concept_rejected": false
+  },
+  {
+   "id": "diy-duct-tape-sink-pipe",
+   "kind": "clip",
+   "client": "HVAC Samples",
+   "section": "mockups",
+   "status": "draft",
+   "folder": "Source clips (B-roll)",
+   "concept": "People/Reactions",
+   "concept_id": null,
+   "title": "DIY guy duct-taping leaky sink pipe",
+   "version": "",
+   "date": "Nov 4, 2026",
+   "datetime": "2026-11-04T00:00:00",
+   "duration": 3.0,
+   "width": null,
+   "height": null,
+   "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/diy-duct-tape-sink-pipe.mp4",
+   "poster": "media/posters/diy-duct-tape-sink-pipe.jpg",
+   "note": "Higgsfield Kling 3.0, 3s 9:16 (1076x1924), made Nov 4 2026 2:06 PM MT; not yet used in an AH render on the box.",
+   "legacy_status": null,
+   "categories": [
+    "People/Reactions"
+   ],
+   "used_in": [
+    "Advantage Heating spec ads (unused so far)"
+   ],
+   "concept_rejected": false
+  },
+  {
+   "id": "penguin-tech-fired-walks-out",
+   "kind": "clip",
+   "client": "HVAC Samples",
+   "section": "mockups",
+   "status": "draft",
+   "folder": "Source clips (B-roll)",
+   "concept": "People/Reactions",
+   "concept_id": null,
+   "title": "Penguin-suit tech fired, walks out with box (warm room)",
+   "version": "",
+   "date": "Nov 4, 2026",
+   "datetime": "2026-11-04T00:00:00",
+   "duration": 5.0,
+   "width": null,
+   "height": null,
+   "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/penguin-tech-fired-walks-out.mp4",
+   "poster": "media/posters/penguin-tech-fired-walks-out.jpg",
+   "note": "Higgsfield Kling 3.0, 5s 9:16 (716x1284), made Nov 4 2026 8:20 AM MT for Advantage Heating spec.",
+   "legacy_status": null,
+   "categories": [
+    "People/Reactions"
+   ],
+   "used_in": [
+    "Advantage Heating spec ads",
+    "AH-03 Fire the Penguin"
+   ],
+   "concept_rejected": false
+  },
+  {
+   "id": "penguin-tech-thumbs-up-cold-house",
+   "kind": "clip",
+   "client": "HVAC Samples",
+   "section": "mockups",
+   "status": "draft",
+   "folder": "Source clips (B-roll)",
+   "concept": "People/Reactions",
+   "concept_id": null,
+   "title": "Penguin-suit tech thumbs-up at furnace, freezing homeowner",
+   "version": "",
+   "date": "Nov 4, 2026",
+   "datetime": "2026-11-04T00:00:00",
+   "duration": 5.0,
+   "width": null,
+   "height": null,
+   "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/penguin-tech-thumbs-up-cold-house.mp4",
+   "poster": "media/posters/penguin-tech-thumbs-up-cold-house.jpg",
+   "note": "Higgsfield Kling 3.0, 5s 9:16 (716x1284), made Nov 4 2026 8:20 AM MT for Advantage Heating spec.",
+   "legacy_status": null,
+   "categories": [
+    "People/Reactions"
+   ],
+   "used_in": [
+    "Advantage Heating spec ads",
+    "AH-03 Fire the Penguin"
+   ],
    "concept_rejected": false
   },
   {
