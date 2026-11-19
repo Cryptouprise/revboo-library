@@ -3044,6 +3044,24 @@
   ],
   "clips": [
     {
+      "id": "neighbor-selfie-solar-street-intone-26s",
+      "brand": "Solar Freedom",
+      "name": "Neighbor selfie – solar street (Intone, 26s)",
+      "categories": [
+        "Solar Freedom"
+      ],
+      "used_in": [],
+      "note": "",
+      "date": "Nov 19, 2026",
+      "datetime": "2026-11-19T07:55:49",
+      "duration": 26.0,
+      "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/neighbor-selfie-solar-street-intone-26s.mp4",
+      "poster": "media/posters/neighbor-selfie-solar-street-intone-26s.jpg",
+      "source": "/workspace/revboo/engine/sweep-inbox/2026-11-19/hf_5673f0d3.mp4",
+      "size_mb": 1.14,
+      "file": "media/clips/neighbor-selfie-solar-street-intone-26s.mp4"
+    },
+    {
       "id": "diy-duct-tape-sink-pipe",
       "brand": "HVAC Samples",
       "name": "DIY guy duct-taping leaky sink pipe",

@@ -2768,6 +2768,21 @@
       "used_in": [
         "Advantage Heating spec ads (unused so far)"
       ]
+    },
+    {
+      "id": "neighbor-selfie-solar-street-intone-26s",
+      "src": "/workspace/revboo/engine/sweep-inbox/2026-11-19/hf_5673f0d3.mp4",
+      "brand": "Solar Freedom",
+      "note": "",
+      "date_override": [
+        "Nov 19, 2026",
+        "2026-11-19T07:55:49"
+      ],
+      "name": "Neighbor selfie – solar street (Intone, 26s)",
+      "categories": [
+        "Solar Freedom"
+      ],
+      "used_in": []
     }
   ]
 }

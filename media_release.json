@@ -680,6 +680,11 @@
   "size": 492128,
   "sha256": "473116f9085a6c5dbff9d30092e0c1d106a8eca7efdfa1da505ce8f0b0803e04"
  },
+ "neighbor-selfie-solar-street-intone-26s.mp4": {
+  "tag": "media-v1",
+  "size": 1140537,
+  "sha256": "0d678f84c023cf7cd03bbc14ac0a40815391e7a065054f913307e15704bcc912"
+ },
  "new-hat-captioned-4x5-v1-MASTER.mp4": {
   "tag": "media-v1",
   "size": 55876969,
