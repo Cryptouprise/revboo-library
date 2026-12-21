@@ -158,9 +158,9 @@
  ],
  "counts": {
   "finals": 33,
-  "mockups": 214,
+  "mockups": 219,
   "final": 33,
-  "draft": 208,
+  "draft": 213,
   "rejected": 6
  },
  "items": [
@@ -3386,6 +3386,144 @@
    "poster": "media/posters/clayton-jones-serious-experience-5s-office.jpg",
    "note": "Earlier design: arms-crossed attorney in office, subtle push-in. Clean text. Rating 6/10.",
    "legacy_status": "final",
+   "concept_rejected": false
+  },
+  {
+   "id": "boo-cardboard-salesman-closing-keep-two-free-ads-6s",
+   "kind": "clip",
+   "client": "Revboo",
+   "section": "mockups",
+   "status": "draft",
+   "folder": "Source clips (B-roll)",
+   "concept": "People/Reactions",
+   "concept_id": null,
+   "title": "Boo cardboard salesman – closing line, keep the two free ads (6s)",
+   "version": "",
+   "date": "Dec 20, 2026",
+   "datetime": "2026-12-20T00:00:00",
+   "duration": 6.0,
+   "width": null,
+   "height": null,
+   "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/boo-cardboard-salesman-closing-keep-two-free-ads-6s.mp4",
+   "poster": "media/posters/boo-cardboard-salesman-closing-keep-two-free-ads-6s.jpg",
+   "note": "Higgsfield Seedance 2.6, 9:16 720x1280. 'If you don't, keep the two free ads.'",
+   "legacy_status": null,
+   "categories": [
+    "People/Reactions"
+   ],
+   "used_in": [
+    "Boo pattern-interrupt funnel"
+   ],
+   "concept_rejected": false
+  },
+  {
+   "id": "boo-cardboard-salesman-pitch-two-free-ads-16s",
+   "kind": "clip",
+   "client": "Revboo",
+   "section": "mockups",
+   "status": "draft",
+   "folder": "Source clips (B-roll)",
+   "concept": "People/Reactions",
+   "concept_id": null,
+   "title": "Boo cardboard salesman – pitch, first two ads free (16s)",
+   "version": "",
+   "date": "Dec 19, 2026",
+   "datetime": "2026-12-19T00:00:00",
+   "duration": 16.0,
+   "width": null,
+   "height": null,
+   "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/boo-cardboard-salesman-pitch-two-free-ads-16s.mp4",
+   "poster": "media/posters/boo-cardboard-salesman-pitch-two-free-ads-16s.jpg",
+   "note": "Higgsfield Seedance 2.6, 9:16 720x1280. 'One more thing before you go... your first two ads are completely free.'",
+   "legacy_status": null,
+   "categories": [
+    "People/Reactions"
+   ],
+   "used_in": [
+    "Boo pattern-interrupt funnel"
+   ],
+   "concept_rejected": false
+  },
+  {
+   "id": "boo-cardboard-salesman-video-call-part2-20s",
+   "kind": "clip",
+   "client": "Revboo",
+   "section": "mockups",
+   "status": "draft",
+   "folder": "Source clips (B-roll)",
+   "concept": "People/Reactions",
+   "concept_id": null,
+   "title": "Boo cardboard salesman – video call, part 2 (20s)",
+   "version": "",
+   "date": "Dec 18, 2026",
+   "datetime": "2026-12-18T00:00:00",
+   "duration": 20.0,
+   "width": null,
+   "height": null,
+   "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/boo-cardboard-salesman-video-call-part2-20s.mp4",
+   "poster": "media/posters/boo-cardboard-salesman-video-call-part2-20s.jpg",
+   "note": "Higgsfield Seedance 2.5, 9:16 720x1280. Reconnects after glitch, pitches the death certificate, ends 'Okay. Boo!'",
+   "legacy_status": null,
+   "categories": [
+    "People/Reactions"
+   ],
+   "used_in": [
+    "Boo pattern-interrupt funnel"
+   ],
+   "concept_rejected": false
+  },
+  {
+   "id": "boo-cardboard-salesman-video-call-part1-26s",
+   "kind": "clip",
+   "client": "Revboo",
+   "section": "mockups",
+   "status": "draft",
+   "folder": "Source clips (B-roll)",
+   "concept": "People/Reactions",
+   "concept_id": null,
+   "title": "Boo cardboard salesman – video call, part 1 (26s)",
+   "version": "",
+   "date": "Dec 18, 2026",
+   "datetime": "2026-12-18T00:00:00",
+   "duration": 26.0,
+   "width": null,
+   "height": null,
+   "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/boo-cardboard-salesman-video-call-part1-26s.mp4",
+   "poster": "media/posters/boo-cardboard-salesman-video-call-part1-26s.jpg",
+   "note": "Higgsfield Seedance 2.5, 9:16 720x1280. Says 'Boo! Sorry. Habit. I'm your last ad...' then glitches and freezes.",
+   "legacy_status": null,
+   "categories": [
+    "People/Reactions"
+   ],
+   "used_in": [
+    "Boo pattern-interrupt funnel"
+   ],
+   "concept_rejected": false
+  },
+  {
+   "id": "neighbor-selfie-solar-street-intone-26s",
+   "kind": "clip",
+   "client": "Solar Freedom",
+   "section": "mockups",
+   "status": "draft",
+   "folder": "Source clips (B-roll)",
+   "concept": "Solar Freedom",
+   "concept_id": null,
+   "title": "Neighbor selfie – solar street (Intone, 26s)",
+   "version": "",
+   "date": "Nov 19, 2026",
+   "datetime": "2026-11-19T07:55:49",
+   "duration": 26.0,
+   "width": null,
+   "height": null,
+   "video": "https://github.com/Cryptouprise/revboo-library/releases/download/media-v1/neighbor-selfie-solar-street-intone-26s.mp4",
+   "poster": "media/posters/neighbor-selfie-solar-street-intone-26s.jpg",
+   "note": "",
+   "legacy_status": null,
+   "categories": [
+    "Solar Freedom"
+   ],
+   "used_in": [],
    "concept_rejected": false
   },
   {

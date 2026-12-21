@@ -2783,6 +2783,74 @@
         "Solar Freedom"
       ],
       "used_in": []
+    },
+    {
+      "id": "boo-cardboard-salesman-video-call-part1-26s",
+      "src": "/workspace/revboo/assets/Revboo/hf_20261218_163007_5143d134-bbe1-4800-a4b8-374a8d58b914.mp4",
+      "brand": "Revboo",
+      "note": "Higgsfield Seedance 2.5, 9:16 720x1280. Says 'Boo! Sorry. Habit. I'm your last ad...' then glitches and freezes.",
+      "date_override": [
+        "Dec 18, 2026",
+        "2026-12-18T00:00:00"
+      ],
+      "name": "Boo cardboard salesman – video call, part 1 (26s)",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Boo pattern-interrupt funnel"
+      ]
+    },
+    {
+      "id": "boo-cardboard-salesman-video-call-part2-20s",
+      "src": "/workspace/revboo/assets/Revboo/hf_20261218_164009_05a13a15-27fd-4003-a26f-21999d0c7620.mp4",
+      "brand": "Revboo",
+      "note": "Higgsfield Seedance 2.5, 9:16 720x1280. Reconnects after glitch, pitches the death certificate, ends 'Okay. Boo!'",
+      "date_override": [
+        "Dec 18, 2026",
+        "2026-12-18T00:00:00"
+      ],
+      "name": "Boo cardboard salesman – video call, part 2 (20s)",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Boo pattern-interrupt funnel"
+      ]
+    },
+    {
+      "id": "boo-cardboard-salesman-pitch-two-free-ads-16s",
+      "src": "/workspace/revboo/assets/Revboo/hf_20261220_015313_da289b16-e99f-46d0-b102-0a637596e5d7.mp4",
+      "brand": "Revboo",
+      "note": "Higgsfield Seedance 2.6, 9:16 720x1280. 'One more thing before you go... your first two ads are completely free.'",
+      "date_override": [
+        "Dec 19, 2026",
+        "2026-12-19T00:00:00"
+      ],
+      "name": "Boo cardboard salesman – pitch, first two ads free (16s)",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Boo pattern-interrupt funnel"
+      ]
+    },
+    {
+      "id": "boo-cardboard-salesman-closing-keep-two-free-ads-6s",
+      "src": "/workspace/revboo/assets/Revboo/hf_20261220_154517_56c1e92d-6d2e-4ac8-8339-df4cd7024738.mp4",
+      "brand": "Revboo",
+      "note": "Higgsfield Seedance 2.6, 9:16 720x1280. 'If you don't, keep the two free ads.'",
+      "date_override": [
+        "Dec 20, 2026",
+        "2026-12-20T00:00:00"
+      ],
+      "name": "Boo cardboard salesman – closing line, keep the two free ads (6s)",
+      "categories": [
+        "People/Reactions"
+      ],
+      "used_in": [
+        "Boo pattern-interrupt funnel"
+      ]
     }
   ]
 }
